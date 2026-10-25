@@ -21,10 +21,11 @@
     </div>
     
     
+    
     <div class="sidebar-mobile-bar shell">
       <button type="button" class="sidebar-toggle" aria-expanded="false" aria-controls="sidebar-nav" data-sidebar-toggle>
         <span class="sidebar-toggle-icon" aria-hidden="true"><span></span></span>
-        <span class="sidebar-toggle-label">Abschnittsnavigation</span>
+        <span class="sidebar-toggle-label">Navigation</span>
       </button>
     </div>
     
@@ -32,7 +33,7 @@
   
   <div class="sidebar-backdrop" data-sidebar-backdrop hidden></div>
   <div class="shell docs-page-frame with-sidebar">
-    <aside id="sidebar-nav" class="sidebar" aria-label="Abschnittsnavigation">
+    <aside id="sidebar-nav" class="sidebar" aria-label="Navigation">
       
       <div class="sidebar-search-wrap">
         <label class="sidebar-search-label" for="sidebar-nav-search">Navigation filtern</label>
@@ -216,6 +217,18 @@
           
           
           
+          <li data-sidebar-nav-item data-sidebar-nav-query="verfolgungsjagden">
+            <a class="" href="/dsa5-foundryVTT-wiki/de/de-verfolgungsjagd">Verfolgungsjagden</a>
+          </li>
+          
+          
+          
+          <li data-sidebar-nav-item data-sidebar-nav-query="fahrzeuge">
+            <a class="" href="/dsa5-foundryVTT-wiki/de/de-fahrzeuge">Fahrzeuge</a>
+          </li>
+          
+          
+          
           <li data-sidebar-nav-item data-sidebar-nav-query="kampfsonderfertigkeiten">
             <a class="" href="/dsa5-foundryVTT-wiki/de/de-spezialman%C3%B6ver">Kampfsonderfertigkeiten</a>
           </li>
@@ -294,6 +307,12 @@
           
           
           
+          <li data-sidebar-nav-item data-sidebar-nav-query="pc-schnellleiste">
+            <a class="" href="/dsa5-foundryVTT-wiki/de/de-sc-schnellleiste">PC-Schnellleiste</a>
+          </li>
+          
+          
+          
           <li data-sidebar-nav-item data-sidebar-nav-query="vergleichende proben">
             <a class="" href="/dsa5-foundryVTT-wiki/de/de-vergleichende-proben">Vergleichende Proben</a>
           </li>
@@ -314,6 +333,12 @@
           
           <li data-sidebar-nav-item data-sidebar-nav-query="beschwörung">
             <a class="" href="/dsa5-foundryVTT-wiki/de/de-beschwoerung">Beschwörung</a>
+          </li>
+          
+          
+          
+          <li data-sidebar-nav-item data-sidebar-nav-query="kooperative magie">
+            <a class="" href="/dsa5-foundryVTT-wiki/de/de-kooperative-magie">Kooperative Magie</a>
           </li>
           
           
@@ -405,6 +430,12 @@
           
           <li data-sidebar-nav-item data-sidebar-nav-query="artefakte verzaubern">
             <a class="" href="/dsa5-foundryVTT-wiki/de/de-artefakte-verzaubern">Artefakte verzaubern</a>
+          </li>
+          
+          
+          
+          <li data-sidebar-nav-item data-sidebar-nav-query="magische analyse">
+            <a class="" href="/dsa5-foundryVTT-wiki/de/de-magische-analyse">Magische Analyse</a>
           </li>
           
         </ul>
@@ -514,81 +545,97 @@
       <article class="page-content prose">
         <h1 id="spieler-menü">Spieler Menü</h1>
 
-<p>Das Spieler Menü ist ein mächtiges Werkzeug, das komplexe Regelmechanismen automatisiert und Spielern (sowie dem Spielleiter) hilft, aufwendige Proben und Vorgänge zu verwalten.</p>
+<p><em>Zuletzt bearbeitet: 10.2026</em></p>
+
+<p>Das Spieler Menü automatisiert komplexe Regelmechanismen: Beschwörung, Alchimie, Artefaktzauberei und Handwerk. Reiter erscheinen je nach installierten Modulen und den Talenten des gewählten Akteurs.</p>
 
 <h2 id="zugriff">Zugriff</h2>
 
-<p>Das Menü ist über die Werkzeugleiste am linken Bildschirmrand erreichbar:</p>
-<ol>
-  <li>Wähle die <strong>DSA Menü</strong> Ebene (Icon: <code class="language-plaintext highlighter-rouge">DSA Logo</code> oder ähnlich).</li>
-  <li>Klicke auf das <strong>Spieler Menü</strong> Werkzeug (Icon: <code class="language-plaintext highlighter-rouge">Person mit Zahnrad</code> / <code class="language-plaintext highlighter-rouge">fas fa-dsa5-player</code>).</li>
-</ol>
+<ul>
+  <li>Linke Szenenleiste → <strong>Spieler Menü</strong> (DSA-Hut-Zauberer)</li>
+  <li>Begleiterreiter <strong>Beschwörung starten</strong></li>
+  <li>Extra-Flow-Button an einer passenden Talentprobe (Kreatur, Waffe oder Rezept auf den Dialog ziehen)</li>
+</ul>
 
-<p><img src="de/images/de-spieler-menue-overview.webp" alt="Spieler-Menü Übersicht" /></p>
+<p>Ist kein Akteur gewählt, zeigt der Kopf <strong>Akteur auswählen</strong> mit Porträts. Akteur hineinziehen oder aus der Liste wählen. Fähigkeitsabzeichen unter dem Namen springen zum passenden Reiter (Beschwörer, Alchimist, Schmied, Artefaktzauberer).</p>
+
+<p>Geführte <strong>nächster Schritt</strong>-Hinweise sagen, was als Nächstes kommt. Tooltips erklären die Steuerung.</p>
+
+<p><img src="/dsa5-foundryVTT-wiki/de/images/de-spieler-menue.webp" alt="Spieler Menü" /></p>
 
 <h2 id="funktionen">Funktionen</h2>
 
-<p>Das Menü ist in verschiedene Bereiche unterteilt, die je nach Bedarf genutzt werden können.</p>
+<h3 id="1-beschwörung">1. Beschwörung</h3>
 
-<h3 id="1-beschwörung-elementare--dämonen">1. Beschwörung (Elementare &amp; Dämonen)</h3>
-<p>Dieser Bereich hilft bei der Beschwörung von Wesenheiten.</p>
+<p>Siehe <a href="/dsa5-foundryVTT-wiki/de/de-beschwoerung">Beschwörung</a>. Zirkelhelfer für einen Beschwörerzirkel wählst du hier (höchstens sieben). Siehe <a href="/dsa5-foundryVTT-wiki/de/de-kooperative-magie">Kooperative Magie</a>.</p>
 
-<ul>
-  <li><strong>Vorbereitung</strong>: Ziehe den beschwörenden Charakter (Dich selbst) in das Menü (falls nicht automatisch ausgewählt).</li>
-  <li><strong>Wesen auswählen</strong>: Ziehe das Wesen, das du beschwören möchtest (z.B. aus dem Kompendium), per Drag &amp; Drop in den Beschwörungsbereich.</li>
-  <li><strong>Zauberwahl</strong>: Wähle den passenden Zauber (z.B. <em>Invocatio Minor</em>, <em>Manifesto</em>).</li>
-  <li><strong>Modifikationen</strong>:
-    <ul>
-      <li>Du kannst verschiedene Verbesserungen für das beschworene Wesen auswählen (z.B. bessere Attacke, Rüstungsschutz).</li>
-      <li>Das System berechnet automatisch die Erschwernis der Probe und die Kosten (AsP).</li>
-    </ul>
-  </li>
-  <li><strong>Probe</strong>: Ein Klick auf den Würfel führt die Beschwörungsprobe durch. Bei Erfolg wird das Wesen mit den gewählten Werten erstellt (oder die Werte werden angezeigt).</li>
-</ul>
+<h3 id="2-alchimie-grundregelwerk">2. Alchimie (Grundregelwerk)</h3>
 
-<p><img src="de/images/de-spieler-menue-summoning.webp" alt="Beschwörung im Spieler-Menü" /></p>
-
-<h3 id="2-alchimie-tränke-brauen">2. Alchimie (Tränke brauen)</h3>
-<p>Ein Helfer für die Herstellung von Tränken und Elixieren.</p>
+<p>Helfer für Tränke und Elixiere. Siehe <a href="/dsa5-foundryVTT-wiki/de/de-alchimie">Alchimie</a>.</p>
 
 <ul>
-  <li><strong>Akteur</strong>: Stelle sicher, dass dein Alchimist im Menü aktiv ist.</li>
-  <li><strong>Rezept</strong>: Ziehe ein Rezept (Item) per Drag &amp; Drop in das Menü.</li>
-  <li><strong>Brauvorgang</strong>:
-    <ul>
-      <li>Das Tool unterstützt bei den notwendigen Sammelproben.</li>
-      <li>Es berechnet Qualitätsstufen (QS) und die benötigte Zeit.</li>
-      <li>Bei Misserfolg (Patzer) können entsprechende Tabellen für Nebenwirkungen konsultiert werden.</li>
-    </ul>
-  </li>
+  <li>Aktiver Akteur muss der Alchimist sein (Alchimie FW &gt; 4)</li>
+  <li>Rezept hineinziehen</li>
+  <li>Sammelproben, QS, Zeit, Patzertabellen</li>
 </ul>
 
-<p><img src="de/images/de-spieler-menue-alchemy.webp" alt="Alchimie im Spieler-Menü" /></p>
+<h3 id="3-schmieden--handwerk-aventurisches-kompendium">3. Schmieden &amp; Handwerk (Aventurisches Kompendium)</h3>
 
-<h3 id="3-schmieden--handwerk">3. Schmieden &amp; Handwerk</h3>
-<p>Ähnlich wie die Alchimie unterstützt dieser Bereich bei der Herstellung von Waffen, Rüstungen und anderen Gegenständen.</p>
+<p>Drei Modi:</p>
 
-<ul>
-  <li><strong>Ablauf</strong>:
-    <ol>
-      <li>Handwerker auswählen.</li>
-      <li>Bauplan/Rezept (Waffe/Rüstung) hineinziehen.</li>
-      <li>Materialien und Berufsgeheimnisse (falls nötig) auswählen.</li>
-      <li>Sammelproben würfeln, bis die nötigen QS erreicht sind.</li>
-    </ol>
-  </li>
-</ul>
+<table>
+  <thead>
+    <tr>
+      <th>Modus</th>
+      <th>Bedeutung</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Herstellung</strong></td>
+      <td>Neue Waffe oder Rüstung aus Rezept, Material, Technik, Verbesserungen</td>
+    </tr>
+    <tr>
+      <td><strong>Behandlung</strong></td>
+      <td>Eine <strong>bereits besessene</strong> Waffe, Rüstung oder Munition ändern</td>
+    </tr>
+    <tr>
+      <td><strong>Munition</strong></td>
+      <td>Munition herstellen; Spezialmunition braucht <strong>Geschosshersteller</strong></td>
+    </tr>
+  </tbody>
+</table>
 
-<h3 id="4-artefakte">4. Artefakte</h3>
-<p>(Falls verfügbar) Unterstützung bei der Erschaffung magischer Artefakte (Arcanovi etc.).</p>
+<p>Behandlung wirkt auf das hineingezogene Item (muss editierbar sein). Munition stapelt auf vorhandene Munition, wenn möglich.</p>
+
+<h3 id="4-artefaktzauberei-grundregelwerk">4. Artefaktzauberei (Grundregelwerk)</h3>
+
+<p>Braucht Arcanovi und mindestens einen Zauber. Waffe, Rüstung, Ausrüstung oder Munition <strong>aus jedem besessenen oder editierbaren Dokument</strong> ablegen oder wählen, nicht nur aus dem Inventar des Zauberers. Siehe <a href="/dsa5-foundryVTT-wiki/de/de-artefakte-verzaubern">Artefakte verzaubern</a>.</p>
 
 <h3 id="5-charakter-rechner">5. Charakter-Rechner</h3>
-<p>Ein kleiner Button (oft oben rechts oder im Menü) öffnet den Charakter-Rechner, der hilft, Steigerungskosten (AP) zu berechnen oder Attribute zu planen.</p>
+
+<p>Ein kleiner Button öffnet den Charakter-Rechner für Steigerungskosten (AP) oder Attributplanung.</p>
+
+<p>Verwandt (eigene Wiki-Seiten): <a href="/dsa5-foundryVTT-wiki/de/de-pflanzensuche">Pflanzensuche</a>, <a href="/dsa5-foundryVTT-wiki/de/de-nahrungssuche">Nahrungssuche</a>.</p>
 
 <h2 id="hinweise">Hinweise</h2>
+
 <ul>
-  <li>Viele dieser Funktionen setzen voraus, dass die entsprechenden Talente und Zauber auf dem Charakterbogen vorhanden sind.</li>
-  <li>Drag &amp; Drop ist der Schlüssel zur Bedienung dieses Menüs.</li>
+  <li>Viele Funktionen setzen die passenden Talente und Zauber auf dem Bogen voraus</li>
+  <li><strong>Drag &amp; Drop</strong> ist der Schlüssel</li>
+  <li>Das Menü merkt sich den letzten aktiven Charakter</li>
+  <li>Einige Reiter brauchen Zusatzmodule</li>
+</ul>
+
+<h2 id="siehe-auch">Siehe auch</h2>
+
+<ul>
+  <li><a href="/dsa5-foundryVTT-wiki/de/de-beschwoerung">Beschwörung</a></li>
+  <li><a href="/dsa5-foundryVTT-wiki/de/de-alchimie">Alchimie</a></li>
+  <li><a href="/dsa5-foundryVTT-wiki/de/de-artefakte-verzaubern">Artefakte verzaubern</a></li>
+  <li><a href="/dsa5-foundryVTT-wiki/de/de-kooperative-magie">Kooperative Magie</a></li>
+  <li><a href="/dsa5-foundryVTT-wiki/de/de-Meister-Menue">Meister-Menü</a></li>
+  <li><a href="/dsa5-foundryVTT-wiki/de/de-Charakterbogen">Charakterbogen</a></li>
 </ul>
 
       </article>

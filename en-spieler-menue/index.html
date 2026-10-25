@@ -21,10 +21,11 @@
     </div>
     
     
+    
     <div class="sidebar-mobile-bar shell">
       <button type="button" class="sidebar-toggle" aria-expanded="false" aria-controls="sidebar-nav" data-sidebar-toggle>
         <span class="sidebar-toggle-icon" aria-hidden="true"><span></span></span>
-        <span class="sidebar-toggle-label">Section navigation</span>
+        <span class="sidebar-toggle-label">Navigation</span>
       </button>
     </div>
     
@@ -32,7 +33,7 @@
   
   <div class="sidebar-backdrop" data-sidebar-backdrop hidden></div>
   <div class="shell docs-page-frame with-sidebar">
-    <aside id="sidebar-nav" class="sidebar" aria-label="Section navigation">
+    <aside id="sidebar-nav" class="sidebar" aria-label="Navigation">
       
       <div class="sidebar-search-wrap">
         <label class="sidebar-search-label" for="sidebar-nav-search">Filter navigation</label>
@@ -216,6 +217,18 @@
           
           
           
+          <li data-sidebar-nav-item data-sidebar-nav-query="chases">
+            <a class="" href="/dsa5-foundryVTT-wiki/en-verfolgungsjagd">Chases</a>
+          </li>
+          
+          
+          
+          <li data-sidebar-nav-item data-sidebar-nav-query="vehicles">
+            <a class="" href="/dsa5-foundryVTT-wiki/en-fahrzeuge">Vehicles</a>
+          </li>
+          
+          
+          
           <li data-sidebar-nav-item data-sidebar-nav-query="combat maneuvers">
             <a class="" href="/dsa5-foundryVTT-wiki/en-spezialman%C3%B6ver">Combat Maneuvers</a>
           </li>
@@ -294,6 +307,12 @@
           
           
           
+          <li data-sidebar-nav-item data-sidebar-nav-query="pc quickbar">
+            <a class="" href="/dsa5-foundryVTT-wiki/en-sc-schnellleiste">PC Quickbar</a>
+          </li>
+          
+          
+          
           <li data-sidebar-nav-item data-sidebar-nav-query="comparative checks">
             <a class="" href="/dsa5-foundryVTT-wiki/en-vergleichende-proben">Comparative Checks</a>
           </li>
@@ -314,6 +333,12 @@
           
           <li data-sidebar-nav-item data-sidebar-nav-query="summoning">
             <a class="" href="/dsa5-foundryVTT-wiki/en-beschwoerung">Summoning</a>
+          </li>
+          
+          
+          
+          <li data-sidebar-nav-item data-sidebar-nav-query="cooperative magic">
+            <a class="" href="/dsa5-foundryVTT-wiki/en-kooperative-magie">Cooperative Magic</a>
           </li>
           
           
@@ -405,6 +430,12 @@
           
           <li data-sidebar-nav-item data-sidebar-nav-query="enchanting">
             <a class="" href="/dsa5-foundryVTT-wiki/en-artefakte-verzaubern">Enchanting</a>
+          </li>
+          
+          
+          
+          <li data-sidebar-nav-item data-sidebar-nav-query="magical analysis">
+            <a class="" href="/dsa5-foundryVTT-wiki/en-magische-analyse">Magical Analysis</a>
           </li>
           
         </ul>
@@ -514,138 +545,93 @@
       <article class="page-content prose">
         <h1 id="player-menu">Player Menu</h1>
 
-<p><em>Last updated: 01.2025</em></p>
+<p><em>Last updated: 10.2026</em></p>
 
-<p>The Player Menu is a powerful tool that automates complex rule mechanisms and helps players (as well as the Game Master) manage elaborate checks and processes.</p>
+<p>The Player Menu automates complex rule mechanisms: summoning, alchemy, artifact magic, and crafting. Tabs appear according to installed modules and the selected actor’s skills.</p>
 
 <h2 id="access">Access</h2>
 
-<p>The menu is accessible via the toolbar on the left edge of the screen:</p>
-<ol>
-  <li>Select the <strong>DSA Menu</strong> layer (Icon: DSA Logo or similar)</li>
-  <li>Click on the <strong>Player Menu</strong> tool (Icon: Person with gear / <code class="language-plaintext highlighter-rouge">fas fa-dsa5-player</code>)</li>
-</ol>
+<ul>
+  <li>Left scene-control bar → <strong>Player Menu</strong> (DSA hat-wizard icon)</li>
+  <li>Companion tab <strong>Start summoning</strong></li>
+  <li>Extra-flow button on a matching skill roll (drop a creature, weapon, or recipe onto the dialog)</li>
+</ul>
 
-<p><img src="images/en-spieler-menue-overview.webp" alt="Player Menu Overview" /></p>
+<p>If no actor is selected, the header shows <strong>Select Actor</strong> with portraits. Drag an actor in, or pick from the list. Capability badges under the name jump to the matching tab (Summoner, Alchemist, Smith, Artifact Mage).</p>
+
+<p>Guided <strong>next step</strong> hints tell you what to do next. Tooltips cover the controls.</p>
 
 <h2 id="functions">Functions</h2>
 
-<p>The menu is divided into different areas that can be used as needed.</p>
+<h3 id="1-summoning">1. Summoning</h3>
 
-<h3 id="1-summoning-elementals--demons">1. Summoning (Elementals &amp; Demons)</h3>
+<p>See <a href="/dsa5-foundryVTT-wiki/en-beschwoerung">Summoning</a>. Circle helpers for a summoning circle are picked here (up to seven). See <a href="/dsa5-foundryVTT-wiki/en-kooperative-magie">Cooperative Magic</a>.</p>
 
-<p>This area helps with the summoning of entities.</p>
+<h3 id="2-alchemy-core-rules">2. Alchemy (Core Rules)</h3>
 
-<ul>
-  <li><strong>Preparation</strong>: Drag the summoning character (yourself) into the menu (if not automatically selected)</li>
-  <li><strong>Select Entity</strong>: Drag the entity you want to summon (e.g., from the compendium) via drag &amp; drop into the summoning area</li>
-  <li><strong>Spell Selection</strong>: Choose the appropriate spell (e.g., <em>Invocatio Minor</em>, <em>Manifesto</em>)</li>
-  <li><strong>Modifications</strong>:
-    <ul>
-      <li>You can select various improvements for the summoned entity (e.g., better attack, armor protection)</li>
-      <li>The system automatically calculates the check penalty and costs (AsP)</li>
-    </ul>
-  </li>
-  <li><strong>Check</strong>: Click on the dice to perform the summoning check. On success, the entity is created with the chosen values (or the values are displayed)</li>
-</ul>
-
-<p><img src="images/en-spieler-menue-summoning.webp" alt="Summoning in Player Menu" /></p>
-
-<h3 id="2-alchemy-brewing-potions">2. Alchemy (Brewing Potions)</h3>
-
-<p>A helper for creating potions and elixirs.</p>
+<p>Helper for brewing potions and elixirs. See <a href="/dsa5-foundryVTT-wiki/en-alchimie">Alchemy</a>.</p>
 
 <ul>
-  <li><strong>Actor</strong>: Make sure your alchemist is active in the menu</li>
-  <li><strong>Recipe</strong>: Drag a recipe (item) via drag &amp; drop into the menu</li>
-  <li><strong>Brewing Process</strong>:
-    <ul>
-      <li>The tool supports the necessary aggregate checks</li>
-      <li>It calculates quality levels (QL) and required time</li>
-      <li>On failure (botch), corresponding tables for side effects can be consulted</li>
-    </ul>
-  </li>
+  <li>Active actor must be the alchemist (Alchemy FW &gt; 4)</li>
+  <li>Drop a recipe</li>
+  <li>Aggregate checks, QL, time, botch tables</li>
 </ul>
 
-<p><img src="images/en-spieler-menue-alchemy.webp" alt="Alchemy in Player Menu" /></p>
+<h3 id="3-smithing--crafting-aventuria-compendium">3. Smithing &amp; Crafting (Aventuria Compendium)</h3>
 
-<h3 id="3-smithing--crafting">3. Smithing &amp; Crafting</h3>
-
-<p>Similar to alchemy, this area supports the creation of weapons, armor, and other items.</p>
-
-<ul>
-  <li><strong>Process</strong>:
-    <ol>
-      <li>Select craftsman</li>
-      <li>Drag in blueprint/recipe (weapon/armor)</li>
-      <li>Select materials and trade secrets (if necessary)</li>
-      <li>Roll aggregate checks until the required QL are reached</li>
-    </ol>
-  </li>
-</ul>
-
-<p><img src="images/en-spieler-menue-crafting.webp" alt="Crafting in Player Menu" /></p>
-
-<h3 id="4-artifacts">4. Artifacts</h3>
-
-<p>(If available) Support for creating magical artifacts (Arcanovi, etc.).</p>
-
-<h3 id="5-character-calculator">5. Character Calculator</h3>
-
-<p>A small button (often top right or in the menu) opens the character calculator, which helps calculate advancement costs (AP) or plan attributes.</p>
-
-<h2 id="menu-sections-overview">Menu Sections Overview</h2>
+<p>Three modes:</p>
 
 <table>
   <thead>
     <tr>
-      <th>Section</th>
-      <th>Purpose</th>
+      <th>Mode</th>
+      <th>What it does</th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <td><strong>Summoning</strong></td>
-      <td>Summon elementals and demons</td>
+      <td><strong>Crafting</strong></td>
+      <td>New weapon or armor from a dropped recipe, material, technique, improvements</td>
     </tr>
     <tr>
-      <td><strong>Alchemy</strong></td>
-      <td>Brew potions and elixirs</td>
+      <td><strong>Treatment</strong></td>
+      <td>Modify an <strong>existing owned</strong> weapon, armor, or ammunition</td>
     </tr>
     <tr>
-      <td><strong>Smithing</strong></td>
-      <td>Craft weapons and armor</td>
-    </tr>
-    <tr>
-      <td><strong>Herbalism</strong></td>
-      <td>Search for plants</td>
-    </tr>
-    <tr>
-      <td><strong>Foraging</strong></td>
-      <td>Hunt and gather food</td>
-    </tr>
-    <tr>
-      <td><strong>Artifacts</strong></td>
-      <td>Create magical items</td>
+      <td><strong>Ammunition</strong></td>
+      <td>Produce ammo; special ammo needs <strong>Projectile Manufacturer</strong></td>
     </tr>
   </tbody>
 </table>
 
+<p>Treatment applies to the item you dropped (must be editable). Ammunition stacks onto an existing ammo item when possible.</p>
+
+<h3 id="4-artifact-magic-core-rules">4. Artifact Magic (Core Rules)</h3>
+
+<p>Requires Arcanovi and at least one spell. Drop or pick a weapon, armor, equipment, or ammunition <strong>from any owned or editable document</strong>, not only the caster’s inventory. See <a href="/dsa5-foundryVTT-wiki/en-artefakte-verzaubern">Enchanting</a>.</p>
+
+<h3 id="5-character-calculator">5. Character Calculator</h3>
+
+<p>A small button opens the character calculator for advancement costs (AP) or planning attributes.</p>
+
+<p>Also related (own wiki pages): <a href="/dsa5-foundryVTT-wiki/en-pflanzensuche">Herbalism</a>, <a href="/dsa5-foundryVTT-wiki/en-nahrungssuche">Foraging</a>.</p>
+
 <h2 id="tips">Tips</h2>
 
 <ul>
-  <li>Many of these functions require the corresponding talents and spells to be present on the character sheet</li>
-  <li><strong>Drag &amp; Drop</strong> is the key to using this menu</li>
-  <li>The menu remembers your last active character</li>
-  <li>Some functions require premium modules (Compendiums) to be installed</li>
+  <li>Many functions require the matching talents and spells on the sheet</li>
+  <li><strong>Drag &amp; Drop</strong> is the key</li>
+  <li>The menu remembers the last active character</li>
+  <li>Some tabs need premium modules</li>
 </ul>
 
-<hr />
+<h2 id="see-also">See also</h2>
 
-<p><strong>See also:</strong></p>
 <ul>
   <li><a href="/dsa5-foundryVTT-wiki/en-beschwoerung">Summoning</a></li>
   <li><a href="/dsa5-foundryVTT-wiki/en-alchimie">Alchemy</a></li>
+  <li><a href="/dsa5-foundryVTT-wiki/en-artefakte-verzaubern">Enchanting</a></li>
+  <li><a href="/dsa5-foundryVTT-wiki/en-kooperative-magie">Cooperative Magic</a></li>
   <li><a href="/dsa5-foundryVTT-wiki/en-meister-menue">GM Menu</a></li>
   <li><a href="/dsa5-foundryVTT-wiki/en-charakterbogen">Character Sheet</a></li>
 </ul>

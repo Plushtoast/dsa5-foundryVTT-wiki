@@ -21,10 +21,11 @@
     </div>
     
     
+    
     <div class="sidebar-mobile-bar shell">
       <button type="button" class="sidebar-toggle" aria-expanded="false" aria-controls="sidebar-nav" data-sidebar-toggle>
         <span class="sidebar-toggle-icon" aria-hidden="true"><span></span></span>
-        <span class="sidebar-toggle-label">Section navigation</span>
+        <span class="sidebar-toggle-label">Navigation</span>
       </button>
     </div>
     
@@ -32,7 +33,7 @@
   
   <div class="sidebar-backdrop" data-sidebar-backdrop hidden></div>
   <div class="shell docs-page-frame with-sidebar">
-    <aside id="sidebar-nav" class="sidebar" aria-label="Section navigation">
+    <aside id="sidebar-nav" class="sidebar" aria-label="Navigation">
       
       <div class="sidebar-search-wrap">
         <label class="sidebar-search-label" for="sidebar-nav-search">Filter navigation</label>
@@ -216,6 +217,18 @@
           
           
           
+          <li data-sidebar-nav-item data-sidebar-nav-query="chases">
+            <a class="" href="/dsa5-foundryVTT-wiki/en-verfolgungsjagd">Chases</a>
+          </li>
+          
+          
+          
+          <li data-sidebar-nav-item data-sidebar-nav-query="vehicles">
+            <a class="" href="/dsa5-foundryVTT-wiki/en-fahrzeuge">Vehicles</a>
+          </li>
+          
+          
+          
           <li data-sidebar-nav-item data-sidebar-nav-query="combat maneuvers">
             <a class="" href="/dsa5-foundryVTT-wiki/en-spezialman%C3%B6ver">Combat Maneuvers</a>
           </li>
@@ -294,6 +307,12 @@
           
           
           
+          <li data-sidebar-nav-item data-sidebar-nav-query="pc quickbar">
+            <a class="" href="/dsa5-foundryVTT-wiki/en-sc-schnellleiste">PC Quickbar</a>
+          </li>
+          
+          
+          
           <li data-sidebar-nav-item data-sidebar-nav-query="comparative checks">
             <a class="" href="/dsa5-foundryVTT-wiki/en-vergleichende-proben">Comparative Checks</a>
           </li>
@@ -314,6 +333,12 @@
           
           <li data-sidebar-nav-item data-sidebar-nav-query="summoning">
             <a class="" href="/dsa5-foundryVTT-wiki/en-beschwoerung">Summoning</a>
+          </li>
+          
+          
+          
+          <li data-sidebar-nav-item data-sidebar-nav-query="cooperative magic">
+            <a class="" href="/dsa5-foundryVTT-wiki/en-kooperative-magie">Cooperative Magic</a>
           </li>
           
           
@@ -405,6 +430,12 @@
           
           <li data-sidebar-nav-item data-sidebar-nav-query="enchanting">
             <a class="" href="/dsa5-foundryVTT-wiki/en-artefakte-verzaubern">Enchanting</a>
+          </li>
+          
+          
+          
+          <li data-sidebar-nav-item data-sidebar-nav-query="magical analysis">
+            <a class="" href="/dsa5-foundryVTT-wiki/en-magische-analyse">Magical Analysis</a>
           </li>
           
         </ul>
@@ -514,6 +545,55 @@
       <article class="page-content prose">
         <h1 id="combat">Combat</h1>
 <p>Combat begins with the GM creating an encounter and the initiative is rolled.</p>
+
+<h2 id="combat-modes">Combat modes</h2>
+
+<p>The Combat Tracker header has a <strong>mode icon</strong> (GM). Click it to switch the encounter. With an empty tracker, <strong>Start combat</strong> lists the same modes.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Mode</th>
+      <th>What it is</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Standard combat</strong></td>
+      <td>Initiative and normal combat</td>
+    </tr>
+    <tr>
+      <td><strong>Brawling</strong></td>
+      <td>Unarmed bruises instead of LP. See <a href="/dsa5-foundryVTT-wiki/en-pruegelei">Brawling</a></td>
+    </tr>
+    <tr>
+      <td><strong>Chase</strong></td>
+      <td>Distance, terrain, catch or escape. See <a href="/dsa5-foundryVTT-wiki/en-verfolgungsjagd">Chases</a></td>
+    </tr>
+    <tr>
+      <td><strong>Vehicle chase</strong></td>
+      <td>Same loop in RE for ships. See <a href="/dsa5-foundryVTT-wiki/en-fahrzeuge">Vehicles</a></td>
+    </tr>
+    <tr>
+      <td><strong>Naval combat (MKR)</strong></td>
+      <td>Mass combat rounds between vehicles</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>The info button next to the mode opens a short rules hint (or the Core Combat chapter if <code class="language-plaintext highlighter-rouge">dsa5-core</code> is installed). Vehicles can only join naval MKR or vehicle chase.</p>
+
+<p>The optional <strong>TDE combat tracker</strong> (token portrait strip) is the same encounter in compact form: portraits, chase actions, MKR phases, and group counts. Enable it in system settings.</p>
+
+<h3 id="groups-and-minions">Groups and minions</h3>
+
+<ul>
+  <li><strong>Auto-group identical unlinked NPCs</strong> — users icon in the tracker header. Off in chase and naval MKR.</li>
+  <li><strong>Group selected tokens</strong> — select tokens on the canvas, right-click a combatant. <strong>Remove from group</strong> on a grouped row.</li>
+  <li>A group collapses to one row with <code class="language-plaintext highlighter-rouge">× living</code>. Ending the turn skips the rest of that group.</li>
+</ul>
+
+<p><strong>Attack of Opportunity</strong> (−4, no defense) is a checkbox on the melee attack dialog. <strong>Surprised</strong> is a condition: the first action against that character is undefended.</p>
 
 <h2 id="differences-between-the-gm-and-the-player">Differences between the GM and the player</h2>
 <p>The combat process differs between player and GM in that the GM must also select the token to attack with beforehand. The easiest way to do this is to double-click the active player in the INI list. This selects the clicked token and opens the character sheet.<br />

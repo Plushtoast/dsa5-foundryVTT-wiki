@@ -21,10 +21,11 @@
     </div>
     
     
+    
     <div class="sidebar-mobile-bar shell">
       <button type="button" class="sidebar-toggle" aria-expanded="false" aria-controls="sidebar-nav" data-sidebar-toggle>
         <span class="sidebar-toggle-icon" aria-hidden="true"><span></span></span>
-        <span class="sidebar-toggle-label">Abschnittsnavigation</span>
+        <span class="sidebar-toggle-label">Navigation</span>
       </button>
     </div>
     
@@ -32,7 +33,7 @@
   
   <div class="sidebar-backdrop" data-sidebar-backdrop hidden></div>
   <div class="shell docs-page-frame with-sidebar">
-    <aside id="sidebar-nav" class="sidebar" aria-label="Abschnittsnavigation">
+    <aside id="sidebar-nav" class="sidebar" aria-label="Navigation">
       
       <div class="sidebar-search-wrap">
         <label class="sidebar-search-label" for="sidebar-nav-search">Navigation filtern</label>
@@ -216,6 +217,18 @@
           
           
           
+          <li data-sidebar-nav-item data-sidebar-nav-query="verfolgungsjagden">
+            <a class="" href="/dsa5-foundryVTT-wiki/de/de-verfolgungsjagd">Verfolgungsjagden</a>
+          </li>
+          
+          
+          
+          <li data-sidebar-nav-item data-sidebar-nav-query="fahrzeuge">
+            <a class="" href="/dsa5-foundryVTT-wiki/de/de-fahrzeuge">Fahrzeuge</a>
+          </li>
+          
+          
+          
           <li data-sidebar-nav-item data-sidebar-nav-query="kampfsonderfertigkeiten">
             <a class="" href="/dsa5-foundryVTT-wiki/de/de-spezialman%C3%B6ver">Kampfsonderfertigkeiten</a>
           </li>
@@ -294,6 +307,12 @@
           
           
           
+          <li data-sidebar-nav-item data-sidebar-nav-query="pc-schnellleiste">
+            <a class="" href="/dsa5-foundryVTT-wiki/de/de-sc-schnellleiste">PC-Schnellleiste</a>
+          </li>
+          
+          
+          
           <li data-sidebar-nav-item data-sidebar-nav-query="vergleichende proben">
             <a class="" href="/dsa5-foundryVTT-wiki/de/de-vergleichende-proben">Vergleichende Proben</a>
           </li>
@@ -314,6 +333,12 @@
           
           <li data-sidebar-nav-item data-sidebar-nav-query="beschwörung">
             <a class="active" href="/dsa5-foundryVTT-wiki/de/de-beschwoerung">Beschwörung</a>
+          </li>
+          
+          
+          
+          <li data-sidebar-nav-item data-sidebar-nav-query="kooperative magie">
+            <a class="" href="/dsa5-foundryVTT-wiki/de/de-kooperative-magie">Kooperative Magie</a>
           </li>
           
           
@@ -405,6 +430,12 @@
           
           <li data-sidebar-nav-item data-sidebar-nav-query="artefakte verzaubern">
             <a class="" href="/dsa5-foundryVTT-wiki/de/de-artefakte-verzaubern">Artefakte verzaubern</a>
+          </li>
+          
+          
+          
+          <li data-sidebar-nav-item data-sidebar-nav-query="magische analyse">
+            <a class="" href="/dsa5-foundryVTT-wiki/de/de-magische-analyse">Magische Analyse</a>
           </li>
           
         </ul>
@@ -514,33 +545,92 @@
       <article class="page-content prose">
         <h1 id="beschwörung">Beschwörung</h1>
 
-<p>Du findest diese Funktion im Spielermenü. Dieses wiederum lässt sich z.B. über die Quickbar auf der linken Seite des GUI öffnen (zu Finden im DSA-Auge Menü).</p>
+<p><em>Zuletzt bearbeitet: 10.2026</em></p>
 
-<p>Um Kreaturen zu beschwören führe folgende Schritte aus:</p>
+<p>Beschwörung liegt im <a href="/dsa5-foundryVTT-wiki/de/de-spieler-menue">Spieler Menü</a>. Du kannst sie auch vom Charakterbogen starten.</p>
 
-<ul>
-  <li>Stelle sicher ein Akteuer ist aktiv im Spielermenü. Falls keiner oder der falsche aktiv ist, ziehe den richtigen Akteur per Drag &amp; Drop auf das Spielermenü. Ggf. musst du hierzu das Linksymbol auf dem Charaktersheet neben dem Namen ziehen.</li>
-  <li>Ziehe per Drag and Drop die zu beschwörende Kreatur als Template auf das Spielermenü (z.B. über das Link Symbol neben dem Namen auf dem Bogen der Kreatur). Du brauchst ggf. vom Spielleiter Rechte für diese Kreatur.</li>
-  <li>Das Tool setzt die Regeln für die jeweilige Kreatur automatisch. Ggf. brauchst du weitere Module um Regeln für bestimmte Gattungen (z.B. Geister) verwenden zu können.</li>
-</ul>
-
-<p><img src="/dsa5-foundryVTT-wiki/de/images/beschwoerung-1.webp" alt="Beschwörung" /></p>
+<h2 id="beschwörung-starten">Beschwörung starten</h2>
 
 <ul>
-  <li>Außerdem erkennt es die notwendigen Fähigkeiten für die Beschwörung der jeweiligen Kreaturenkategorie und zeigt sie dir an.</li>
-  <li>Wähle Erweiterungen und Wesensfähigkeiten</li>
-  <li>Du kannst nun die Modifikatoren ggf. anpassen.</li>
-  <li>Würfle nun die Beschwörungsprobe um die QS die dir für Anpassungen und Dienste zur Verfügung stehen zu bestimmen.</li>
-  <li>Als letzter Schritt, klicke auf Fertigstellen. Der Spielleiter erhält nun ein Popup und muss die Beschwörung mitsamt allen Einstellungen bestätigen.</li>
+  <li>Linke Szenenleiste → <strong>Spieler Menü</strong> → <strong>Beschwörung</strong></li>
+  <li>Begleiterreiter → Hut-Zauberer <strong>Beschwörung starten</strong></li>
+  <li>Rechtsklick auf ein Beschwörungsritual oder einen Zauber auf dem Bogen → <strong>Beschwörung starten</strong></li>
+  <li>Kreatur auf den Begleiterreiter ziehen → <strong>Als Beschwörungsfavorit</strong></li>
 </ul>
 
-<p><img src="/dsa5-foundryVTT-wiki/de/images/beschwoerung-2.webp" alt="Beschwörung" /></p>
+<p><img src="/dsa5-foundryVTT-wiki/de/images/de-beschwoerung.webp" alt="Beschwörung" /></p>
+
+<p>Stelle sicher, dass der Beschwörer der aktive Akteur im Spielermenü ist. Falls nicht, den Akteur hineinziehen (Linksymbol neben dem Namen auf dem Bogen).</p>
+
+<p>Buchmodule ergänzen weitere Wesenstypen (Geister, Feen, Untote, Golems, Chimären, …). Der Kern deckt Dämonen und Elementare ab.</p>
+
+<h2 id="ablauf">Ablauf</h2>
+
+<ol>
+  <li>Wesenstyp wählen.</li>
+  <li>Kreatur hineinziehen (oder Favorit anklicken). Der SL bekommt <strong>Beschwörungsanfrage</strong>.</li>
+  <li>Phase <strong>Ritual</strong>: Ritual wählen (Invocatio, Manifesto, …), optional <strong>Zirkelhelfer</strong> (höchstens sieben; unbekannte Helfer erschweren die Probe des Ausrichters). Siehe <a href="/dsa5-foundryVTT-wiki/de/de-kooperative-magie">Kooperative Magie</a>.</li>
+  <li>Würfeln für QS. QS ist das Budget für Erweiterungen und Dienste.</li>
+  <li>Phase <strong>Erweiterungen</strong>: Verbesserungen, Wesensfähigkeiten, Beschwörungspakete. Jedes kostet 1 QS.</li>
+  <li><strong>Fertigstellen</strong>. Der SL bestätigt. Optional dem Beschwörer Tokenkontrolle geben.</li>
+  <li>Platzieren über <strong>Auf die Karte ziehen</strong>.</li>
+</ol>
+
+<p>Das Tool erkennt die nötigen Fähigkeiten für die jeweilige Wesenkategorie. Rudelbeschwörung gibt es für Dämonen und Elementare, wenn die passende Sonderfertigkeit da ist.</p>
+
+<h2 id="nach-der-beschwörung">Nach der Beschwörung</h2>
+
+<p>Beschworene Wesen erscheinen auf dem <strong>Begleiter</strong>-Reiter des Beschwörers unter <strong>Herbeigerufene Wesen</strong>. Der Token sollte <strong>Akteurdaten verknüpfen</strong> aktiv haben.</p>
+
+<p>Steuerungsmodi:</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Modus</th>
+      <th>Für</th>
+      <th>Zähler</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Dienste</strong></td>
+      <td>Dämonen, Elementare</td>
+      <td>Verbleibende Dienste; verschwinden bei 0; einer geht bei Sonnenaufgang verloren</td>
+    </tr>
+    <tr>
+      <td><strong>Bitten</strong></td>
+      <td>Geister, Feen</td>
+      <td>Überreden je Bitte; verschwinden bei 0</td>
+    </tr>
+    <tr>
+      <td><strong>Loyalität</strong></td>
+      <td>Untote, Golems, Chimären, …</td>
+      <td>Kein Zähler; stattdessen Loyalitätstalent</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>Auf der Begleiterkarte Dienste mit −1 / +1 verbrauchen oder gewähren. Erschöpfte Wesen verschwinden.</p>
+
+<h2 id="aktive-effekte">Aktive Effekte</h2>
+
+<p>Im Effektassistenten eines Aktiven Effekts kannst du die Beschwörung anpassen, zum Beispiel:</p>
 
 <ul>
-  <li>Hat er das getan erscheint im Chat eine entsprechende Bestätigung. Von dort kann die Kreatur per Drag and Drop auf das Spielfeld gezogen werden.</li>
+  <li>Extra <strong>Dienste</strong> für einen Wesenstyp</li>
+  <li>Beschwörungsschwierigkeit</li>
+  <li>AsP-Kosten</li>
 </ul>
 
-<p><img src="/dsa5-foundryVTT-wiki/de/images/beschwoerung-3.webp" alt="Beschwörung" /></p>
+<h2 id="siehe-auch">Siehe auch</h2>
+
+<ul>
+  <li><a href="/dsa5-foundryVTT-wiki/de/de-spieler-menue">Spieler Menü</a></li>
+  <li><a href="/dsa5-foundryVTT-wiki/de/de-kooperative-magie">Kooperative Magie</a></li>
+  <li><a href="/dsa5-foundryVTT-wiki/de/de-npc-kreaturen">NSCs und Kreaturen</a></li>
+  <li><a href="/dsa5-foundryVTT-wiki/de/de-Vertrautentiere">Vertrautentiere</a></li>
+</ul>
 
       </article>
     </div>

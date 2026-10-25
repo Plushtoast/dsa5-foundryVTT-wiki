@@ -21,10 +21,11 @@
     </div>
     
     
+    
     <div class="sidebar-mobile-bar shell">
       <button type="button" class="sidebar-toggle" aria-expanded="false" aria-controls="sidebar-nav" data-sidebar-toggle>
         <span class="sidebar-toggle-icon" aria-hidden="true"><span></span></span>
-        <span class="sidebar-toggle-label">Section navigation</span>
+        <span class="sidebar-toggle-label">Navigation</span>
       </button>
     </div>
     
@@ -32,7 +33,7 @@
   
   <div class="sidebar-backdrop" data-sidebar-backdrop hidden></div>
   <div class="shell docs-page-frame with-sidebar">
-    <aside id="sidebar-nav" class="sidebar" aria-label="Section navigation">
+    <aside id="sidebar-nav" class="sidebar" aria-label="Navigation">
       
       <div class="sidebar-search-wrap">
         <label class="sidebar-search-label" for="sidebar-nav-search">Filter navigation</label>
@@ -216,6 +217,18 @@
           
           
           
+          <li data-sidebar-nav-item data-sidebar-nav-query="chases">
+            <a class="" href="/dsa5-foundryVTT-wiki/en-verfolgungsjagd">Chases</a>
+          </li>
+          
+          
+          
+          <li data-sidebar-nav-item data-sidebar-nav-query="vehicles">
+            <a class="" href="/dsa5-foundryVTT-wiki/en-fahrzeuge">Vehicles</a>
+          </li>
+          
+          
+          
           <li data-sidebar-nav-item data-sidebar-nav-query="combat maneuvers">
             <a class="" href="/dsa5-foundryVTT-wiki/en-spezialman%C3%B6ver">Combat Maneuvers</a>
           </li>
@@ -294,6 +307,12 @@
           
           
           
+          <li data-sidebar-nav-item data-sidebar-nav-query="pc quickbar">
+            <a class="" href="/dsa5-foundryVTT-wiki/en-sc-schnellleiste">PC Quickbar</a>
+          </li>
+          
+          
+          
           <li data-sidebar-nav-item data-sidebar-nav-query="comparative checks">
             <a class="" href="/dsa5-foundryVTT-wiki/en-vergleichende-proben">Comparative Checks</a>
           </li>
@@ -314,6 +333,12 @@
           
           <li data-sidebar-nav-item data-sidebar-nav-query="summoning">
             <a class="" href="/dsa5-foundryVTT-wiki/en-beschwoerung">Summoning</a>
+          </li>
+          
+          
+          
+          <li data-sidebar-nav-item data-sidebar-nav-query="cooperative magic">
+            <a class="" href="/dsa5-foundryVTT-wiki/en-kooperative-magie">Cooperative Magic</a>
           </li>
           
           
@@ -405,6 +430,12 @@
           
           <li data-sidebar-nav-item data-sidebar-nav-query="enchanting">
             <a class="" href="/dsa5-foundryVTT-wiki/en-artefakte-verzaubern">Enchanting</a>
+          </li>
+          
+          
+          
+          <li data-sidebar-nav-item data-sidebar-nav-query="magical analysis">
+            <a class="" href="/dsa5-foundryVTT-wiki/en-magische-analyse">Magical Analysis</a>
           </li>
           
         </ul>
@@ -514,7 +545,7 @@
       <article class="page-content prose">
         <h1 id="calendar--moon-phases">Calendar &amp; Moon Phases</h1>
 
-<p><em>Last updated: 01.2025</em></p>
+<p><em>Last updated: 10.2026</em></p>
 
 <p>The DSA5 system for Foundry VTT features a fully integrated Aventurian calendar. It manages not only the date and time but also calculates moon phases, holidays, and can even automatically control scene lighting.</p>
 
@@ -522,23 +553,27 @@
 
 <p>On the user interface (by default at the top center), you’ll find the calendar widget. It provides a quick overview and basic controls.</p>
 
-<p><img src="images/en-kalender-widget.webp" alt="Calendar Widget" /></p>
+<p><img src="/dsa5-foundryVTT-wiki/images/en-kalender-widget.webp" alt="Calendar Widget" /></p>
 
 <h3 id="widget-functions">Widget Functions</h3>
 
 <ul>
-  <li><strong>Display</strong>: Shows the current date (e.g., “1st Praios 1040 BF”) and time</li>
+  <li><strong>Display</strong>: Shows the current date (e.g., “1st Praios 1040 BF”) and time. Almanac config can switch the widget to a <strong>24-hour</strong> clock instead of the in-game Praios-style formatter.</li>
   <li><strong>Moon Phase</strong>: An icon visualizes the current moon phase (e.g., full moon, new moon)</li>
   <li><strong>Time Controls</strong>:
     <ul>
       <li><code class="language-plaintext highlighter-rouge">&lt;</code> / <code class="language-plaintext highlighter-rouge">&gt;</code>: Jump one day back / forward</li>
       <li><code class="language-plaintext highlighter-rouge">&lt;&lt;</code> / <code class="language-plaintext highlighter-rouge">&gt;&gt;</code>: Jump one month back / forward</li>
       <li>Small arrows or clicking on the time allows finer adjustments</li>
+      <li>Manual �1m / 30m / 1h / 6h / 1d / 1w</li>
     </ul>
   </li>
+  <li><strong>Play / pause</strong>: Time can run in the background (updates every 15 seconds, except in combat and pause). Optional <strong>Remember automatic time between sessions</strong>. Time jumps can animate (works best with Magna Carta).</li>
   <li><strong>Automatic Lighting (Sun/Moon Icon)</strong>: Clicking this icon enables or disables automatic scene brightness adjustment (see below)</li>
   <li><strong>Edit (Pencil/Gear)</strong>: Opens the detailed calendar window</li>
 </ul>
+
+<p>A regeneration roll request can include <strong>Rest duration (hours)</strong>. Finalize then advances world time by that amount. <strong>Normal night</strong> fills 8 hours.</p>
 
 <h2 id="the-calendar-window">The Calendar Window</h2>
 
@@ -559,6 +594,8 @@
 <ul>
   <li><strong>Custom Events</strong>: You can add new events via the <code class="language-plaintext highlighter-rouge">+</code> symbol. These are technically stored as journal entries</li>
   <li><strong>Categories</strong>: Events can be categorized (e.g., Religious, Secular)</li>
+  <li>Toggle <strong>Timeline</strong> (vertical list) or <strong>Calendar</strong> (month grid of square day cells with compact event chips)</li>
+  <li>Location pickers on events resolve against the Locations tab</li>
 </ul>
 
 <h3 id="3-dramatis-personae">3. Dramatis Personae</h3>
@@ -568,14 +605,45 @@
   <li>It allows creating profiles for important characters</li>
   <li>You can add descriptions, notes (public), and GM notes (secret)</li>
   <li>Relationships and contacts can be linked</li>
+  <li>Actors can be flagged <strong>important</strong> and can have <strong>multiple factions</strong> (comma-separated)</li>
+  <li>Keyboard navigation: arrow keys and Tab</li>
+  <li>Notes can sync (limited) with the actor notes field</li>
 </ul>
 
-<h3 id="4-settings-configuration">4. Settings (Configuration)</h3>
+<h3 id="4-locations">4. Locations</h3>
+
+<p>Inns, temples, ruins, and similar places live next to your NPCs instead of in a random journal pile.</p>
+
+<ul>
+  <li>Journal page type <strong>Location</strong>. Register journals under <strong>Location Journals</strong>.</li>
+  <li>Description, notes, images, parent location, linked Atlas marker or journal, <strong>Show on map</strong></li>
+  <li>Hide the full entry from players until they are meant to know the place exists. Reveal notifies them.</li>
+  <li>Location pickers on quests, events, and similar resolve against this list.</li>
+  <li>Works best with <strong>Magna Carta Aventuria</strong>, which can reference places, seas, and academies.</li>
+</ul>
+
+<p>See <a href="/dsa5-foundryVTT-wiki/en-journal-seiten">Journal Pages</a>.</p>
+
+<h3 id="5-quests">5. Quests</h3>
+
+<ul>
+  <li>Cycle quests through <strong>Open</strong>, <strong>Ended</strong>, and <strong>Failed</strong> from the Almanac or quest journal without opening the edit form.</li>
+  <li>New quests and objectives start <strong>hidden</strong>. Revealing notifies players of the current state; later changes keep notifying while it remains visible.</li>
+  <li>Optional quest images, linked content, drag-and-drop objective reorder in edit view.</li>
+  <li>Incomplete dates are allowed. Empty descriptions stay out of the Almanac.</li>
+  <li>Filter <strong>Open only</strong> hides resolved quests.</li>
+  <li>Optional quest popups (with sound).</li>
+</ul>
+
+<h3 id="6-settings-configuration">6. Settings (Configuration)</h3>
 
 <p>Here the Game Master can adjust the calendar’s behavior.</p>
 <ul>
   <li><strong>Calendar Choice</strong>: Selection of the calendar system used (default: Aventurian Calendar)</li>
   <li><strong>Moon</strong>: Settings for the moon cycle</li>
+  <li><strong>Widget Time Format</strong>: 24-hour or in-game clock</li>
+  <li><strong>Player Feature Visibility</strong>: which Almanac tabs players see</li>
+  <li>Player date display: exact time, rough time of day, or date only</li>
 </ul>
 
 <h2 id="automatic-lighting">Automatic Lighting</h2>
@@ -619,6 +687,8 @@
   <li><a href="/dsa5-foundryVTT-wiki/en-journal-seiten">Journal Pages</a></li>
   <li><a href="/dsa5-foundryVTT-wiki/en-Meister-Menue-Szeneneinstellungen">Scene Settings</a></li>
   <li><a href="/dsa5-foundryVTT-wiki/en-sicht_und_licht">Sight and Light</a></li>
+  <li><a href="/dsa5-foundryVTT-wiki/en-regeneration">Regeneration</a></li>
+  <li><a href="/dsa5-foundryVTT-wiki/en-sc-schnellleiste">PC Quickbar</a></li>
 </ul>
 
       </article>

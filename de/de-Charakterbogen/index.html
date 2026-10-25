@@ -21,10 +21,11 @@
     </div>
     
     
+    
     <div class="sidebar-mobile-bar shell">
       <button type="button" class="sidebar-toggle" aria-expanded="false" aria-controls="sidebar-nav" data-sidebar-toggle>
         <span class="sidebar-toggle-icon" aria-hidden="true"><span></span></span>
-        <span class="sidebar-toggle-label">Abschnittsnavigation</span>
+        <span class="sidebar-toggle-label">Navigation</span>
       </button>
     </div>
     
@@ -32,7 +33,7 @@
   
   <div class="sidebar-backdrop" data-sidebar-backdrop hidden></div>
   <div class="shell docs-page-frame with-sidebar">
-    <aside id="sidebar-nav" class="sidebar" aria-label="Abschnittsnavigation">
+    <aside id="sidebar-nav" class="sidebar" aria-label="Navigation">
       
       <div class="sidebar-search-wrap">
         <label class="sidebar-search-label" for="sidebar-nav-search">Navigation filtern</label>
@@ -216,6 +217,18 @@
           
           
           
+          <li data-sidebar-nav-item data-sidebar-nav-query="verfolgungsjagden">
+            <a class="" href="/dsa5-foundryVTT-wiki/de/de-verfolgungsjagd">Verfolgungsjagden</a>
+          </li>
+          
+          
+          
+          <li data-sidebar-nav-item data-sidebar-nav-query="fahrzeuge">
+            <a class="" href="/dsa5-foundryVTT-wiki/de/de-fahrzeuge">Fahrzeuge</a>
+          </li>
+          
+          
+          
           <li data-sidebar-nav-item data-sidebar-nav-query="kampfsonderfertigkeiten">
             <a class="" href="/dsa5-foundryVTT-wiki/de/de-spezialman%C3%B6ver">Kampfsonderfertigkeiten</a>
           </li>
@@ -294,6 +307,12 @@
           
           
           
+          <li data-sidebar-nav-item data-sidebar-nav-query="pc-schnellleiste">
+            <a class="" href="/dsa5-foundryVTT-wiki/de/de-sc-schnellleiste">PC-Schnellleiste</a>
+          </li>
+          
+          
+          
           <li data-sidebar-nav-item data-sidebar-nav-query="vergleichende proben">
             <a class="" href="/dsa5-foundryVTT-wiki/de/de-vergleichende-proben">Vergleichende Proben</a>
           </li>
@@ -314,6 +333,12 @@
           
           <li data-sidebar-nav-item data-sidebar-nav-query="beschwörung">
             <a class="" href="/dsa5-foundryVTT-wiki/de/de-beschwoerung">Beschwörung</a>
+          </li>
+          
+          
+          
+          <li data-sidebar-nav-item data-sidebar-nav-query="kooperative magie">
+            <a class="" href="/dsa5-foundryVTT-wiki/de/de-kooperative-magie">Kooperative Magie</a>
           </li>
           
           
@@ -405,6 +430,12 @@
           
           <li data-sidebar-nav-item data-sidebar-nav-query="artefakte verzaubern">
             <a class="" href="/dsa5-foundryVTT-wiki/de/de-artefakte-verzaubern">Artefakte verzaubern</a>
+          </li>
+          
+          
+          
+          <li data-sidebar-nav-item data-sidebar-nav-query="magische analyse">
+            <a class="" href="/dsa5-foundryVTT-wiki/de/de-magische-analyse">Magische Analyse</a>
           </li>
           
         </ul>
@@ -622,22 +653,22 @@ die bei der Erstellung oder später aus der Bibliothek auf den Helden gezogen we
 <p><img src="/dsa5-foundryVTT-wiki/de/images/de-charakterbogen_6.webp" alt="Eigenschaften" /></p>
 
 <h2 id="5-ausrüstung">5. Ausrüstung</h2>
-<p>Im Ausrüstungsbogen wird das Inventar des Charakters verwaltet. Hier sind alle Items sichtbar, die dem Charakter zugewiesen sind.
+<p>Der Ausrüstungsreiter verhält sich wie die <a href="/dsa5-foundryVTT-wiki/de/de-Bibliothek">Bibliothek</a>: Kategorie-Tabs, Filter und mehrere Ansichten. Hier sind alle Items sichtbar, die dem Charakter zugewiesen sind.
 Um neue Items hinzuzufügen, können diese aus der Bibliothek auf den Charakterbogen gezogen werden. Alternativ können <a href="/dsa5-foundryVTT-wiki/de/de-Eigene_Inhalte_erstellen">Inhalte erstellt werden.</a></p>
 
 <ol>
-  <li><strong>Ausrüstung</strong>: Alle vom Charakter ausgerüteten Gegenstände sortiert in Kategorien (Nahkampfwaffe, Rüstung, Behältnis, Munition etc.).</li>
-  <li><strong>Tragen/Ausrüsten</strong>: Hier wird Ausrüstung auch als “getragen” markiert. Nur so können Waffen und Rüstungen im Kampf verwendet werden. Behälter belasten den Charakter nur, wenn sie auch ausgerüstet sind.</li>
-  <li><strong>Tragkraft Behälter</strong>: Gibt die aktuelle Belastung und maximale Tragkraft eines Behältnises an.</li>
-  <li><strong>Anzahl</strong>: Durch einen Linksklick kann die Zahl erhöht, durch einen Rechtsklick verringert werden.</li>
-  <li><strong>Gewicht</strong>: Berechnet auf Basis der Anzahl und des Einzelgewichts das Gesamtgewicht.</li>
-  <li><strong>Bearbeiten, teilen, Details</strong>: Das Bearbeiten Symbol öffnet den Gegenstand zur Bearbeitung. Die Sprechblase teilt die Infos des Gegenstandes im Chat. <br />
-Über den Pfeil können die Details auf- und zugeklappt werden.</li>
-  <li><strong>Tragekraft</strong>: Die Tragkraft wird automatisch nach DSA 5 Regeln berechnet. Sobald die Tragkraft überschritten wird, erhält der Charakter Belastungsstufen.</li>
-  <li><strong>Geldbeutel</strong>: Hier wird das Geld des Charakters verwendet. (SL Tipp: über den Chat Befehl /getPaid kann der SL allen Charakteren (Token markieren!) Geld als Belohnung auszahlen)</li>
+  <li><strong>Kategorie-Tabs</strong>: Symbol-Tabs für die tatsächlich vorhandenen Itemtypen, plus <strong>Alle</strong>.</li>
+  <li><strong>Filter</strong>: Sortierung nach Name, Gewicht oder Art. Chips für <strong>Angelegt</strong>, <strong>Verzaubert</strong>, <strong>Beschädigt</strong>, <strong>Verbrauchbares</strong>. <strong>Flach</strong> klappt Taschen zu einer Liste auf. Die Suche findet auch Namen <strong>in Taschen</strong>.</li>
+  <li><strong>Ansichten</strong> (pro Nutzer gemerkt): <strong>Liste</strong>, <strong>Kacheln</strong>, <strong>Detail</strong>. Badges zeigen TP, AT/PA, RS, Restladungen und ähnliches.</li>
+  <li><strong>Tragen/Ausrüsten</strong>: Nur so können Waffen und Rüstungen im Kampf verwendet werden. Nicht jede Nahkampfwaffe anlegen, nur damit sie im Kampfreiter steht.</li>
+  <li><strong>Anzahl</strong>: Linksklick erhöht, Rechtsklick verringert.</li>
+  <li><strong>Benutzen</strong>: Klick auf das Bild eines verbrauchbaren Items (Trank, Pflanze, Alkohol, geladene Verzauberung). Mehrere Aktionen öffnen <strong>Aktion wählen</strong>.</li>
+  <li><strong>Waffe bestreichen</strong>: Rechtsklick auf ein Gift → <strong>Waffe bestreichen</strong> → Nahkampf, Fernkampf oder Munition wählen.</li>
+  <li><strong>Tragkraft</strong>: Wird nach DSA-5-Regeln berechnet. Überschreiten gibt Belastung. Klick auf das getragene Gewicht setzt für Begleiter den Packesel-Effekt.</li>
+  <li><strong>Geldbeutel</strong>: Geld in Silbertalern. (SL-Tipp: <code class="language-plaintext highlighter-rouge">/getPaid</code> nach Tokenmarkierung; Würfelformeln sind erlaubt.)</li>
 </ol>
 
-<p><img src="/dsa5-foundryVTT-wiki/de/images/de-charakterbogen_7.webp" alt="Charakterbogen Ausrüstung" /></p>
+<p><img src="/dsa5-foundryVTT-wiki/de/images/de-inventar-bogen.webp" alt="Charakterbogen Ausrüstung" /></p>
 
 <h2 id="6-status">6. Status</h2>
 <p>Das Statusfenster beinhaltet alle für den Charakter aktiven Zustände und Status. Ein paar davon werden automatisch gehandhabt (Bsp.: Schmerz durch Lebenspunkte,
@@ -684,6 +715,7 @@ Belastung durch Rüstung und Ausrüstung.) Soll ein Zustand oder Status entfernt
       <li>Wohlgefällige Talente sollten hier unbedingt eingetragen werden. Achtet auf korrekte Schreibweise. Der Zustand “Entrückung” berücksichtigt diese Einträge.</li>
     </ul>
   </li>
+  <li><strong>Zeremonialgegenstand</strong>: Gleicher Aufbau wie Traditionsartefakte bei Zauberern. Ein markiertes Item als Zeremonialgegenstand wählen, damit passende zeremoniale Sonderfertigkeiten greifen.</li>
   <li><strong>Segnungen</strong></li>
 </ol>
 

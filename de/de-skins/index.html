@@ -21,10 +21,11 @@
     </div>
     
     
+    
     <div class="sidebar-mobile-bar shell">
       <button type="button" class="sidebar-toggle" aria-expanded="false" aria-controls="sidebar-nav" data-sidebar-toggle>
         <span class="sidebar-toggle-icon" aria-hidden="true"><span></span></span>
-        <span class="sidebar-toggle-label">Abschnittsnavigation</span>
+        <span class="sidebar-toggle-label">Navigation</span>
       </button>
     </div>
     
@@ -32,7 +33,7 @@
   
   <div class="sidebar-backdrop" data-sidebar-backdrop hidden></div>
   <div class="shell docs-page-frame with-sidebar">
-    <aside id="sidebar-nav" class="sidebar" aria-label="Abschnittsnavigation">
+    <aside id="sidebar-nav" class="sidebar" aria-label="Navigation">
       
       <div class="sidebar-search-wrap">
         <label class="sidebar-search-label" for="sidebar-nav-search">Navigation filtern</label>
@@ -216,6 +217,18 @@
           
           
           
+          <li data-sidebar-nav-item data-sidebar-nav-query="verfolgungsjagden">
+            <a class="" href="/dsa5-foundryVTT-wiki/de/de-verfolgungsjagd">Verfolgungsjagden</a>
+          </li>
+          
+          
+          
+          <li data-sidebar-nav-item data-sidebar-nav-query="fahrzeuge">
+            <a class="" href="/dsa5-foundryVTT-wiki/de/de-fahrzeuge">Fahrzeuge</a>
+          </li>
+          
+          
+          
           <li data-sidebar-nav-item data-sidebar-nav-query="kampfsonderfertigkeiten">
             <a class="" href="/dsa5-foundryVTT-wiki/de/de-spezialman%C3%B6ver">Kampfsonderfertigkeiten</a>
           </li>
@@ -294,6 +307,12 @@
           
           
           
+          <li data-sidebar-nav-item data-sidebar-nav-query="pc-schnellleiste">
+            <a class="" href="/dsa5-foundryVTT-wiki/de/de-sc-schnellleiste">PC-Schnellleiste</a>
+          </li>
+          
+          
+          
           <li data-sidebar-nav-item data-sidebar-nav-query="vergleichende proben">
             <a class="" href="/dsa5-foundryVTT-wiki/de/de-vergleichende-proben">Vergleichende Proben</a>
           </li>
@@ -314,6 +333,12 @@
           
           <li data-sidebar-nav-item data-sidebar-nav-query="beschwörung">
             <a class="" href="/dsa5-foundryVTT-wiki/de/de-beschwoerung">Beschwörung</a>
+          </li>
+          
+          
+          
+          <li data-sidebar-nav-item data-sidebar-nav-query="kooperative magie">
+            <a class="" href="/dsa5-foundryVTT-wiki/de/de-kooperative-magie">Kooperative Magie</a>
           </li>
           
           
@@ -405,6 +430,12 @@
           
           <li data-sidebar-nav-item data-sidebar-nav-query="artefakte verzaubern">
             <a class="" href="/dsa5-foundryVTT-wiki/de/de-artefakte-verzaubern">Artefakte verzaubern</a>
+          </li>
+          
+          
+          
+          <li data-sidebar-nav-item data-sidebar-nav-query="magische analyse">
+            <a class="" href="/dsa5-foundryVTT-wiki/de/de-magische-analyse">Magische Analyse</a>
           </li>
           
         </ul>
@@ -512,25 +543,48 @@
     </aside>
     <div class="docs-main content-shell">
       <article class="page-content prose">
-        <h1 id="eigene-designs-verwenden">Eigene Designs verwenden</h1>
+        <p>﻿# Eigene Designs verwenden</p>
 
 <p>Es gibt eine Einstellung, um den Skin zu ändern (Gesamtstil für Das Schwarze Auge).</p>
 
-<p><img src="de/images/de-skins-setting.webp" alt="Skin Einstellung" /></p>
+<p><img src="/dsa5-foundryVTT-wiki/de/images/de-skins-setting.webp" alt="Skin Einstellung" /></p>
 
-<p>Derzeit verfügbare Skins sind:</p>
+<p><strong>Einstellungen konfigurieren → DSA5 → Design</strong> (Client). Der Skin folgt außerdem Foundrys <strong>UI-Konfiguration → Farbschema</strong> (Anwendungen/Oberfläche hell/dunkel).</p>
 
-<ul>
-  <li>“immersiv”, war in allen bisherigen Versionen so</li>
-  <li>“immersiv dsa4/5”, Standard, beinhaltet die Layoutänderungen gemäß der neuen DSA5 RSHs</li>
-  <li>“nackt (beta)”, mehr wie der Foundry-Standard, der im Grunde ein abgespeckter Skin ist, damit Modder ihre Skins leichter hinzufügen können</li>
-</ul>
+<table>
+  <thead>
+    <tr>
+      <th>Einstellung</th>
+      <th>Farbschema</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Aventurisch (Standard)</strong></td>
+      <td>Hell und dunkel (zurückgenommen)</td>
+    </tr>
+    <tr>
+      <td><strong>Klassisch – Drachenleder</strong></td>
+      <td>Nur dunkel (verziertes Leder; der Dark-Mode-Skin)</td>
+    </tr>
+    <tr>
+      <td><strong>Klassisch – Pergament</strong></td>
+      <td>Nur hell</td>
+    </tr>
+    <tr>
+      <td><strong>Nackt</strong></td>
+      <td>Nur dunkel, flach / weniger Details</td>
+    </tr>
+  </tbody>
+</table>
 
-<p><img src="de/images/de-skins-immersive.webp" alt="Immersive Skin" /></p>
+<p>Kollidieren Skin und Foundry-Farbschema, bietet ein Dialog die unterstützten Kombinationen. Drachenleder zwingt Charakterbögen auf das dunkle Leder-Thema: Foundry Anwendungen/Oberfläche auf <strong>Dunkel</strong>, dann DSA5 Design auf <strong>Klassisch – Drachenleder</strong>.</p>
 
-<p><img src="de/images/de-skins-naked.webp" alt="Naked Skin" /></p>
+<p>Spieler wählen ihren eigenen Skin. Eigene CSS-Stylesheets kannst du weiter hinzufügen.</p>
 
-<p>Warum haben wir dies hinzugefügt? Es könnte einen “Dark Mode”-Skin in Zukunft geben. Außerdem kannst du jetzt deine eigenen CSS-Stylesheets einfacher hinzufügen und alle eure Spieler können ihren Lieblingsskin selbst auswählen.</p>
+<p><img src="/dsa5-foundryVTT-wiki/de/images/de-skins-immersive.webp" alt="Immersive Skin" /></p>
+
+<p><img src="/dsa5-foundryVTT-wiki/de/images/de-skins-naked.webp" alt="Naked Skin" /></p>
 
 <p>Entwickler, die ihren eigenen Stil erstellen wollen, sollten im Grunde Folgendes tun:</p>
 

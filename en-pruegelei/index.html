@@ -21,10 +21,11 @@
     </div>
     
     
+    
     <div class="sidebar-mobile-bar shell">
       <button type="button" class="sidebar-toggle" aria-expanded="false" aria-controls="sidebar-nav" data-sidebar-toggle>
         <span class="sidebar-toggle-icon" aria-hidden="true"><span></span></span>
-        <span class="sidebar-toggle-label">Section navigation</span>
+        <span class="sidebar-toggle-label">Navigation</span>
       </button>
     </div>
     
@@ -32,7 +33,7 @@
   
   <div class="sidebar-backdrop" data-sidebar-backdrop hidden></div>
   <div class="shell docs-page-frame with-sidebar">
-    <aside id="sidebar-nav" class="sidebar" aria-label="Section navigation">
+    <aside id="sidebar-nav" class="sidebar" aria-label="Navigation">
       
       <div class="sidebar-search-wrap">
         <label class="sidebar-search-label" for="sidebar-nav-search">Filter navigation</label>
@@ -216,6 +217,18 @@
           
           
           
+          <li data-sidebar-nav-item data-sidebar-nav-query="chases">
+            <a class="" href="/dsa5-foundryVTT-wiki/en-verfolgungsjagd">Chases</a>
+          </li>
+          
+          
+          
+          <li data-sidebar-nav-item data-sidebar-nav-query="vehicles">
+            <a class="" href="/dsa5-foundryVTT-wiki/en-fahrzeuge">Vehicles</a>
+          </li>
+          
+          
+          
           <li data-sidebar-nav-item data-sidebar-nav-query="combat maneuvers">
             <a class="" href="/dsa5-foundryVTT-wiki/en-spezialman%C3%B6ver">Combat Maneuvers</a>
           </li>
@@ -294,6 +307,12 @@
           
           
           
+          <li data-sidebar-nav-item data-sidebar-nav-query="pc quickbar">
+            <a class="" href="/dsa5-foundryVTT-wiki/en-sc-schnellleiste">PC Quickbar</a>
+          </li>
+          
+          
+          
           <li data-sidebar-nav-item data-sidebar-nav-query="comparative checks">
             <a class="" href="/dsa5-foundryVTT-wiki/en-vergleichende-proben">Comparative Checks</a>
           </li>
@@ -314,6 +333,12 @@
           
           <li data-sidebar-nav-item data-sidebar-nav-query="summoning">
             <a class="" href="/dsa5-foundryVTT-wiki/en-beschwoerung">Summoning</a>
+          </li>
+          
+          
+          
+          <li data-sidebar-nav-item data-sidebar-nav-query="cooperative magic">
+            <a class="" href="/dsa5-foundryVTT-wiki/en-kooperative-magie">Cooperative Magic</a>
           </li>
           
           
@@ -405,6 +430,12 @@
           
           <li data-sidebar-nav-item data-sidebar-nav-query="enchanting">
             <a class="" href="/dsa5-foundryVTT-wiki/en-artefakte-verzaubern">Enchanting</a>
+          </li>
+          
+          
+          
+          <li data-sidebar-nav-item data-sidebar-nav-query="magical analysis">
+            <a class="" href="/dsa5-foundryVTT-wiki/en-magische-analyse">Magical Analysis</a>
           </li>
           
         </ul>
@@ -514,27 +545,83 @@
       <article class="page-content prose">
         <h1 id="brawling">Brawling</h1>
 
-<p>The special rules for brawling are supported.</p>
+<p><em>Last updated: 10.2026</em></p>
 
-<p>To start a brawl, start a regular combat and convert it to a brawl using the corresponding button (see image).</p>
+<p>Brawling is a combat mode, not a separate encounter. Start a regular fight, then convert it with the mode icon in the Combat Tracker (fist). You can also pick <strong>Brawling</strong> from <strong>Start combat</strong> when the tracker is empty.</p>
 
-<p><img src="images/en-pruegelei-1.webp" alt="Brawl" /></p>
+<p>The rules live in the <em>Master’s Workshop</em> module. Brawl special abilities only work while a brawl is active.</p>
 
-<p>You can also end the brawl using the same button. If actors have received damage, their brawl points will automatically be converted to hit points.</p>
+<h2 id="starting-a-brawl">Starting a Brawl</h2>
 
-<p>When a brawl is activated, all players receive an alternative health bar, deal only brawl points instead of damage points as damage, and suffer daze instead of pain when hit. Additionally, combat special abilities marked as brawl special abilities only function while a brawl is active.</p>
+<p>The GM is asked <strong>Convert combat to brawling</strong>:</p>
 
-<p>The rules for this can also be found in the “Master’s Workshop” module.</p>
+<table>
+  <thead>
+    <tr>
+      <th>Option</th>
+      <th>Meaning</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Take BP from</strong></td>
+      <td><strong>Current LP</strong> (default) or <strong>Maximum LP</strong>. Maximum LP keeps stupor thresholds stable if someone is already wounded.</td>
+    </tr>
+    <tr>
+      <td><strong>Reset BP</strong></td>
+      <td>On by default: discard existing brawling points and set them from the LP source. Uncheck to continue an interrupted brawl.</td>
+    </tr>
+    <tr>
+      <td><strong>Apply post-brawl damage</strong></td>
+      <td>Convert leftover bruises from a previous brawl into real LP <strong>before</strong> the new one starts.</td>
+    </tr>
+    <tr>
+      <td><strong>Disarm everyone</strong></td>
+      <td>On by default: unequip worn melee weapons that are not improvised.</td>
+    </tr>
+  </tbody>
+</table>
 
-<p><img src="images/en-pruegelei-2.webp" alt="Brawl Active" /></p>
+<p>Anyone added to an ongoing brawl is converted with the same unarm setting.</p>
 
-<hr />
+<h2 id="during-the-brawl">During the Brawl</h2>
 
-<p><strong>See also:</strong></p>
+<ul>
+  <li>Hits reduce <strong>Brawling points (BP)</strong>, not LP. Chat apply is <strong>Apply damage as BP</strong>.</li>
+  <li>Actor sheets and tokens show an alternative health bar (<code class="language-plaintext highlighter-rouge">temporaryLeP</code>).</li>
+  <li>Lost BP apply <strong>Stupor (Brawling)</strong> using the same thresholds as pain.</li>
+  <li>Unarmed parry against an armed attacker still takes full weapon damage. A successful brawl attack that is parried by a weapon deals half the defender’s weapon damage to the attacker, unless the attacker’s weapon has <strong>Armed Attack</strong>.</li>
+  <li>Weapons with <strong>Blocks Attacks</strong> can parry armed attacks.</li>
+</ul>
+
+<h2 id="bruises-between-brawls">Bruises Between Brawls</h2>
+
+<p>Leaving brawl mode does <strong>not</strong> automatically clear BP. Stupor stays until BP are cleared. That is the intended way to pause a tavern fight, switch to lethal combat, and come back later.</p>
+
+<p>When ending the brawl (switch mode, or delete the combat), the GM is asked <strong>End brawl</strong>:</p>
+
+<ul>
+  <li><strong>Convert now</strong> — lost BP (<code class="language-plaintext highlighter-rouge">max − current</code>) are multiplied by a draw from <strong>Brawling – Injuries</strong> and applied as real LP. Then BP and stupor are cleared.</li>
+  <li><strong>Keep for later</strong> — token bars switch back to LP; BP remain on the actor.</li>
+</ul>
+
+<p>If combat ends outside brawl mode but leftover BP exist, the same dialog is shown.</p>
+
+<h2 id="clearing-bruises">Clearing Bruises</h2>
+
+<ul>
+  <li>Any regeneration apply (LP/AE/KP) zeros brawling points. A rest always clears bruises.</li>
+  <li>With no combat, the GM footer has <strong>Reset brawling points</strong>. That sets BP to 0 for every actor with a token on the current scene.</li>
+</ul>
+
+<h2 id="see-also">See also</h2>
+
 <ul>
   <li><a href="/dsa5-foundryVTT-wiki/en-kampf">Combat</a></li>
+  <li><a href="/dsa5-foundryVTT-wiki/en-verfolgungsjagd">Chases</a></li>
   <li><a href="/dsa5-foundryVTT-wiki/en-spezialmanöver">Combat Special Abilities</a></li>
   <li><a href="/dsa5-foundryVTT-wiki/en-schadensanwendung">Damage Application</a></li>
+  <li><a href="/dsa5-foundryVTT-wiki/en-regeneration">Regeneration</a></li>
 </ul>
 
       </article>

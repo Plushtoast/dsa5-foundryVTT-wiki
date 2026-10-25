@@ -21,10 +21,11 @@
     </div>
     
     
+    
     <div class="sidebar-mobile-bar shell">
       <button type="button" class="sidebar-toggle" aria-expanded="false" aria-controls="sidebar-nav" data-sidebar-toggle>
         <span class="sidebar-toggle-icon" aria-hidden="true"><span></span></span>
-        <span class="sidebar-toggle-label">Section navigation</span>
+        <span class="sidebar-toggle-label">Navigation</span>
       </button>
     </div>
     
@@ -32,7 +33,7 @@
   
   <div class="sidebar-backdrop" data-sidebar-backdrop hidden></div>
   <div class="shell docs-page-frame with-sidebar">
-    <aside id="sidebar-nav" class="sidebar" aria-label="Section navigation">
+    <aside id="sidebar-nav" class="sidebar" aria-label="Navigation">
       
       <div class="sidebar-search-wrap">
         <label class="sidebar-search-label" for="sidebar-nav-search">Filter navigation</label>
@@ -216,6 +217,18 @@
           
           
           
+          <li data-sidebar-nav-item data-sidebar-nav-query="chases">
+            <a class="" href="/dsa5-foundryVTT-wiki/en-verfolgungsjagd">Chases</a>
+          </li>
+          
+          
+          
+          <li data-sidebar-nav-item data-sidebar-nav-query="vehicles">
+            <a class="" href="/dsa5-foundryVTT-wiki/en-fahrzeuge">Vehicles</a>
+          </li>
+          
+          
+          
           <li data-sidebar-nav-item data-sidebar-nav-query="combat maneuvers">
             <a class="" href="/dsa5-foundryVTT-wiki/en-spezialman%C3%B6ver">Combat Maneuvers</a>
           </li>
@@ -294,6 +307,12 @@
           
           
           
+          <li data-sidebar-nav-item data-sidebar-nav-query="pc quickbar">
+            <a class="" href="/dsa5-foundryVTT-wiki/en-sc-schnellleiste">PC Quickbar</a>
+          </li>
+          
+          
+          
           <li data-sidebar-nav-item data-sidebar-nav-query="comparative checks">
             <a class="" href="/dsa5-foundryVTT-wiki/en-vergleichende-proben">Comparative Checks</a>
           </li>
@@ -314,6 +333,12 @@
           
           <li data-sidebar-nav-item data-sidebar-nav-query="summoning">
             <a class="" href="/dsa5-foundryVTT-wiki/en-beschwoerung">Summoning</a>
+          </li>
+          
+          
+          
+          <li data-sidebar-nav-item data-sidebar-nav-query="cooperative magic">
+            <a class="" href="/dsa5-foundryVTT-wiki/en-kooperative-magie">Cooperative Magic</a>
           </li>
           
           
@@ -405,6 +430,12 @@
           
           <li data-sidebar-nav-item data-sidebar-nav-query="enchanting">
             <a class="" href="/dsa5-foundryVTT-wiki/en-artefakte-verzaubern">Enchanting</a>
+          </li>
+          
+          
+          
+          <li data-sidebar-nav-item data-sidebar-nav-query="magical analysis">
+            <a class="" href="/dsa5-foundryVTT-wiki/en-magische-analyse">Magical Analysis</a>
           </li>
           
         </ul>
@@ -618,28 +649,20 @@ The moon symbol <strong>b)</strong> lets you rest. A pop-up will open and you ca
 </ol>
 
 <h2 id="5-equipment">5. Equipment</h2>
-<p>In the equipment sheet the inventory of the character is administered. All items assigned to the character are visible here.<br />
-To add new items, they can be dragged onto the character sheet from the library. Alternatively, <a href="/dsa5-foundryVTT-wiki/en-eigene_inhalte_erstellen">content can be created.</a><br />
+<p>The equipment tab behaves like the <a href="/dsa5-foundryVTT-wiki/en-bibliothek">Library</a>: category tabs, filters, and several view modes. All items assigned to the character are visible here.<br />
+To add new items, drag them from the library onto the sheet. Alternatively, <a href="/dsa5-foundryVTT-wiki/en-eigene_inhalte_erstellen">content can be created.</a><br />
 <img src="/dsa5-foundryVTT-wiki/images/en-charactersheet-09.webp" alt="" /></p>
 
 <ol>
-  <li><strong>Equipment</strong>: All items equipped by the character, sorted into categories (melee weapon, armor, container, ammo, etc.).<br />
- a. <strong>Worn</strong>: Only weapons and armors marked here can be actively used in combat . Armor that is not worn this way must be carried by the char. If you ever wonder why you are encumbered, equip your armor.
-    <ul>
-      <li>Only equip melee weapons you are actively using. In combat, the correct values for weapon size is calculated, but when you equip everything you own just to have it ready in the combat tab, the code gets confused. You never want confused code. He may start crying, and ain’t nobody got time for that.</li>
-    </ul>
-
-    <p>b. <strong>Amount</strong>: Left-click to increase the number, right-click to decrease it. Handy to simulate that you run out of something. Just set the amount to 0, and increase it when you re-stock.</p>
-
-    <p>c. <strong>Weight</strong>: Calculated based on the amount and the individual weight of an item.</p>
-
-    <p>d. <strong>Edit, Share, Details</strong>: The edit icon opens the item for editing. The speech bubble shares the item’s info in the chat. The arrow can be used to expand and collapse the details.</p>
-  </li>
-  <li>
-    <p><strong>Carrying Capacity</strong>: The carrying capacity is automatically calculated according to TDE 5 rules. As soon as the carrying power is exceeded, the character receives encumbrance levels.</p>
-  </li>
-  <li><strong>Purse</strong>: This is where the chars money is stored. In the Foundry module, all money values are in silver. So 20 Ducats are entered as 200, 5 Haler are entered as 0.5.<br />
-<strong>GM tipp</strong>: via  chat command /getPaid the SL can pay a/some/all character/s money as a reward. Select the corresponding token/s before you enter the command.</li>
+  <li><strong>Category tabs</strong>: Icon tabs for the item types that are actually present, plus <strong>All</strong>.</li>
+  <li><strong>Filters</strong>: Sort by name, weight, or type. Chips for <strong>Equipped</strong>, <strong>Enchanted</strong>, <strong>Damaged</strong>, <strong>Useables</strong>. <strong>Flat</strong> flattens bags into one list. Search also matches names <strong>inside bags</strong>.</li>
+  <li><strong>Views</strong> (remembered per user): <strong>List</strong>, <strong>Grid</strong> (tiles), <strong>Detailed</strong>. Glance badges show TP, AT/PA, PRO, remaining uses, and similar.</li>
+  <li><strong>Worn</strong>: Only weapons and armor marked worn are used in combat. Do not wear every melee weapon you own just to have it on the combat tab.</li>
+  <li><strong>Amount</strong>: Left-click to increase, right-click to decrease.</li>
+  <li><strong>Use</strong>: Click the image of a usable item (consumable, plant, alcohol, charged enchantment). Multiple actions open <strong>Choose an action</strong>.</li>
+  <li><strong>Coat a weapon</strong>: Right-click a poison → <strong>Coat weapon</strong> → pick melee, ranged, or ammunition.</li>
+  <li><strong>Carrying Capacity</strong>: Calculated by TDE 5 rules. Exceeding it applies encumbrance. Click carried weight to apply a pack-mule active effect for companions.</li>
+  <li><strong>Purse</strong>: Money is stored in silver. 20 ducats = 200, 5 hellers = 0.5. GM tip: <code class="language-plaintext highlighter-rouge">/getPaid</code> (roll formulas allowed) after selecting tokens.</li>
 </ol>
 
 <h2 id="6-state">6. State</h2>
@@ -693,6 +716,7 @@ To add new items, they can be dragged onto the character sheet from the library.
       <li>Benevolent talents should definitely be entered here. Pay attention to correct spelling. The state “Rapture” takes these entries into account.</li>
     </ul>
   </li>
+  <li><strong>Ceremonial Item</strong>: Same pattern as tradition artifacts for spellcasters. Pick a flagged item as the ceremonial item so matching ceremonial special abilities apply.</li>
   <li><strong>Blessings</strong></li>
 </ol>
 

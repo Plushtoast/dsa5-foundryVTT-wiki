@@ -21,10 +21,11 @@
     </div>
     
     
+    
     <div class="sidebar-mobile-bar shell">
       <button type="button" class="sidebar-toggle" aria-expanded="false" aria-controls="sidebar-nav" data-sidebar-toggle>
         <span class="sidebar-toggle-icon" aria-hidden="true"><span></span></span>
-        <span class="sidebar-toggle-label">Section navigation</span>
+        <span class="sidebar-toggle-label">Navigation</span>
       </button>
     </div>
     
@@ -32,7 +33,7 @@
   
   <div class="sidebar-backdrop" data-sidebar-backdrop hidden></div>
   <div class="shell docs-page-frame with-sidebar">
-    <aside id="sidebar-nav" class="sidebar" aria-label="Section navigation">
+    <aside id="sidebar-nav" class="sidebar" aria-label="Navigation">
       
       <div class="sidebar-search-wrap">
         <label class="sidebar-search-label" for="sidebar-nav-search">Filter navigation</label>
@@ -216,6 +217,18 @@
           
           
           
+          <li data-sidebar-nav-item data-sidebar-nav-query="chases">
+            <a class="" href="/dsa5-foundryVTT-wiki/en-verfolgungsjagd">Chases</a>
+          </li>
+          
+          
+          
+          <li data-sidebar-nav-item data-sidebar-nav-query="vehicles">
+            <a class="" href="/dsa5-foundryVTT-wiki/en-fahrzeuge">Vehicles</a>
+          </li>
+          
+          
+          
           <li data-sidebar-nav-item data-sidebar-nav-query="combat maneuvers">
             <a class="" href="/dsa5-foundryVTT-wiki/en-spezialman%C3%B6ver">Combat Maneuvers</a>
           </li>
@@ -294,6 +307,12 @@
           
           
           
+          <li data-sidebar-nav-item data-sidebar-nav-query="pc quickbar">
+            <a class="" href="/dsa5-foundryVTT-wiki/en-sc-schnellleiste">PC Quickbar</a>
+          </li>
+          
+          
+          
           <li data-sidebar-nav-item data-sidebar-nav-query="comparative checks">
             <a class="" href="/dsa5-foundryVTT-wiki/en-vergleichende-proben">Comparative Checks</a>
           </li>
@@ -314,6 +333,12 @@
           
           <li data-sidebar-nav-item data-sidebar-nav-query="summoning">
             <a class="" href="/dsa5-foundryVTT-wiki/en-beschwoerung">Summoning</a>
+          </li>
+          
+          
+          
+          <li data-sidebar-nav-item data-sidebar-nav-query="cooperative magic">
+            <a class="" href="/dsa5-foundryVTT-wiki/en-kooperative-magie">Cooperative Magic</a>
           </li>
           
           
@@ -405,6 +430,12 @@
           
           <li data-sidebar-nav-item data-sidebar-nav-query="enchanting">
             <a class="" href="/dsa5-foundryVTT-wiki/en-artefakte-verzaubern">Enchanting</a>
+          </li>
+          
+          
+          
+          <li data-sidebar-nav-item data-sidebar-nav-query="magical analysis">
+            <a class="" href="/dsa5-foundryVTT-wiki/en-magische-analyse">Magical Analysis</a>
           </li>
           
         </ul>
@@ -514,7 +545,7 @@
       <article class="page-content prose">
         <h1 id="fate-points-schips">Fate Points (Schips)</h1>
 
-<p><em>Last updated: 01.2025</em></p>
+<p><em>Last updated: 10.2026</em></p>
 
 <p>Fate Points, often called “Schips” in German, are a valuable resource in DSA5. They allow players to influence fate and correct or improve failed rolls.</p>
 
@@ -526,7 +557,7 @@
   <li>The maximum number of Schips</li>
 </ul>
 
-<p><img src="images/en-schips-display.webp" alt="Schips Display" /></p>
+<p><img src="/dsa5-foundryVTT-wiki/images/en-schips-display.webp" alt="Schips Display" /></p>
 
 <h2 id="using-schips">Using Schips</h2>
 
@@ -566,18 +597,22 @@
   </tbody>
 </table>
 
-<p><img src="images/en-schips-use.webp" alt="Using Schips" /></p>
+<p><img src="/dsa5-foundryVTT-wiki/images/en-schips-use.webp" alt="Using Schips" /></p>
 
 <h3 id="how-to-use-schips">How to Use Schips</h3>
 
 <ol>
   <li>Perform a check (talent, spell, attack, etc.)</li>
   <li>The result appears in chat</li>
-  <li>Right-click on the chat message or use the Schips buttons</li>
-  <li>Select the desired action</li>
-  <li>For “Re-roll,” select the dice to be re-rolled</li>
+  <li>Right-click the chat message ? <strong>Use fate point</strong></li>
+  <li>Pick the pool (personal or group) and a tab: <strong>Reroll</strong>, <strong>Reroll damage</strong>, <strong>Improve result</strong>, <strong>Increase quality level</strong></li>
+  <li>For “Reroll,” select the dice to be re-rolled</li>
   <li>The Schip is automatically deducted</li>
 </ol>
+
+<p>Improve needs the matching fate-point special ability. Improve is +2 on one die. Add QL is +1 QL on a successful non-combat check. Fate rerolls on opposed rolls keep the attack/defense chain instead of leaving a stale damage card.</p>
+
+<p>On a <strong>group sheet</strong>, click pips to spend group chips. The � buttons change the maximum. Group chips fully regenerate only at the end of an adventure.</p>
 
 <h3 id="special-cases">Special Cases</h3>
 
@@ -601,7 +636,7 @@
   <li>Use the <strong>+</strong> and <strong>-</strong> buttons to add or remove Schips</li>
 </ol>
 
-<p><img src="images/en-schips-group.webp" alt="Group Schips" /></p>
+<p><img src="/dsa5-foundryVTT-wiki/images/en-schips-group.webp" alt="Group Schips" /></p>
 
 <h3 id="using-group-schips">Using Group Schips</h3>
 
@@ -610,6 +645,20 @@
   <li><strong>Personal Schip:</strong> Deducted from their own supply</li>
   <li><strong>Group Schip:</strong> Deducted from the group’s shared supply</li>
 </ul>
+
+<h2 id="god-chips-archdemon-chips-and-master-chips">God chips, archdemon chips, and master chips</h2>
+
+<p>With <strong>Gods of Aventuria 2</strong>, the fate app grows extra pools from <em>Fate and Damnation</em>.</p>
+
+<ul>
+  <li>Assigned god and archdemon chips appear as extra pips on the character sheet.</li>
+  <li>In the unified app you can spend <strong>special (god / archdemon)</strong> chips for per-deity or demon actions (rerolls, special 2d6 symbol outcomes).</li>
+  <li>Demon-mark / Nameless tradition blocks <strong>god</strong> chips (not Nameless).</li>
+  <li><strong>Master chips</strong> are a GM pool: answer a spent fate point, force a damage reroll, add +1d6 TP, or fail an attack.</li>
+  <li>God chips do <strong>not</strong> regenerate through special abilities the way regular Schips do. Archdemon chips can apply a regen condition and remove linked conditions. Master chips are GM-managed, not hero rest.</li>
+</ul>
+
+<p>Access is also through the group sheet.</p>
 
 <h2 id="receiving-schips">Receiving Schips</h2>
 
@@ -654,6 +703,7 @@
   <li><a href="/dsa5-foundryVTT-wiki/en-meister-menue">GM Menu</a></li>
   <li><a href="/dsa5-foundryVTT-wiki/en-charakterbogen">Character Sheet</a></li>
   <li><a href="/dsa5-foundryVTT-wiki/en-kampf">Combat</a></li>
+  <li><a href="/dsa5-foundryVTT-wiki/en-sc-schnellleiste">PC Quickbar</a></li>
 </ul>
 
       </article>

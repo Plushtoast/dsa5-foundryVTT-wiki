@@ -21,10 +21,11 @@
     </div>
     
     
+    
     <div class="sidebar-mobile-bar shell">
       <button type="button" class="sidebar-toggle" aria-expanded="false" aria-controls="sidebar-nav" data-sidebar-toggle>
         <span class="sidebar-toggle-icon" aria-hidden="true"><span></span></span>
-        <span class="sidebar-toggle-label">Abschnittsnavigation</span>
+        <span class="sidebar-toggle-label">Navigation</span>
       </button>
     </div>
     
@@ -32,7 +33,7 @@
   
   <div class="sidebar-backdrop" data-sidebar-backdrop hidden></div>
   <div class="shell docs-page-frame with-sidebar">
-    <aside id="sidebar-nav" class="sidebar" aria-label="Abschnittsnavigation">
+    <aside id="sidebar-nav" class="sidebar" aria-label="Navigation">
       
       <div class="sidebar-search-wrap">
         <label class="sidebar-search-label" for="sidebar-nav-search">Navigation filtern</label>
@@ -216,6 +217,18 @@
           
           
           
+          <li data-sidebar-nav-item data-sidebar-nav-query="verfolgungsjagden">
+            <a class="" href="/dsa5-foundryVTT-wiki/de/de-verfolgungsjagd">Verfolgungsjagden</a>
+          </li>
+          
+          
+          
+          <li data-sidebar-nav-item data-sidebar-nav-query="fahrzeuge">
+            <a class="" href="/dsa5-foundryVTT-wiki/de/de-fahrzeuge">Fahrzeuge</a>
+          </li>
+          
+          
+          
           <li data-sidebar-nav-item data-sidebar-nav-query="kampfsonderfertigkeiten">
             <a class="" href="/dsa5-foundryVTT-wiki/de/de-spezialman%C3%B6ver">Kampfsonderfertigkeiten</a>
           </li>
@@ -294,6 +307,12 @@
           
           
           
+          <li data-sidebar-nav-item data-sidebar-nav-query="pc-schnellleiste">
+            <a class="" href="/dsa5-foundryVTT-wiki/de/de-sc-schnellleiste">PC-Schnellleiste</a>
+          </li>
+          
+          
+          
           <li data-sidebar-nav-item data-sidebar-nav-query="vergleichende proben">
             <a class="" href="/dsa5-foundryVTT-wiki/de/de-vergleichende-proben">Vergleichende Proben</a>
           </li>
@@ -314,6 +333,12 @@
           
           <li data-sidebar-nav-item data-sidebar-nav-query="beschwörung">
             <a class="" href="/dsa5-foundryVTT-wiki/de/de-beschwoerung">Beschwörung</a>
+          </li>
+          
+          
+          
+          <li data-sidebar-nav-item data-sidebar-nav-query="kooperative magie">
+            <a class="" href="/dsa5-foundryVTT-wiki/de/de-kooperative-magie">Kooperative Magie</a>
           </li>
           
           
@@ -405,6 +430,12 @@
           
           <li data-sidebar-nav-item data-sidebar-nav-query="artefakte verzaubern">
             <a class="" href="/dsa5-foundryVTT-wiki/de/de-artefakte-verzaubern">Artefakte verzaubern</a>
+          </li>
+          
+          
+          
+          <li data-sidebar-nav-item data-sidebar-nav-query="magische analyse">
+            <a class="" href="/dsa5-foundryVTT-wiki/de/de-magische-analyse">Magische Analyse</a>
           </li>
           
         </ul>
@@ -512,96 +543,165 @@
     </aside>
     <div class="docs-main content-shell">
       <article class="page-content prose">
-        <h1 id="händler-person-und-schatz-charakterbogen">Händler, Person und Schatz Charakterbogen</h1>
-<p>Es gibt einen extra Charakterbogen, mit welchem sich sich Händler, Schätze und einfache Personen abbilden lassen.</p>
+        <h1 id="händler-schatz-und-person">Händler, Schatz und Person</h1>
 
-<p><strong>Anmerkung</strong>: Der Kauf und Austausch der Items zwischen Spieler und Händler/Schatz ist nur möglich, wenn ein Spielleiter im Spiel angemeldet ist! Sonst passiert nichts beim Klick auf kaufen/verkaufen/nehmen!</p>
+<p><em>Zuletzt bearbeitet: 10.2026</em></p>
 
-<p>Um den Charakterbogen zu verwenden müsst ihr wie folgt vorgehen:</p>
-<ol>
-  <li>Erstellt einen neuen Akteur -&gt; <em>Nichtspielercharakter</em></li>
-  <li>Ändert den Charakterbogen über das Zahnrad <em>Blatt konfigurieren</em> zu <em>MerchantSheetDSA5</em>. 
-<strong>Achtung</strong> bitte nicht bei Standard Bogen den Bogen ändern!</li>
-</ol>
+<p>Akteure können Läden, Schatzhaufen, reine Garadan oder normale Personen sein. Kauf und Tausch brauchen einen im Spiel angemeldeten Spielleiter.</p>
 
-<p><img src="/dsa5-foundryVTT-wiki/de/images/de-haendler_0.webp" alt="Händlerbogen auswählen" /></p>
+<h2 id="händler-oder-schatz-anlegen">Händler oder Schatz anlegen</h2>
 
-<ol>
-  <li>Auf dem Händler Tab des Charakters könnt ihr zwischen <em>normale Person</em>, <em>Händler</em> oder <em>Schatz</em> auswählen (2).</li>
-</ol>
+<p>Im Dialog <strong>Akteur erstellen</strong> stehen <strong>Händler</strong>, <strong>Schatz</strong> und <strong>Garadan</strong> neben Charakter / NSC / Kreatur.</p>
 
-<p><img src="/dsa5-foundryVTT-wiki/de/images/de-haendler_1.webp" alt="Händler Typ auswählen" /></p>
+<table>
+  <thead>
+    <tr>
+      <th>Typ</th>
+      <th>Ergebnis</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Händler</strong></td>
+      <td>Leerer NSC-Laden auf dem Händlerbogen. Standard <strong>EINGESCHRÄNKT</strong> für alle Spieler. Keine Werte, keine Profession. Für eine ausgewürfelte Händlerprofession die <a href="/dsa5-foundryVTT-wiki/de/de-Meister-Menue-Zuchtgrube">Zuchtgrube</a> nutzen.</td>
+    </tr>
+    <tr>
+      <td><strong>Schatz</strong></td>
+      <td>Plünderhaufen, bereit zum Mitnehmen.</td>
+    </tr>
+    <tr>
+      <td><strong>Garadan</strong></td>
+      <td>Ikonische Figur ohne Spielwerte (Almanach / Dramatis Personae).</td>
+    </tr>
+  </tbody>
+</table>
 
-<h2 id="spielleiter-umschalten-zu-spieleransicht">Spielleiter: Umschalten zu Spieleransicht</h2>
+<p>Später umstellen: Charakterbogen → <strong>Akteur konfigurieren</strong> → <strong>Akteur &amp; Typus</strong>: Normale Person / Händler / Schatz / Garadan.</p>
 
-<p>Der Spielleiter kann den <em>Begrenzte Ansicht umschalten (Spieleransicht)</em> Button in der rechten oberen Ecke des Charakterbogens verwenden um die Sicht der Spieler auf den Händler zu bekommen.</p>
+<h3 id="zugriff">Zugriff</h3>
 
-<p><img src="/dsa5-foundryVTT-wiki/de/images/de-haendler_2.webp" alt="Ansicht umschalten" /></p>
-
-<h2 id="händler">Händler</h2>
-<ol>
-  <li>Ihr könnt den Multiplikator für den Kaufs- und Verkaufsfaktor des Händlers einstellen (Bsp.: 2 für doppelt, 0.5 für halb)</li>
-  <li>Zum Handeln benötigt der Händler Geld. Sonst können die Spieler ihm nichts verkaufen.</li>
-  <li>Ihr könnt die Ausrüstung einfach aus der Bibliothek zu dem Händler hinzufügen oder über das + einen Dummy hinzufügen und ändern</li>
-  <li>Außerdem gibt es einen Zufällige Auswahl Button um den Händler Random zu befüllen.</li>
-  <li>Wird der Haken beim jeweiligen Spieler gesetzt hat er das Recht beschränkt für den Akteur. Er sieht ihn im Akteurmenü und kann über den Token in der Szene auf das Händlermenü zugreifen.</li>
-  <li>Über den Haken bei <em>Für Spieler verbergen</em> wird der Akteur im Akteurmenü des Spielers nicht mehr angezeigt.</li>
-</ol>
-
-<p><img src="/dsa5-foundryVTT-wiki/de/images/de-haendler_3.webp" alt="Haendler" /></p>
-
-<h3 id="händlermenü-spielersicht">Händlermenü (Spielersicht)</h3>
-<p>Die Spieler können entweder über das Actor Menü auf den Händler zugreifen oder aber direkt in der Szene über den Token. Es öffnet sich dann ein Handelsfenster:</p>
-<ol>
-  <li><strong>Verkaufen</strong>: Verkauft das Item an den Händler zum Preis von dem Wert des Gegenstandes verrechnet mit dem Kauffaktor.</li>
-  <li><strong>Kaufen</strong>: Kauft den Gegenstand mit der Anzahl 1 zu dem angegebenen Preis</li>
-</ol>
-
-<p><img src="/dsa5-foundryVTT-wiki/de/images/de-haendler_4.webp" alt="Haendlermenü" /></p>
-
-<h2 id="schatz">Schatz</h2>
-<ol>
-  <li>Die Spieler haben kompletten Zugriff auf alles was im Schatz zugeordnet ist, auch das Geld.</li>
-  <li>Auch hier kann wieder eine zufällige Auswahl an Gegenständen erstellt werden.</li>
-  <li>Oder aber ihr zieht wie beim Händler alles manuell in den Charakter.</li>
-  <li>Wird der Haken beim jeweiligen Spieler gesetzt hat er das Recht beschränkt für den Akteur. Er sieht ihn im Akteurmenü und kann über den Token in der Szene auf das Händlermenü zugreifen.</li>
-  <li>Über den Haken bei <em>Für Spieler verbergen</em> wird der Akteur im Akteurmenü des Spielers nicht mehr angezeigt.</li>
-  <li>Ist der Haken bei abgeschlossen gesetzt, kann kein Spieler das Schatzmenü öffnen. Beim SL ist der Token mit einem Schloss Symbol gekennzeichnet.</li>
-</ol>
-
-<p><img src="/dsa5-foundryVTT-wiki/de/images/de-haendler_5.webp" alt="Schatz" /></p>
-
-<h3 id="schatzmenü-spielersicht">Schatzmenü (Spielersicht)</h3>
-<p>Die Spieler können entweder über das Actor Menü auf den Schatz zugreifen oder aber direkt in der Szene über den Token. Es öffnet sich dann ein Tauschfenster:</p>
-<ol>
-  <li>Hier können nach Belieben Gegenstände aus dem Inventar des Schatzes genommen werden.</li>
-  <li>Oder ihr legt Gegenstände aus dem Inventar eures Helden darin ab.</li>
-</ol>
-
-<p><img src="/dsa5-foundryVTT-wiki/de/images/de-haendler_6.webp" alt="Schatzmenü" /></p>
-
-<h2 id="person">Person</h2>
-<p>Eine Normale Person hat aus Spielleitersicht alle Charakterwerte eines NSCs. Dieser Bogen kann aber auch von den Spielern geöffnet werden und zeigt dann nur sehr wenig von dem NSC. Dies kann nützlich sein um den Spielern zumindest ein paar Infos zur Verfügung zu stellen.</p>
-
-<h3 id="personenmenü-spielersicht">Personenmenü (Spielersicht)</h3>
-<p>Die Spieler können entweder über das Actor Menü auf die Person zugreifen oder aber direkt in der Szene über den Token. Es öffnet sich dann eine Infoansicht:</p>
 <ul>
-  <li>Es stehen nur Informationen über Name, Spezies, das Charakterbild sowie die Notizenseite (Ohne GM Informationen) zur Verfügung.</li>
+  <li>Spieler brauchen <strong>EINGESCHRÄNKT</strong>. Besitz ist nicht nötig.</li>
+  <li><strong>Für Spieler verbergen</strong> — im Akteurverzeichnis ausblenden; handeln über den Szenentoken (empfohlen). Der Token auf der Szene ändert den Akteur im Verzeichnis nicht, der Laden ist wiederverwendbar.</li>
+  <li><strong>Geld verbergen</strong> — Börse des Händlers vor Spielern verstecken.</li>
+  <li><strong>Abgeschlossen</strong> — Spieler können einen abgeschlossenen Schatz nicht öffnen.</li>
+  <li><strong>Temporär</strong> — Akteur löschen, wenn das Inventar beim Handel leer wird.</li>
 </ul>
 
-<p><img src="/dsa5-foundryVTT-wiki/de/images/de-haendler_7.webp" alt="Personenmenü" /></p>
+<p>Der SL kann oben rechts <strong>Spieleransicht</strong> umschalten, ohne Besitz zu ändern. Avatare im Kopf zeigen, <strong>wer gerade in den Laden schaut</strong>.</p>
 
-<h2 id="garadan">Garadan</h2>
-<p>Wählt ihr Garadan aus, dann erscheint neben den einfachen Personendaten noch eins der Garadan Symboble in der Spieleransicht. Dies ist nützlich um ikonische Charaktere wie Rohaja von Gareth anzulegen.</p>
+<h2 id="händler">Händler</h2>
 
-<p><strong>Anmerkung</strong>: Gebt uns ein Feedback wie wir dieses Feature in der Zukunft verbessern können.</p>
+<p>Kauf- und Verkaufsfaktor einstellen (z. B. 2 für doppelt, 0.5 für halb). Der Händler braucht Geld, sonst können Spieler ihm nichts verkaufen.</p>
 
-<p><img src="/dsa5-foundryVTT-wiki/de/images/de-haendler_8.webp" alt="Garadan - Einstellung" /><br />
-<img src="/dsa5-foundryVTT-wiki/de/images/de-haendler_9.webp" alt="Garadan - Ansicht" /></p>
+<p><img src="/dsa5-foundryVTT-wiki/de/images/de-haendler-laden.webp" alt="Händler Laden" /></p>
 
-<p><em>[x]Zuletzt bearbeitet: 04.11.2021</em><br />
-<em>Neu: Garadan beschreibung hinzugefügt</em>
-<em>Überarbeitet: Bilder ausgetauscht.</em></p>
+<h3 id="waren">Waren</h3>
+
+<p>Im Reiter <strong>Waren</strong>:</p>
+
+<p><img src="/dsa5-foundryVTT-wiki/de/images/de-haendler-lager.webp" alt="Händler Waren" /></p>
+
+<ul>
+  <li>Ausrüstung aus der <a href="/dsa5-foundryVTT-wiki/de/de-Bibliothek">Bibliothek</a> ziehen oder mit <strong>+</strong> einen Dummy anlegen.</li>
+  <li><strong>Befüllen…</strong> öffnet Vorgaben (Umschalt-Klick behält erweiterte Filter):</li>
+</ul>
+
+<table>
+  <thead>
+    <tr>
+      <th>Vorgabe</th>
+      <th>Waren</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Krämer</strong></td>
+      <td>Alltagswaren, Verbrauchbares, Pflanzen</td>
+    </tr>
+    <tr>
+      <td><strong>Waffenschmied</strong></td>
+      <td>Nahkampf, Fernkampf, Rüstung, Munition</td>
+    </tr>
+    <tr>
+      <td><strong>Kräuter</strong></td>
+      <td>Pflanzen, Gifte, Tränke</td>
+    </tr>
+    <tr>
+      <td><strong>Viehmarkt</strong></td>
+      <td>Begleittiere (<code class="language-plaintext highlighter-rouge">Dienstleistung</code> + Viehmarkt)</td>
+    </tr>
+    <tr>
+      <td><strong>Magiewaren</strong></td>
+      <td>Alchimie, Schreibwaren, Bücher</td>
+    </tr>
+    <tr>
+      <td><strong>Taverne</strong></td>
+      <td>Essen, Trinken, Wirtshausdienste</td>
+    </tr>
+    <tr>
+      <td><strong>Eigene Auswahl</strong></td>
+      <td>Aktuelle Häkchen behalten</td>
+    </tr>
+  </tbody>
+</table>
+
+<p><strong>Auffüllen</strong> wiederholt die letzte Befüllung. <strong>Tagesgeschäft</strong> blendet einen Teil der Waren aus und streut die Preise.</p>
+
+<p>Gift, Alkohol und Suchtmittel sind getrennte Warenkategorien, kein gemeinsamer Gifttopf. Hygienefilter (standardmäßig an) lassen Preis 0, verbotene Bücher, Artefakte, einzigartige Waffen, Belagerungswaffen und ähnliches weg.</p>
+
+<p>Zusatzfunktionen würfeln weitere Parameter. Die <strong>Chance auf ein besonderes Stück</strong> tut, was sie verspricht.</p>
+
+<h3 id="spielerstand">Spielerstand</h3>
+
+<p>Spieler öffnen den Händler über das Akteurverzeichnis (falls nicht verborgen) oder über den Szenentoken.</p>
+
+<p><img src="/dsa5-foundryVTT-wiki/de/images/de-haendler-stand.webp" alt="Spielerstand" /></p>
+
+<ul>
+  <li>Kategoriechips aus den vorhandenen Sektionen (plus <strong>Alle</strong>)</li>
+  <li><strong>Bezahlbar</strong> / <strong>Teurer als die Börse</strong></li>
+  <li><strong>Heutige Angebote</strong></li>
+  <li>Sortierung: Angebote, Name, Preis</li>
+  <li>Layout: <strong>Kartenansicht</strong> / <strong>Listenansicht</strong> / <strong>Handelsprotokoll</strong></li>
+</ul>
+
+<p>Linksklick kauft oder verkauft 1, Rechtsklick fragt nach der Menge. Käufer ist der zugeordnete Handelspartner (oder einen eigenen Akteur auf den Bogen ziehen).</p>
+
+<p><strong>Benachrichtigung bei Handel</strong> schreibt beim Schließen eine Chat-Zusammenfassung.</p>
+
+<h3 id="präsentation">Präsentation</h3>
+
+<p><strong>Präsentation</strong> beim Händler (nicht beim Schatz):</p>
+
+<ul>
+  <li>Zeigt nur markierte <strong>heutige Angebote</strong>, groß.</li>
+  <li>Spieler können <strong>nur kaufen</strong> (kein Verkauf).</li>
+  <li>Feilschen wird ausgespielt. Die Spieler sehen nur, was auf dem Tresen liegt. Wenn ihr euch einig seid, den Preis setzen.</li>
+</ul>
+
+<h3 id="dienstleistungen-und-tiere">Dienstleistungen und Tiere</h3>
+
+<p>Itemtyp <strong>Dienstleistungen</strong> hat eine <strong>Dienstleistungsart</strong>: Sonstige, Viehmarkt, Wirtshaus, Schmied, Schreiber, Magierakademie.</p>
+
+<p>Der Kauf einer <strong>Viehmarkt</strong>-Dienstleistung sucht eine Kreatur oder einen NSC gleichen Namens, dupliziert sie und hängt sie als Begleiter an. Existiert keine, wird der Kauf abgebrochen.</p>
+
+<h2 id="schatz">Schatz</h2>
+
+<p>Spieler haben vollen Zugriff auf zugeordnete Gegenstände, inklusive Geld. Zufällig befüllen oder per Hand hineinziehen. <strong>Abgeschlossen</strong> markiert den Token für den SL mit einem Schloss.</p>
+
+<h2 id="person">Person</h2>
+
+<p>Eine normale Person hat für den SL alle NSC-Werte. Spieler, die den Bogen öffnen, sehen Name, Spezies, Porträt und Notizen (ohne SL-Notizen). Nützlich, um ein Gesicht zu zeigen, ohne den Werteblock preiszugeben.</p>
+
+<h2 id="siehe-auch">Siehe auch</h2>
+
+<ul>
+  <li><a href="/dsa5-foundryVTT-wiki/de/de-handel-tausch">Handel und Tausch</a></li>
+  <li><a href="/dsa5-foundryVTT-wiki/de/de-Bibliothek">Bibliothek</a></li>
+  <li><a href="/dsa5-foundryVTT-wiki/de/de-Meister-Menue-Zuchtgrube">Zuchtgrube</a></li>
+  <li><a href="/dsa5-foundryVTT-wiki/de/de-fahrzeuge">Fahrzeuge</a></li>
+</ul>
 
       </article>
     </div>

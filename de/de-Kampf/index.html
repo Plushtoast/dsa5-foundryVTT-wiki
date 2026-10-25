@@ -21,10 +21,11 @@
     </div>
     
     
+    
     <div class="sidebar-mobile-bar shell">
       <button type="button" class="sidebar-toggle" aria-expanded="false" aria-controls="sidebar-nav" data-sidebar-toggle>
         <span class="sidebar-toggle-icon" aria-hidden="true"><span></span></span>
-        <span class="sidebar-toggle-label">Abschnittsnavigation</span>
+        <span class="sidebar-toggle-label">Navigation</span>
       </button>
     </div>
     
@@ -32,7 +33,7 @@
   
   <div class="sidebar-backdrop" data-sidebar-backdrop hidden></div>
   <div class="shell docs-page-frame with-sidebar">
-    <aside id="sidebar-nav" class="sidebar" aria-label="Abschnittsnavigation">
+    <aside id="sidebar-nav" class="sidebar" aria-label="Navigation">
       
       <div class="sidebar-search-wrap">
         <label class="sidebar-search-label" for="sidebar-nav-search">Navigation filtern</label>
@@ -216,6 +217,18 @@
           
           
           
+          <li data-sidebar-nav-item data-sidebar-nav-query="verfolgungsjagden">
+            <a class="" href="/dsa5-foundryVTT-wiki/de/de-verfolgungsjagd">Verfolgungsjagden</a>
+          </li>
+          
+          
+          
+          <li data-sidebar-nav-item data-sidebar-nav-query="fahrzeuge">
+            <a class="" href="/dsa5-foundryVTT-wiki/de/de-fahrzeuge">Fahrzeuge</a>
+          </li>
+          
+          
+          
           <li data-sidebar-nav-item data-sidebar-nav-query="kampfsonderfertigkeiten">
             <a class="" href="/dsa5-foundryVTT-wiki/de/de-spezialman%C3%B6ver">Kampfsonderfertigkeiten</a>
           </li>
@@ -294,6 +307,12 @@
           
           
           
+          <li data-sidebar-nav-item data-sidebar-nav-query="pc-schnellleiste">
+            <a class="" href="/dsa5-foundryVTT-wiki/de/de-sc-schnellleiste">PC-Schnellleiste</a>
+          </li>
+          
+          
+          
           <li data-sidebar-nav-item data-sidebar-nav-query="vergleichende proben">
             <a class="" href="/dsa5-foundryVTT-wiki/de/de-vergleichende-proben">Vergleichende Proben</a>
           </li>
@@ -314,6 +333,12 @@
           
           <li data-sidebar-nav-item data-sidebar-nav-query="beschwörung">
             <a class="" href="/dsa5-foundryVTT-wiki/de/de-beschwoerung">Beschwörung</a>
+          </li>
+          
+          
+          
+          <li data-sidebar-nav-item data-sidebar-nav-query="kooperative magie">
+            <a class="" href="/dsa5-foundryVTT-wiki/de/de-kooperative-magie">Kooperative Magie</a>
           </li>
           
           
@@ -405,6 +430,12 @@
           
           <li data-sidebar-nav-item data-sidebar-nav-query="artefakte verzaubern">
             <a class="" href="/dsa5-foundryVTT-wiki/de/de-artefakte-verzaubern">Artefakte verzaubern</a>
+          </li>
+          
+          
+          
+          <li data-sidebar-nav-item data-sidebar-nav-query="magische analyse">
+            <a class="" href="/dsa5-foundryVTT-wiki/de/de-magische-analyse">Magische Analyse</a>
           </li>
           
         </ul>
@@ -514,6 +545,57 @@
       <article class="page-content prose">
         <h1 id="kampf">Kampf</h1>
 <p>Der Kampf beginnt damit, dass der SL eine <a href="/dsa5-foundryVTT-wiki/de/de-Begegnung_und_Initiative">Begegnung erstellt</a> und die Initiative ausgewürfelt wird.</p>
+
+<h2 id="kampfmodi">Kampfmodi</h2>
+
+<p>Im Kopf des Kampftrackers sitzt ein <strong>Modus-Symbol</strong> (SL). Darüber wechselt ihr die Begegnung. Bei leerem Tracker listet <strong>Kampf starten</strong> dieselben Modi.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Modus</th>
+      <th>Bedeutung</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Normaler Kampf</strong></td>
+      <td>Initiative und normale Kampfregeln</td>
+    </tr>
+    <tr>
+      <td><strong>Prügelei</strong></td>
+      <td>Blessuren statt LeP. Siehe <a href="/dsa5-foundryVTT-wiki/de/de-pruegelei">Prügeleien</a></td>
+    </tr>
+    <tr>
+      <td><strong>Verfolgungsjagd</strong></td>
+      <td>Distanz, Gelände, einholen oder entkommen. Siehe <a href="/dsa5-foundryVTT-wiki/de/de-verfolgungsjagd">Verfolgungsjagden</a></td>
+    </tr>
+    <tr>
+      <td><strong>Fahrzeug-Verfolgungsjagd</strong></td>
+      <td>Derselbe Ablauf in RE für Schiffe. Siehe <a href="/dsa5-foundryVTT-wiki/de/de-fahrzeuge">Fahrzeuge</a></td>
+    </tr>
+    <tr>
+      <td><strong>Seegefecht (MKR)</strong></td>
+      <td>Massenkampfrunden zwischen Fahrzeugen</td>
+    </tr>
+  </tbody>
+</table>
+
+<p><img src="/dsa5-foundryVTT-wiki/de/images/de-kampf-modi.webp" alt="Kampfmodi" /></p>
+
+<p>Der Infobutton neben dem Modus öffnet einen kurzen Regelhinweis (oder das Kampfkapitel aus dem Grundregelwerk, wenn <code class="language-plaintext highlighter-rouge">dsa5-core</code> geladen ist). Fahrzeuge dürfen nur ins Seegefecht oder in die Fahrzeugjagd.</p>
+
+<p>Der optionale <strong>DSA-Kampftracker</strong> (Token-Porträtleiste) ist dieselbe Begegnung in kompakter Form: Porträts, Verfolgungsaktionen, MKR-Phasen und Gruppenzahlen. Einschalten in den Systemeinstellungen.</p>
+
+<h3 id="gruppen-und-minions">Gruppen und Minions</h3>
+
+<ul>
+  <li><strong>Identische unverbundene NSCs gruppieren</strong> — Nutzer-Symbol im Tracker-Kopf. Aus in Jagd und Seegefecht.</li>
+  <li><strong>Ausgewählte Token gruppieren</strong> — Token auf der Karte markieren, Rechtsklick auf einen Teilnehmer. <strong>Aus Gruppe lösen</strong> auf einer gruppierten Zeile.</li>
+  <li>Eine Gruppe klappt auf eine Zeile mit <code class="language-plaintext highlighter-rouge">× lebend</code> zusammen. Zugende überspringt den Rest der Gruppe.</li>
+</ul>
+
+<p><strong>Passierschlag</strong> (−4, keine Verteidigung) ist eine Checkbox im Nahkampfdialog. <strong>Überrascht</strong> ist ein Zustand: die erste Handlung gegen diesen Charakter bleibt ohne Verteidigung.</p>
 
 <h2 id="unterschiede-zwischen-sl-und-spielern">Unterschiede zwischen SL und Spielern</h2>
 <p>Der Kampfablauf unterscheidet sich zwischen Spieler und SL insoweit, als dass der SL den Token, mit dem er angreifen möchte, auch vorher auswählen muss. Am einfachsten erfolgt dies mit einem Doppelklick des aktiven Akteurs in der INI Liste. Dadurch wird der angeklickte Token markiert und der Charakterbogen geöffnet.<br />

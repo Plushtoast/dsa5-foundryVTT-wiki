@@ -21,10 +21,11 @@
     </div>
     
     
+    
     <div class="sidebar-mobile-bar shell">
       <button type="button" class="sidebar-toggle" aria-expanded="false" aria-controls="sidebar-nav" data-sidebar-toggle>
         <span class="sidebar-toggle-icon" aria-hidden="true"><span></span></span>
-        <span class="sidebar-toggle-label">Section navigation</span>
+        <span class="sidebar-toggle-label">Navigation</span>
       </button>
     </div>
     
@@ -32,7 +33,7 @@
   
   <div class="sidebar-backdrop" data-sidebar-backdrop hidden></div>
   <div class="shell docs-page-frame with-sidebar">
-    <aside id="sidebar-nav" class="sidebar" aria-label="Section navigation">
+    <aside id="sidebar-nav" class="sidebar" aria-label="Navigation">
       
       <div class="sidebar-search-wrap">
         <label class="sidebar-search-label" for="sidebar-nav-search">Filter navigation</label>
@@ -216,6 +217,18 @@
           
           
           
+          <li data-sidebar-nav-item data-sidebar-nav-query="chases">
+            <a class="" href="/dsa5-foundryVTT-wiki/en-verfolgungsjagd">Chases</a>
+          </li>
+          
+          
+          
+          <li data-sidebar-nav-item data-sidebar-nav-query="vehicles">
+            <a class="" href="/dsa5-foundryVTT-wiki/en-fahrzeuge">Vehicles</a>
+          </li>
+          
+          
+          
           <li data-sidebar-nav-item data-sidebar-nav-query="combat maneuvers">
             <a class="" href="/dsa5-foundryVTT-wiki/en-spezialman%C3%B6ver">Combat Maneuvers</a>
           </li>
@@ -294,6 +307,12 @@
           
           
           
+          <li data-sidebar-nav-item data-sidebar-nav-query="pc quickbar">
+            <a class="" href="/dsa5-foundryVTT-wiki/en-sc-schnellleiste">PC Quickbar</a>
+          </li>
+          
+          
+          
           <li data-sidebar-nav-item data-sidebar-nav-query="comparative checks">
             <a class="" href="/dsa5-foundryVTT-wiki/en-vergleichende-proben">Comparative Checks</a>
           </li>
@@ -314,6 +333,12 @@
           
           <li data-sidebar-nav-item data-sidebar-nav-query="summoning">
             <a class="active" href="/dsa5-foundryVTT-wiki/en-beschwoerung">Summoning</a>
+          </li>
+          
+          
+          
+          <li data-sidebar-nav-item data-sidebar-nav-query="cooperative magic">
+            <a class="" href="/dsa5-foundryVTT-wiki/en-kooperative-magie">Cooperative Magic</a>
           </li>
           
           
@@ -405,6 +430,12 @@
           
           <li data-sidebar-nav-item data-sidebar-nav-query="enchanting">
             <a class="" href="/dsa5-foundryVTT-wiki/en-artefakte-verzaubern">Enchanting</a>
+          </li>
+          
+          
+          
+          <li data-sidebar-nav-item data-sidebar-nav-query="magical analysis">
+            <a class="" href="/dsa5-foundryVTT-wiki/en-magische-analyse">Magical Analysis</a>
           </li>
           
         </ul>
@@ -514,41 +545,89 @@
       <article class="page-content prose">
         <h1 id="summoning">Summoning</h1>
 
-<p>You can find this function in the Player Menu. This menu can be opened, for example, via the quickbar on the left side of the GUI (found in the DSA Eye Menu).</p>
+<p><em>Last updated: 10.2026</em></p>
 
-<p>To summon creatures, follow these steps:</p>
+<p>Summoning lives in the <a href="/dsa5-foundryVTT-wiki/en-spieler-menue">Player Menu</a>. You can also start it from the actor sheet.</p>
 
-<ul>
-  <li>Make sure an actor is active in the Player Menu. If none or the wrong one is active, drag the correct actor to the Player Menu via drag &amp; drop. You may need to drag the link symbol on the character sheet next to the name.</li>
-  <li>Drag and drop the creature to be summoned as a template to the Player Menu (e.g., via the link symbol next to the name on the creature’s sheet). You may need permission from the Game Master for this creature.</li>
-  <li>The tool automatically applies the rules for the respective creature. You may need additional modules to use rules for certain categories (e.g., spirits).</li>
-</ul>
-
-<p><img src="images/en-beschwoerung-1.webp" alt="Summoning" /></p>
+<h2 id="starting-summoning">Starting Summoning</h2>
 
 <ul>
-  <li>It also recognizes the necessary abilities for summoning the respective creature category and displays them to you.</li>
-  <li>Select extensions and creature abilities</li>
-  <li>You can now adjust the modifiers if needed.</li>
-  <li>Roll the summoning check to determine the QL available for adjustments and services.</li>
-  <li>As the final step, click on Finalize. The Game Master now receives a popup and must confirm the summoning with all settings.</li>
+  <li>Left scene-control bar → <strong>Player Menu</strong> → <strong>Summoning</strong></li>
+  <li>Companion tab → hat-wizard <strong>Start summoning</strong></li>
+  <li>Right-click a summoning ritual or spell on the sheet → <strong>Start summoning</strong></li>
+  <li>Drag a creature onto the companion tab → <strong>As summoning favorite</strong></li>
 </ul>
 
-<p><img src="images/en-beschwoerung-2.webp" alt="Summoning" /></p>
+<p>Make sure the summoner is the active actor in the Player Menu. If not, drag the actor in (link symbol next to the name on the sheet).</p>
+
+<p>Book modules add extra creature types (ghosts, fairies, undead, golems, chimeras, …). Core covers demons and elementals.</p>
+
+<h2 id="workflow">Workflow</h2>
+
+<ol>
+  <li>Pick a creature type.</li>
+  <li>Drag a creature in (or click a favorite). The GM gets <strong>Summoning request</strong>.</li>
+  <li><strong>Ritual</strong> phase: pick the ritual (Invocatio, Manifesto, …), optional <strong>Circle helpers</strong> (up to seven; unknown helpers make the lead roll harder). See <a href="/dsa5-foundryVTT-wiki/en-kooperative-magie">Cooperative Magic</a>.</li>
+  <li>Roll to get QL. QL is a budget for extensions and services.</li>
+  <li><strong>Extensions</strong> phase: improvements, entity abilities, summoning packages. Each costs 1 QL.</li>
+  <li><strong>Finalize</strong>. The GM confirms. Optionally grant the summoner token control.</li>
+  <li>Place via <strong>Drag onto the map</strong>.</li>
+</ol>
+
+<p>The tool recognizes the abilities needed for that creature category. Pack summoning is available for demons and elementals if the matching special ability is present.</p>
+
+<h2 id="after-the-summon">After the Summon</h2>
+
+<p>Summoned creatures appear on the summoner’s <strong>Companion</strong> tab under <strong>Summoned Creatures</strong>. The token should have <strong>Link Actor Data</strong> enabled.</p>
+
+<p>Control modes:</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Mode</th>
+      <th>Used for</th>
+      <th>Counter</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Services</strong></td>
+      <td>Demons, elementals</td>
+      <td>Remaining services; vanish when empty; one lost at sunrise</td>
+    </tr>
+    <tr>
+      <td><strong>Requests</strong></td>
+      <td>Ghosts, fairies</td>
+      <td>Fast-Talk per request; vanish when empty</td>
+    </tr>
+    <tr>
+      <td><strong>Loyalty</strong></td>
+      <td>Undead, golems, chimeras, …</td>
+      <td>No counter; loyalty talent instead</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>On the companion card, spend or grant services with −1 / +1. Exhausted beings vanish.</p>
+
+<h2 id="active-effects">Active Effects</h2>
+
+<p>On an Active Effect, the effect wizard can modify summoning, for example:</p>
 
 <ul>
-  <li>Once confirmed, a corresponding confirmation appears in the chat. From there, the creature can be dragged and dropped onto the battlefield.</li>
+  <li>Extra <strong>services</strong> for a creature type</li>
+  <li>Conjuring difficulty</li>
+  <li>AE cost</li>
 </ul>
 
-<p><img src="images/en-beschwoerung-3.webp" alt="Summoning" /></p>
+<h2 id="see-also">See also</h2>
 
-<hr />
-
-<p><strong>See also:</strong></p>
 <ul>
   <li><a href="/dsa5-foundryVTT-wiki/en-spieler-menue">Player Menu</a></li>
+  <li><a href="/dsa5-foundryVTT-wiki/en-kooperative-magie">Cooperative Magic</a></li>
   <li><a href="/dsa5-foundryVTT-wiki/en-npc-kreaturen">NPCs and Creatures</a></li>
-  <li><a href="/dsa5-foundryVTT-wiki/en-zauber-liturgie-effekt-anwenden">Spells &amp; Liturgies - Apply Effects</a></li>
+  <li><a href="/dsa5-foundryVTT-wiki/en-vertrautentiere">Familiars</a></li>
 </ul>
 
       </article>

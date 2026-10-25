@@ -21,10 +21,11 @@
     </div>
     
     
+    
     <div class="sidebar-mobile-bar shell">
       <button type="button" class="sidebar-toggle" aria-expanded="false" aria-controls="sidebar-nav" data-sidebar-toggle>
         <span class="sidebar-toggle-icon" aria-hidden="true"><span></span></span>
-        <span class="sidebar-toggle-label">Abschnittsnavigation</span>
+        <span class="sidebar-toggle-label">Navigation</span>
       </button>
     </div>
     
@@ -32,7 +33,7 @@
   
   <div class="sidebar-backdrop" data-sidebar-backdrop hidden></div>
   <div class="shell docs-page-frame with-sidebar">
-    <aside id="sidebar-nav" class="sidebar" aria-label="Abschnittsnavigation">
+    <aside id="sidebar-nav" class="sidebar" aria-label="Navigation">
       
       <div class="sidebar-search-wrap">
         <label class="sidebar-search-label" for="sidebar-nav-search">Navigation filtern</label>
@@ -216,6 +217,18 @@
           
           
           
+          <li data-sidebar-nav-item data-sidebar-nav-query="verfolgungsjagden">
+            <a class="" href="/dsa5-foundryVTT-wiki/de/de-verfolgungsjagd">Verfolgungsjagden</a>
+          </li>
+          
+          
+          
+          <li data-sidebar-nav-item data-sidebar-nav-query="fahrzeuge">
+            <a class="" href="/dsa5-foundryVTT-wiki/de/de-fahrzeuge">Fahrzeuge</a>
+          </li>
+          
+          
+          
           <li data-sidebar-nav-item data-sidebar-nav-query="kampfsonderfertigkeiten">
             <a class="" href="/dsa5-foundryVTT-wiki/de/de-spezialman%C3%B6ver">Kampfsonderfertigkeiten</a>
           </li>
@@ -294,6 +307,12 @@
           
           
           
+          <li data-sidebar-nav-item data-sidebar-nav-query="pc-schnellleiste">
+            <a class="" href="/dsa5-foundryVTT-wiki/de/de-sc-schnellleiste">PC-Schnellleiste</a>
+          </li>
+          
+          
+          
           <li data-sidebar-nav-item data-sidebar-nav-query="vergleichende proben">
             <a class="" href="/dsa5-foundryVTT-wiki/de/de-vergleichende-proben">Vergleichende Proben</a>
           </li>
@@ -314,6 +333,12 @@
           
           <li data-sidebar-nav-item data-sidebar-nav-query="beschwörung">
             <a class="" href="/dsa5-foundryVTT-wiki/de/de-beschwoerung">Beschwörung</a>
+          </li>
+          
+          
+          
+          <li data-sidebar-nav-item data-sidebar-nav-query="kooperative magie">
+            <a class="" href="/dsa5-foundryVTT-wiki/de/de-kooperative-magie">Kooperative Magie</a>
           </li>
           
           
@@ -405,6 +430,12 @@
           
           <li data-sidebar-nav-item data-sidebar-nav-query="artefakte verzaubern">
             <a class="" href="/dsa5-foundryVTT-wiki/de/de-artefakte-verzaubern">Artefakte verzaubern</a>
+          </li>
+          
+          
+          
+          <li data-sidebar-nav-item data-sidebar-nav-query="magische analyse">
+            <a class="" href="/dsa5-foundryVTT-wiki/de/de-magische-analyse">Magische Analyse</a>
           </li>
           
         </ul>
@@ -520,28 +551,34 @@
 
 <p>Auf der Benutzeroberfläche (standardmäßig oben in der mitte) findest du das Kalender-Widget. Es bietet einen schnellen Überblick und grundlegende Steuerungsmöglichkeiten.</p>
 
-<p><img src="de/images/de-kalender-widget.webp" alt="Kalender Widget" /></p>
+<p><img src="/dsa5-foundryVTT-wiki/de/images/de-kalender-widget.webp" alt="Kalender Widget" /></p>
 
 <h3 id="funktionen-des-widgets">Funktionen des Widgets</h3>
 <ul>
-  <li><strong>Anzeige</strong>: Zeigt das aktuelle Datum (z.B. “1. Praios 1040 BF”) und die Uhrzeit an.</li>
+  <li><strong>Anzeige</strong>: Zeigt das aktuelle Datum (z.B. “1. Praios 1040 BF”) und die Uhrzeit an. In der Almanach-Konfiguration kann das Widget auf eine <strong>24-Stunden-Uhr</strong> statt des ingame Praios-Formats umgestellt werden.</li>
   <li><strong>Mondphase</strong>: Ein Icon visualisiert die aktuelle Mondphase (z.B. Vollmond, Neumond).</li>
   <li><strong>Zeitsteuerung</strong>:
     <ul>
       <li><code class="language-plaintext highlighter-rouge">&lt;</code> / <code class="language-plaintext highlighter-rouge">&gt;</code>: Springt einen Tag zurück / vor.</li>
       <li><code class="language-plaintext highlighter-rouge">&lt;&lt;</code> / <code class="language-plaintext highlighter-rouge">&gt;&gt;</code>: Springt einen Monat zurück / vor.</li>
       <li>Kleine Pfeile (falls vorhanden) oder Klick auf die Zeit erlaubt feinere Anpassungen.</li>
+      <li>Manuell ±1m / 30m / 1h / 6h / 1d / 1w</li>
     </ul>
   </li>
+  <li><strong>Play / Pause</strong>: Die Zeit kann im Hintergrund laufen (alle 15 Sekunden, außer im Kampf und bei Pause). Optional <strong>Automatischen Zeitlauf zwischen Sitzungen merken</strong>. Zeitsprünge können animieren (am besten mit Magna Carta).</li>
   <li><strong>Automatische Beleuchtung (Sonne/Mond Icon)</strong>: Ein Klick auf dieses Icon aktiviert oder deaktiviert die automatische Anpassung der Szenen-Helligkeit (siehe unten).</li>
   <li><strong>Bearbeiten (Stift/Zahnrad)</strong>: Öffnet das detaillierte Kalender-Fenster.</li>
 </ul>
+
+<p>Eine Regenerationsprobe kann <strong>Rastdauer (Stunden)</strong> mitbringen. Abschließen schiebt dann die Weltzeit um diese Stunden. <strong>Normale Nacht</strong> füllt 8 Stunden.</p>
 
 <h2 id="das-kalender-fenster">Das Kalender-Fenster</h2>
 
 <p>Das Hauptfenster des Kalenders bietet tiefere Einblicke und Konfigurationsmöglichkeiten. Es ist in mehrere Reiter unterteilt:</p>
 
 <h3 id="1-kalender">1. Kalender</h3>
+<p><img src="/dsa5-foundryVTT-wiki/de/images/de-kalender-fenster.webp" alt="Kalenderfenster" /></p>
+
 <p>Die klassische Monatsansicht.</p>
 <ul>
   <li>Hier siehst du alle Tage des aktuellen Monats.</li>
@@ -554,6 +591,8 @@
 <ul>
   <li><strong>Eigene Ereignisse</strong>: Du kannst über das <code class="language-plaintext highlighter-rouge">+</code> Symbol neue Ereignisse hinzufügen. Diese werden technisch als Journal-Einträge gespeichert.</li>
   <li><strong>Kategorien</strong>: Ereignisse können kategorisiert werden (z.B. Religiös, Weltlich).</li>
+  <li>Umschalten zwischen <strong>Zeitleiste</strong> (vertikale Liste) und <strong>Kalender</strong> (Monatsraster mit quadratischen Tageszellen und kompakten Ereignischips).</li>
+  <li>Ortswähler an Ereignissen greifen auf den Reiter Orte zu.</li>
 </ul>
 
 <h3 id="3-personae-dramatis">3. Personae Dramatis</h3>
@@ -562,13 +601,46 @@
   <li>Es ermöglicht das Anlegen von Profilen für wichtige Charaktere.</li>
   <li>Du kannst Beschreibungen, Notizen (öffentlich) und SL-Notizen (geheim) hinterlegen.</li>
   <li>Es lassen sich Beziehungen und Kontakte verknüpfen.</li>
+  <li>Akteure können als <strong>wichtig</strong> markiert werden und <strong>mehrere Fraktionen</strong> haben (kommagetrennt).</li>
+  <li>Tastaturnavigation: Pfeiltasten und Tab.</li>
+  <li>Notizen können (begrenzt) mit dem Akteur-Notizenfeld synchronisiert werden.</li>
 </ul>
 
-<h3 id="4-einstellungen-konfiguration">4. Einstellungen (Konfiguration)</h3>
+<h3 id="4-orte">4. Orte</h3>
+<p><img src="/dsa5-foundryVTT-wiki/de/images/de-kalender-orte.webp" alt="Orte" /></p>
+
+<p>Gasthäuser, Tempel, Ruinen und ähnliche Plätze liegen neben den NSCs, nicht in einem beliebigen Journalstapel.</p>
+
+<ul>
+  <li>Journal-Seitentyp <strong>Ort</strong>. Journale unter <strong>Orts-Journale</strong> registrieren.</li>
+  <li>Beschreibung, Notizen, Bilder, übergeordneter Ort, verknüpfter Atlas-Marker oder Journal, <strong>Auf der Karte zeigen</strong>.</li>
+  <li>Den vollen Eintrag vor Spielern verbergen, bis sie den Ort kennen sollen. Freischalten benachrichtigt sie.</li>
+  <li>Ortswähler an Aufträgen, Ereignissen und ähnlichem greifen auf diese Liste zu.</li>
+  <li>Am besten mit <strong>Magna Carta Aventuria</strong>, das Orte, Meere und Akademien referenzieren kann.</li>
+</ul>
+
+<p>Siehe <a href="/dsa5-foundryVTT-wiki/de/de-journal-seiten">Journal-Seiten</a>.</p>
+
+<h3 id="5-aufträge">5. Aufträge</h3>
+<p><img src="/dsa5-foundryVTT-wiki/de/images/de-kalender-quests.webp" alt="Aufträge" /></p>
+
+<ul>
+  <li>Aufträge im Almanach oder Auftragsjournal durch <strong>Offen</strong>, <strong>Beendet</strong> und <strong>Fehlgeschlagen</strong> schalten, ohne das Bearbeitungsformular zu öffnen.</li>
+  <li>Neue Aufträge und Ziele starten <strong>verborgen</strong>. Freischalten benachrichtigt die Spieler über den aktuellen Stand; spätere Änderungen benachrichtigen weiter, solange der Eintrag sichtbar bleibt.</li>
+  <li>Optionale Auftragsbilder, verknüpfte Inhalte, Ziele per Drag &amp; Drop in der Bearbeitungsansicht umsortieren.</li>
+  <li>Unvollständige Daten sind erlaubt. Leere Beschreibungen bleiben aus dem Almanach.</li>
+  <li>Filter <strong>Nur offene</strong> blendet erledigte Aufträge aus.</li>
+  <li>Optionale Auftragspopups (mit Sound).</li>
+</ul>
+
+<h3 id="6-einstellungen-konfiguration">6. Einstellungen (Konfiguration)</h3>
 <p>Hier kann der Spielleiter das Verhalten des Kalenders anpassen.</p>
 <ul>
   <li><strong>Kalenderwahl</strong>: Auswahl des verwendeten Kalendersystems (Standard: Aventurischer Kalender).</li>
   <li><strong>Mond</strong>: Einstellungen zum Mondzyklus.</li>
+  <li><strong>Widget-Uhrzeit</strong>: 24-Stunden- oder Ingame-Uhr.</li>
+  <li><strong>Spieler Funktionssichtbarkeit</strong>: welche Almanach-Reiter Spieler sehen.</li>
+  <li>Spieler-Datumsanzeige: genaue Uhrzeit, ungefähre Tageszeit oder nur Datum.</li>
 </ul>
 
 <h2 id="automatische-beleuchtung">Automatische Beleuchtung</h2>

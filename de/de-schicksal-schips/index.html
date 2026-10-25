@@ -21,10 +21,11 @@
     </div>
     
     
+    
     <div class="sidebar-mobile-bar shell">
       <button type="button" class="sidebar-toggle" aria-expanded="false" aria-controls="sidebar-nav" data-sidebar-toggle>
         <span class="sidebar-toggle-icon" aria-hidden="true"><span></span></span>
-        <span class="sidebar-toggle-label">Abschnittsnavigation</span>
+        <span class="sidebar-toggle-label">Navigation</span>
       </button>
     </div>
     
@@ -32,7 +33,7 @@
   
   <div class="sidebar-backdrop" data-sidebar-backdrop hidden></div>
   <div class="shell docs-page-frame with-sidebar">
-    <aside id="sidebar-nav" class="sidebar" aria-label="Abschnittsnavigation">
+    <aside id="sidebar-nav" class="sidebar" aria-label="Navigation">
       
       <div class="sidebar-search-wrap">
         <label class="sidebar-search-label" for="sidebar-nav-search">Navigation filtern</label>
@@ -216,6 +217,18 @@
           
           
           
+          <li data-sidebar-nav-item data-sidebar-nav-query="verfolgungsjagden">
+            <a class="" href="/dsa5-foundryVTT-wiki/de/de-verfolgungsjagd">Verfolgungsjagden</a>
+          </li>
+          
+          
+          
+          <li data-sidebar-nav-item data-sidebar-nav-query="fahrzeuge">
+            <a class="" href="/dsa5-foundryVTT-wiki/de/de-fahrzeuge">Fahrzeuge</a>
+          </li>
+          
+          
+          
           <li data-sidebar-nav-item data-sidebar-nav-query="kampfsonderfertigkeiten">
             <a class="" href="/dsa5-foundryVTT-wiki/de/de-spezialman%C3%B6ver">Kampfsonderfertigkeiten</a>
           </li>
@@ -294,6 +307,12 @@
           
           
           
+          <li data-sidebar-nav-item data-sidebar-nav-query="pc-schnellleiste">
+            <a class="" href="/dsa5-foundryVTT-wiki/de/de-sc-schnellleiste">PC-Schnellleiste</a>
+          </li>
+          
+          
+          
           <li data-sidebar-nav-item data-sidebar-nav-query="vergleichende proben">
             <a class="" href="/dsa5-foundryVTT-wiki/de/de-vergleichende-proben">Vergleichende Proben</a>
           </li>
@@ -314,6 +333,12 @@
           
           <li data-sidebar-nav-item data-sidebar-nav-query="beschwörung">
             <a class="" href="/dsa5-foundryVTT-wiki/de/de-beschwoerung">Beschwörung</a>
+          </li>
+          
+          
+          
+          <li data-sidebar-nav-item data-sidebar-nav-query="kooperative magie">
+            <a class="" href="/dsa5-foundryVTT-wiki/de/de-kooperative-magie">Kooperative Magie</a>
           </li>
           
           
@@ -405,6 +430,12 @@
           
           <li data-sidebar-nav-item data-sidebar-nav-query="artefakte verzaubern">
             <a class="" href="/dsa5-foundryVTT-wiki/de/de-artefakte-verzaubern">Artefakte verzaubern</a>
+          </li>
+          
+          
+          
+          <li data-sidebar-nav-item data-sidebar-nav-query="magische analyse">
+            <a class="" href="/dsa5-foundryVTT-wiki/de/de-magische-analyse">Magische Analyse</a>
           </li>
           
         </ul>
@@ -512,7 +543,7 @@
     </aside>
     <div class="docs-main content-shell">
       <article class="page-content prose">
-        <h1 id="schicksalspunkte-schips">Schicksalspunkte (Schips)</h1>
+        <p>﻿# Schicksalspunkte (Schips)</p>
 
 <p>Schicksalspunkte, oft als “Schips” bezeichnet, sind eine wertvolle Ressource in DSA5. Sie erlauben es Spielern, das Schicksal zu beeinflussen und misslungene Würfe zu korrigieren oder zu verbessern.</p>
 
@@ -524,7 +555,7 @@
   <li>Die maximale Anzahl an Schips</li>
 </ul>
 
-<p><img src="de/images/de-schips-display.webp" alt="Schips Anzeige" /></p>
+<p><img src="/dsa5-foundryVTT-wiki/de/images/de-schips-display.webp" alt="Schips Anzeige" /></p>
 
 <h2 id="schips-verwenden">Schips verwenden</h2>
 
@@ -571,11 +602,15 @@
 <ol>
   <li>Führe eine Probe durch (Talent, Zauber, Angriff, etc.)</li>
   <li>Das Ergebnis erscheint im Chat</li>
-  <li>Klicke mit der rechten Maustaste auf die Chatnachricht oder nutze die Schips-Buttons</li>
-  <li>Wähle die gewünschte Aktion</li>
-  <li>Bei “Neu würfeln” wähle die Würfel aus, die neu gewürfelt werden sollen</li>
+  <li>Rechtsklick auf die Chatnachricht → <strong>Schip verwenden</strong></li>
+  <li>Pool wählen (persönlich oder Gruppe) und Reiter: <strong>Wurf wiederholen</strong>, <strong>Schaden wiederholen</strong>, <strong>Ergebnis verbessern</strong>, <strong>Qualitätsstufe erhöhen</strong></li>
+  <li>Bei “Neu würfeln” die Würfel wählen, die neu gewürfelt werden sollen</li>
   <li>Der Schip wird automatisch abgezogen</li>
 </ol>
+
+<p>Verbessern braucht die passende Schips-Sonderfertigkeit. Verbessern ist +2 auf einen Würfel. +1 QS gilt für eine gelungene nicht-Kampfprobe. Neuwürfe bei opponierten Proben halten die Angriffs-/Verteidigungskette, statt eine alte Schadenskarte liegen zu lassen.</p>
+
+<p>Auf dem <strong>Gruppenbogen</strong> klickst du auf die Pips, um Gruppen-Schips auszugeben. Die ±-Buttons ändern das Maximum. Gruppen-Schips regenerieren vollständig erst am Abenteuerende.</p>
 
 <h3 id="besonderheiten">Besonderheiten</h3>
 
@@ -599,7 +634,7 @@
   <li>Nutze die <strong>+</strong> und <strong>-</strong> Buttons, um Schips hinzuzufügen oder zu entfernen</li>
 </ol>
 
-<p><img src="de/images/de-schips-group.webp" alt="Gruppen Schips" /></p>
+<p><img src="/dsa5-foundryVTT-wiki/de/images/de-schips-group.webp" alt="Gruppen Schips" /></p>
 
 <h3 id="gruppen-schips-verwenden">Gruppen-Schips verwenden</h3>
 
@@ -608,6 +643,20 @@
   <li><strong>Persönlicher Schip:</strong> Wird vom eigenen Vorrat abgezogen</li>
   <li><strong>Gruppen-Schip:</strong> Wird vom gemeinsamen Vorrat der Gruppe abgezogen</li>
 </ul>
+
+<h2 id="gottesschips-erzdämonenchips-und-meisterschips">Gottesschips, Erzdämonenchips und Meisterschips</h2>
+
+<p>Mit <strong>Aventurisches Götterwirken 2</strong> wächst die Schips-App um Pools aus <em>Schicksal und Verdammnis</em>.</p>
+
+<ul>
+  <li>Zugeordnete Götter- und Erzdämonenchips erscheinen als extra Pips auf dem Charakterbogen.</li>
+  <li>In der gemeinsamen App kannst du <strong>besondere (Gott / Erzdämon)</strong>-Chips für Aktionen der Gottheit oder des Dämons ausgeben (Neuwürfe, besondere 2W6-Symbolergebnisse).</li>
+  <li>Dämonenmal / Namenlose Tradition blockiert <strong>Götterchips</strong> (nicht den Namenlosen).</li>
+  <li><strong>Meisterschips</strong> sind ein SL-Pool: auf einen ausgegebenen Schip antworten, einen Schadenswurf erzwingen, +1W6 TP, oder einen Angriff scheitern lassen.</li>
+  <li>Gottesschips regenerieren <strong>nicht</strong> über Sonderfertigkeiten wie normale Schips. Erzdämonenchips können einen Regenerationszustand setzen und verknüpfte Zustände entfernen. Meisterschips verwaltet der SL, nicht die Heldenrast.</li>
+</ul>
+
+<p>Zugriff auch über den Gruppenbogen.</p>
 
 <h2 id="schips-erhalten">Schips erhalten</h2>
 

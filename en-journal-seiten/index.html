@@ -21,10 +21,11 @@
     </div>
     
     
+    
     <div class="sidebar-mobile-bar shell">
       <button type="button" class="sidebar-toggle" aria-expanded="false" aria-controls="sidebar-nav" data-sidebar-toggle>
         <span class="sidebar-toggle-icon" aria-hidden="true"><span></span></span>
-        <span class="sidebar-toggle-label">Section navigation</span>
+        <span class="sidebar-toggle-label">Navigation</span>
       </button>
     </div>
     
@@ -32,7 +33,7 @@
   
   <div class="sidebar-backdrop" data-sidebar-backdrop hidden></div>
   <div class="shell docs-page-frame with-sidebar">
-    <aside id="sidebar-nav" class="sidebar" aria-label="Section navigation">
+    <aside id="sidebar-nav" class="sidebar" aria-label="Navigation">
       
       <div class="sidebar-search-wrap">
         <label class="sidebar-search-label" for="sidebar-nav-search">Filter navigation</label>
@@ -216,6 +217,18 @@
           
           
           
+          <li data-sidebar-nav-item data-sidebar-nav-query="chases">
+            <a class="" href="/dsa5-foundryVTT-wiki/en-verfolgungsjagd">Chases</a>
+          </li>
+          
+          
+          
+          <li data-sidebar-nav-item data-sidebar-nav-query="vehicles">
+            <a class="" href="/dsa5-foundryVTT-wiki/en-fahrzeuge">Vehicles</a>
+          </li>
+          
+          
+          
           <li data-sidebar-nav-item data-sidebar-nav-query="combat maneuvers">
             <a class="" href="/dsa5-foundryVTT-wiki/en-spezialman%C3%B6ver">Combat Maneuvers</a>
           </li>
@@ -294,6 +307,12 @@
           
           
           
+          <li data-sidebar-nav-item data-sidebar-nav-query="pc quickbar">
+            <a class="" href="/dsa5-foundryVTT-wiki/en-sc-schnellleiste">PC Quickbar</a>
+          </li>
+          
+          
+          
           <li data-sidebar-nav-item data-sidebar-nav-query="comparative checks">
             <a class="" href="/dsa5-foundryVTT-wiki/en-vergleichende-proben">Comparative Checks</a>
           </li>
@@ -314,6 +333,12 @@
           
           <li data-sidebar-nav-item data-sidebar-nav-query="summoning">
             <a class="" href="/dsa5-foundryVTT-wiki/en-beschwoerung">Summoning</a>
+          </li>
+          
+          
+          
+          <li data-sidebar-nav-item data-sidebar-nav-query="cooperative magic">
+            <a class="" href="/dsa5-foundryVTT-wiki/en-kooperative-magie">Cooperative Magic</a>
           </li>
           
           
@@ -405,6 +430,12 @@
           
           <li data-sidebar-nav-item data-sidebar-nav-query="enchanting">
             <a class="" href="/dsa5-foundryVTT-wiki/en-artefakte-verzaubern">Enchanting</a>
+          </li>
+          
+          
+          
+          <li data-sidebar-nav-item data-sidebar-nav-query="magical analysis">
+            <a class="" href="/dsa5-foundryVTT-wiki/en-magische-analyse">Magical Analysis</a>
           </li>
           
         </ul>
@@ -514,9 +545,9 @@
       <article class="page-content prose">
         <h1 id="special-journal-pages">Special Journal Pages</h1>
 
-<p><em>Last updated: 2025-01</em></p>
+<p><em>Last updated: 10.2026</em></p>
 
-<p>The DSA5 system extends Foundry VTT with special journal page types that are particularly useful for role-playing campaigns.</p>
+<p>The DSA5 system extends Foundry VTT with special journal page types that are particularly useful for role-playing campaigns. Most of them also appear as tabs in the <a href="/dsa5-foundryVTT-wiki/en-kalender">Calendar</a> Almanac.</p>
 
 <h2 id="available-page-types">Available Page Types</h2>
 
@@ -537,6 +568,14 @@
       <td>Events with date linking</td>
     </tr>
     <tr>
+      <td><strong>Location</strong></td>
+      <td>Places with description, map link, and player visibility</td>
+    </tr>
+    <tr>
+      <td><strong>Quest</strong></td>
+      <td>Objectives, status, and linked content</td>
+    </tr>
+    <tr>
       <td><strong>Standard Pages</strong></td>
       <td>Normal Foundry journal pages</td>
     </tr>
@@ -547,7 +586,7 @@
 
 <p>The Dramatis Personae page serves as an NPC directory for your campaign.</p>
 
-<p><img src="images/en-journal-seiten-dramatis.webp" alt="Dramatis Personae" /></p>
+<p><img src="/dsa5-foundryVTT-wiki/images/en-journal-seiten-dramatis.webp" alt="Dramatis Personae" /></p>
 
 <h3 id="creating-a-page">Creating a Page</h3>
 
@@ -621,7 +660,7 @@
 
 <p>Calendar entries link events to the Aventurian calendar.</p>
 
-<p><img src="images/en-journal-seiten-calendar.webp" alt="Calendar Entries" /></p>
+<p><img src="/dsa5-foundryVTT-wiki/images/en-journal-seiten-calendar.webp" alt="Calendar Entries" /></p>
 
 <h3 id="creating-an-entry">Creating an Entry</h3>
 
@@ -669,6 +708,37 @@
   <li>Clicking on the event opens the details</li>
 </ol>
 
+<h2 id="locations">Locations</h2>
+
+<p>Page type <strong>Location</strong>. Register journals in Almanac config as <strong>Location Journals</strong> (default journal name <strong>Locations</strong>).</p>
+
+<p>Fields include name, subtitle, region, kind (building, dungeon, landmark, settlement, �), description / player notes, parent location, linked Atlas marker or journal, banner, <strong>Important</strong>, and <strong>Full entry visible to Players</strong>.</p>
+
+<p>GM workflow:</p>
+
+<ol>
+  <li><strong>Add Location</strong>, or <strong>Add to Almanac Locations</strong> from a directory item.</li>
+  <li>Drop an Atlas marker or journal.</li>
+  <li><strong>Show on map</strong> pans to the marker.</li>
+  <li>Leave player visibility off until the party knows the place. Reveal fires <strong>Unlocked locations</strong>.</li>
+  <li>Location pickers on quests and events resolve against this list.</li>
+</ol>
+
+<p><strong>Magna Carta Aventuria</strong> is the intended place catalog. Without it, Almanac locations still work; Atlas search is empty.</p>
+
+<h2 id="quests">Quests</h2>
+
+<p>Page type <strong>Quest</strong>. Register <strong>Quest Journals</strong> (default <strong>Quests</strong>).</p>
+
+<ul>
+  <li>Cycle <strong>Open</strong> ? <strong>Ended</strong> ? <strong>Failed</strong> from the Almanac list or the quest journal without opening the edit form. Objectives cycle the same way.</li>
+  <li>New quests and new objectives start hidden. <strong>Toggle player visibility</strong> reveals them and notifies players.</li>
+  <li>Audience: party, selected players, or GM only. Priority: main / side / personal.</li>
+  <li>Optional quest image (with crop), tags, chapter, incomplete dates.</li>
+  <li>Drag objectives to reorder in <strong>edit</strong> view.</li>
+  <li>Linked documents: actors ? Involved Persons, items ? Relevant Items, journals ? Relevant Notes.</li>
+</ul>
+
 <h2 id="tips">Tips</h2>
 
 <ul>
@@ -693,6 +763,7 @@
   <li><a href="/dsa5-foundryVTT-wiki/en-kalender">Calendar</a></li>
   <li><a href="/dsa5-foundryVTT-wiki/en-eigene_inhalte_erstellen">Create Personal Entries</a></li>
   <li><a href="/dsa5-foundryVTT-wiki/en-bibliothek">Library</a></li>
+  <li><a href="/dsa5-foundryVTT-wiki/en-magische-analyse">Magical Analysis</a></li>
 </ul>
 
       </article>

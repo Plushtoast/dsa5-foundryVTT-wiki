@@ -21,10 +21,11 @@
     </div>
     
     
+    
     <div class="sidebar-mobile-bar shell">
       <button type="button" class="sidebar-toggle" aria-expanded="false" aria-controls="sidebar-nav" data-sidebar-toggle>
         <span class="sidebar-toggle-icon" aria-hidden="true"><span></span></span>
-        <span class="sidebar-toggle-label">Section navigation</span>
+        <span class="sidebar-toggle-label">Navigation</span>
       </button>
     </div>
     
@@ -32,7 +33,7 @@
   
   <div class="sidebar-backdrop" data-sidebar-backdrop hidden></div>
   <div class="shell docs-page-frame with-sidebar">
-    <aside id="sidebar-nav" class="sidebar" aria-label="Section navigation">
+    <aside id="sidebar-nav" class="sidebar" aria-label="Navigation">
       
       <div class="sidebar-search-wrap">
         <label class="sidebar-search-label" for="sidebar-nav-search">Filter navigation</label>
@@ -216,6 +217,18 @@
           
           
           
+          <li data-sidebar-nav-item data-sidebar-nav-query="chases">
+            <a class="" href="/dsa5-foundryVTT-wiki/en-verfolgungsjagd">Chases</a>
+          </li>
+          
+          
+          
+          <li data-sidebar-nav-item data-sidebar-nav-query="vehicles">
+            <a class="" href="/dsa5-foundryVTT-wiki/en-fahrzeuge">Vehicles</a>
+          </li>
+          
+          
+          
           <li data-sidebar-nav-item data-sidebar-nav-query="combat maneuvers">
             <a class="" href="/dsa5-foundryVTT-wiki/en-spezialman%C3%B6ver">Combat Maneuvers</a>
           </li>
@@ -294,6 +307,12 @@
           
           
           
+          <li data-sidebar-nav-item data-sidebar-nav-query="pc quickbar">
+            <a class="" href="/dsa5-foundryVTT-wiki/en-sc-schnellleiste">PC Quickbar</a>
+          </li>
+          
+          
+          
           <li data-sidebar-nav-item data-sidebar-nav-query="comparative checks">
             <a class="" href="/dsa5-foundryVTT-wiki/en-vergleichende-proben">Comparative Checks</a>
           </li>
@@ -314,6 +333,12 @@
           
           <li data-sidebar-nav-item data-sidebar-nav-query="summoning">
             <a class="" href="/dsa5-foundryVTT-wiki/en-beschwoerung">Summoning</a>
+          </li>
+          
+          
+          
+          <li data-sidebar-nav-item data-sidebar-nav-query="cooperative magic">
+            <a class="" href="/dsa5-foundryVTT-wiki/en-kooperative-magie">Cooperative Magic</a>
           </li>
           
           
@@ -405,6 +430,12 @@
           
           <li data-sidebar-nav-item data-sidebar-nav-query="enchanting">
             <a class="" href="/dsa5-foundryVTT-wiki/en-artefakte-verzaubern">Enchanting</a>
+          </li>
+          
+          
+          
+          <li data-sidebar-nav-item data-sidebar-nav-query="magical analysis">
+            <a class="" href="/dsa5-foundryVTT-wiki/en-magische-analyse">Magical Analysis</a>
           </li>
           
         </ul>
@@ -516,21 +547,44 @@
 
 <p>There is a setting to change the skin (overall style for The Dark Eye).</p>
 
-<p><img src="images/en-skins-setting.webp" alt="Skin Setting" /></p>
+<p><img src="/dsa5-foundryVTT-wiki/images/en-skins-setting.webp" alt="Skin Setting" /></p>
 
-<p>Currently available skins are:</p>
+<p><strong>Configure Settings ? DSA5 ? Design</strong> (client). The skin also follows Foundry <strong>UI Configuration ? Color Scheme</strong> (applications/interface light/dark).</p>
 
-<ul>
-  <li>“immersive” - the style used in all previous versions</li>
-  <li>“immersive dsa4/5” - default, includes layout changes according to the new DSA5 RSH books</li>
-  <li>“naked (beta)” - more like Foundry standard, essentially a stripped-down skin to make it easier for modders to add their own skins</li>
-</ul>
+<table>
+  <thead>
+    <tr>
+      <th>Setting</th>
+      <th>Color scheme</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Aventurian (default)</strong></td>
+      <td>Light and dark (toned-down)</td>
+    </tr>
+    <tr>
+      <td><strong>Classic � Dragon Leather</strong></td>
+      <td>Dark only (ornate leather; the dark-mode skin)</td>
+    </tr>
+    <tr>
+      <td><strong>Classic � Parchment</strong></td>
+      <td>Light only</td>
+    </tr>
+    <tr>
+      <td><strong>Naked</strong></td>
+      <td>Dark only, flat / reduced detail</td>
+    </tr>
+  </tbody>
+</table>
 
-<p><img src="images/en-skins-immersive.webp" alt="Immersive Skin" /></p>
+<p>If skin and Foundry color scheme clash, a dialog offers the supported setups. Dragon Leather forces actor sheets onto the dark leather theme: set Foundry applications/interface to <strong>Dark</strong>, then DSA5 Design to <strong>Classic � Dragon Leather</strong>.</p>
 
-<p><img src="images/en-skins-naked.webp" alt="Naked Skin" /></p>
+<p>Players pick their own skin. You can still add custom CSS stylesheets.</p>
 
-<p>Why did we add this? There might be a “Dark Mode” skin in the future. Also, you can now more easily add your own CSS stylesheets and all your players can choose their favorite skin themselves.</p>
+<p><img src="/dsa5-foundryVTT-wiki/images/en-skins-immersive.webp" alt="Immersive Skin" /></p>
+
+<p><img src="/dsa5-foundryVTT-wiki/images/en-skins-naked.webp" alt="Naked Skin" /></p>
 
 <h2 id="for-developers">For Developers</h2>
 

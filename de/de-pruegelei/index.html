@@ -21,10 +21,11 @@
     </div>
     
     
+    
     <div class="sidebar-mobile-bar shell">
       <button type="button" class="sidebar-toggle" aria-expanded="false" aria-controls="sidebar-nav" data-sidebar-toggle>
         <span class="sidebar-toggle-icon" aria-hidden="true"><span></span></span>
-        <span class="sidebar-toggle-label">Abschnittsnavigation</span>
+        <span class="sidebar-toggle-label">Navigation</span>
       </button>
     </div>
     
@@ -32,7 +33,7 @@
   
   <div class="sidebar-backdrop" data-sidebar-backdrop hidden></div>
   <div class="shell docs-page-frame with-sidebar">
-    <aside id="sidebar-nav" class="sidebar" aria-label="Abschnittsnavigation">
+    <aside id="sidebar-nav" class="sidebar" aria-label="Navigation">
       
       <div class="sidebar-search-wrap">
         <label class="sidebar-search-label" for="sidebar-nav-search">Navigation filtern</label>
@@ -216,6 +217,18 @@
           
           
           
+          <li data-sidebar-nav-item data-sidebar-nav-query="verfolgungsjagden">
+            <a class="" href="/dsa5-foundryVTT-wiki/de/de-verfolgungsjagd">Verfolgungsjagden</a>
+          </li>
+          
+          
+          
+          <li data-sidebar-nav-item data-sidebar-nav-query="fahrzeuge">
+            <a class="" href="/dsa5-foundryVTT-wiki/de/de-fahrzeuge">Fahrzeuge</a>
+          </li>
+          
+          
+          
           <li data-sidebar-nav-item data-sidebar-nav-query="kampfsonderfertigkeiten">
             <a class="" href="/dsa5-foundryVTT-wiki/de/de-spezialman%C3%B6ver">Kampfsonderfertigkeiten</a>
           </li>
@@ -294,6 +307,12 @@
           
           
           
+          <li data-sidebar-nav-item data-sidebar-nav-query="pc-schnellleiste">
+            <a class="" href="/dsa5-foundryVTT-wiki/de/de-sc-schnellleiste">PC-Schnellleiste</a>
+          </li>
+          
+          
+          
           <li data-sidebar-nav-item data-sidebar-nav-query="vergleichende proben">
             <a class="" href="/dsa5-foundryVTT-wiki/de/de-vergleichende-proben">Vergleichende Proben</a>
           </li>
@@ -314,6 +333,12 @@
           
           <li data-sidebar-nav-item data-sidebar-nav-query="beschwörung">
             <a class="" href="/dsa5-foundryVTT-wiki/de/de-beschwoerung">Beschwörung</a>
+          </li>
+          
+          
+          
+          <li data-sidebar-nav-item data-sidebar-nav-query="kooperative magie">
+            <a class="" href="/dsa5-foundryVTT-wiki/de/de-kooperative-magie">Kooperative Magie</a>
           </li>
           
           
@@ -405,6 +430,12 @@
           
           <li data-sidebar-nav-item data-sidebar-nav-query="artefakte verzaubern">
             <a class="" href="/dsa5-foundryVTT-wiki/de/de-artefakte-verzaubern">Artefakte verzaubern</a>
+          </li>
+          
+          
+          
+          <li data-sidebar-nav-item data-sidebar-nav-query="magische analyse">
+            <a class="" href="/dsa5-foundryVTT-wiki/de/de-magische-analyse">Magische Analyse</a>
           </li>
           
         </ul>
@@ -514,19 +545,84 @@
       <article class="page-content prose">
         <h1 id="prügeleien">Prügeleien</h1>
 
-<p>Die besonderen Regeln für Prügeleien werden unterstützt.</p>
+<p><em>Zuletzt bearbeitet: 10.2026</em></p>
 
-<p>Um eine Prügelei zu starten, starte einen regulären Kampf und wandle diesen in eine Prügelei über den entsprechenden Button um (siehe Bild).</p>
+<p>Prügelei ist ein Kampfmodus, keine eigene Begegnung. Starte einen normalen Kampf und wandle ihn über das Modus-Symbol im Kampftracker um (Faust). Bei leerem Tracker kannst du <strong>Prügelei</strong> direkt unter <strong>Kampf starten</strong> wählen.</p>
 
-<p><img src="/dsa5-foundryVTT-wiki/de/images/pruegelei-1.webp" alt="Prügelei" /></p>
+<p>Die Regeln stehen im Modul <em>Werkstatt des Meisters</em>. Prügelsonderfertigkeiten wirken nur, solange eine Prügelei aktiv ist.</p>
 
-<p>Über den gleichen Button kannst du die Prügelei auch wieder beenden. Sollten Akteure Schaden erhalten haben, bekommen sie hierbei die Prügelpunkte umgewandelt in Trefferpunkte automatisch.</p>
+<h2 id="prügelei-starten">Prügelei starten</h2>
 
-<p>Wenn eine Prügelei aktiviert ist, erhalten alle Spieler eine alternative Lebenspunkteleiste, verursachen als Schaden nur noch Prügelpunkte statt Trefferpunkten und erleiden Betäubung statt Schmerz bei Treffern. Außerdem funktionieren Kampfsonderfertigkeiten, die als Prügelsonderfertigkeit markiert sind, nur während eine Prügelei aktiv ist.</p>
+<p>Der SL wird gefragt <strong>Kampf in Prügelei umwandeln</strong>:</p>
 
-<p>Die Regeln dazu finden sich auch im Modul “Werkstatt des Meisters”.</p>
+<table>
+  <thead>
+    <tr>
+      <th>Option</th>
+      <th>Bedeutung</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>PP übernehmen von</strong></td>
+      <td><strong>Aktuelle LeP</strong> (Standard) oder <strong>Maximale LeP</strong>. Maximale LeP hält die Betäubungsschwellen stabil, wenn jemand schon verwundet ist.</td>
+    </tr>
+    <tr>
+      <td><strong>PP zurücksetzen</strong></td>
+      <td>Standard an: vorhandene Prügelpunkte verwerfen und aus der LeP-Quelle setzen. Haken weg, um eine unterbrochene Prügelei fortzusetzen.</td>
+    </tr>
+    <tr>
+      <td><strong>Nach-Prügelei-Schaden anwenden</strong></td>
+      <td>Übrig gebliebene Blessuren aus einer vorherigen Prügelei <strong>vor</strong> dem neuen Beginn in echte LeP umwandeln.</td>
+    </tr>
+    <tr>
+      <td><strong>Alle entwaffnen</strong></td>
+      <td>Standard an: getragene Nahkampfwaffen ablegen, die nicht improvisiert sind.</td>
+    </tr>
+  </tbody>
+</table>
 
-<p><img src="/dsa5-foundryVTT-wiki/de/images/pruegelei-2.webp" alt="Prügelei" /></p>
+<p>Wer in eine laufende Prügelei nachrückt, wird mit derselben Entwaffnungsoption umgewandelt.</p>
+
+<h2 id="während-der-prügelei">Während der Prügelei</h2>
+
+<ul>
+  <li>Treffer senken <strong>Prügelpunkte (PP)</strong>, nicht LeP. Im Chat heißt es <strong>Schaden als PP anwenden</strong>.</li>
+  <li>Charakterbögen und Token zeigen eine alternative Lebensleiste (<code class="language-plaintext highlighter-rouge">temporaryLeP</code>).</li>
+  <li>Verlorene PP erzeugen <strong>Betäubung (Prügelei)</strong> nach denselben Schwellen wie Schmerz.</li>
+  <li>Unbewaffnete Parade gegen einen bewaffneten Angreifer nimmt weiterhin vollen Waffenschaden. Ein erfolgreicher Prügelangriff, der mit einer Waffe pariert wird, fügt dem Angreifer die Hälfte des Verteidiger-Waffenschadens zu, sofern die Angriffswaffe nicht <strong>Bewaffneter Angriff</strong> hat.</li>
+  <li>Waffen mit <strong>Blockt Angriffe</strong> können bewaffnete Angriffe parieren.</li>
+</ul>
+
+<h2 id="blessuren-zwischen-prügeleien">Blessuren zwischen Prügeleien</h2>
+
+<p>Den Prügelmodus zu verlassen löscht PP <strong>nicht</strong> automatisch. Betäubung bleibt, bis die PP weg sind. So kannst du eine Wirtshausschlägerei pausieren, dazwischen tödlich kämpfen und später wieder die Fäuste sprechen lassen.</p>
+
+<p>Beim Beenden (Moduswechsel oder Kampf löschen) fragt der SL <strong>Prügelei beenden</strong>:</p>
+
+<ul>
+  <li><strong>Jetzt verrechnen</strong> — verlorene PP (<code class="language-plaintext highlighter-rouge">Maximum − aktuell</code>) werden mit einem Wurf auf <strong>Prügelei - Verletzungen</strong> multipliziert und als echte LeP angewandt. Danach PP und Betäubung weg.</li>
+  <li><strong>Für später behalten</strong> — Tokenleisten wechseln zurück auf LeP; PP bleiben auf dem Akteur.</li>
+</ul>
+
+<p>Endet der Kampf außerhalb der Prügelei, obwohl noch PP existieren, erscheint derselbe Dialog.</p>
+
+<h2 id="blessuren-löschen">Blessuren löschen</h2>
+
+<ul>
+  <li>Jede Regenerationsanwendung (LeP/AsP/KaP) setzt die Prügelpunkte auf 0. Eine Rast räumt Blessuren immer weg.</li>
+  <li>Ohne Kampf steht in der SL-Fußzeile <strong>Prügelpunkte zurücksetzen</strong>. Das setzt PP für jeden Akteur mit Token auf der aktuellen Szene auf 0.</li>
+</ul>
+
+<h2 id="siehe-auch">Siehe auch</h2>
+
+<ul>
+  <li><a href="/dsa5-foundryVTT-wiki/de/de-Kampf">Kampf</a></li>
+  <li><a href="/dsa5-foundryVTT-wiki/de/de-verfolgungsjagd">Verfolgungsjagden</a></li>
+  <li><a href="/dsa5-foundryVTT-wiki/de/de-spezialmanöver">Kampfsonderfertigkeiten</a></li>
+  <li><a href="/dsa5-foundryVTT-wiki/de/de-schadensanwendung">Schadensanwendung</a></li>
+  <li><a href="/dsa5-foundryVTT-wiki/de/de-regeneration">Regeneration</a></li>
+</ul>
 
       </article>
     </div>

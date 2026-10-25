@@ -21,10 +21,11 @@
     </div>
     
     
+    
     <div class="sidebar-mobile-bar shell">
       <button type="button" class="sidebar-toggle" aria-expanded="false" aria-controls="sidebar-nav" data-sidebar-toggle>
         <span class="sidebar-toggle-icon" aria-hidden="true"><span></span></span>
-        <span class="sidebar-toggle-label">Section navigation</span>
+        <span class="sidebar-toggle-label">Navigation</span>
       </button>
     </div>
     
@@ -32,7 +33,7 @@
   
   <div class="sidebar-backdrop" data-sidebar-backdrop hidden></div>
   <div class="shell docs-page-frame with-sidebar">
-    <aside id="sidebar-nav" class="sidebar" aria-label="Section navigation">
+    <aside id="sidebar-nav" class="sidebar" aria-label="Navigation">
       
       <div class="sidebar-search-wrap">
         <label class="sidebar-search-label" for="sidebar-nav-search">Filter navigation</label>
@@ -216,6 +217,18 @@
           
           
           
+          <li data-sidebar-nav-item data-sidebar-nav-query="chases">
+            <a class="" href="/dsa5-foundryVTT-wiki/en-verfolgungsjagd">Chases</a>
+          </li>
+          
+          
+          
+          <li data-sidebar-nav-item data-sidebar-nav-query="vehicles">
+            <a class="" href="/dsa5-foundryVTT-wiki/en-fahrzeuge">Vehicles</a>
+          </li>
+          
+          
+          
           <li data-sidebar-nav-item data-sidebar-nav-query="combat maneuvers">
             <a class="" href="/dsa5-foundryVTT-wiki/en-spezialman%C3%B6ver">Combat Maneuvers</a>
           </li>
@@ -294,6 +307,12 @@
           
           
           
+          <li data-sidebar-nav-item data-sidebar-nav-query="pc quickbar">
+            <a class="" href="/dsa5-foundryVTT-wiki/en-sc-schnellleiste">PC Quickbar</a>
+          </li>
+          
+          
+          
           <li data-sidebar-nav-item data-sidebar-nav-query="comparative checks">
             <a class="" href="/dsa5-foundryVTT-wiki/en-vergleichende-proben">Comparative Checks</a>
           </li>
@@ -314,6 +333,12 @@
           
           <li data-sidebar-nav-item data-sidebar-nav-query="summoning">
             <a class="" href="/dsa5-foundryVTT-wiki/en-beschwoerung">Summoning</a>
+          </li>
+          
+          
+          
+          <li data-sidebar-nav-item data-sidebar-nav-query="cooperative magic">
+            <a class="" href="/dsa5-foundryVTT-wiki/en-kooperative-magie">Cooperative Magic</a>
           </li>
           
           
@@ -405,6 +430,12 @@
           
           <li data-sidebar-nav-item data-sidebar-nav-query="enchanting">
             <a class="" href="/dsa5-foundryVTT-wiki/en-artefakte-verzaubern">Enchanting</a>
+          </li>
+          
+          
+          
+          <li data-sidebar-nav-item data-sidebar-nav-query="magical analysis">
+            <a class="" href="/dsa5-foundryVTT-wiki/en-magische-analyse">Magical Analysis</a>
           </li>
           
         </ul>
@@ -514,265 +545,204 @@
       <article class="page-content prose">
         <h1 id="traps-and-region-behavior">Traps and Region Behavior</h1>
 
-<p><em>Last updated: 2025-01</em></p>
+<p><em>Last updated: 10.2026</em></p>
 
-<p>The DSA5 system uses Foundry VTT’s region system to place traps on maps. When tokens enter specific areas, traps can be triggered automatically.</p>
+<p>Traps are items. Dropping one onto the scene creates a Foundry <strong>Region</strong> with the behavior <strong>DSA Trap</strong>. Detect, disarm, and trigger run through a chat card. Opposed attacks, timers, chases, poisons, diseases, enchantments, and active effects are part of that flow.</p>
 
-<p><img src="images/en-fallen-map.webp" alt="Trap on the map" /></p>
-
-<h2 id="what-are-regions">What are Regions?</h2>
-
-<p>Regions are invisible areas on the map that can trigger specific behaviors when tokens enter or leave them. The DSA5 system adds the special behavior type <strong>DSA Trap</strong>.</p>
+<p>The Catacombs module ships a stack of prepared trap cards. You can still write your own.</p>
 
 <h2 id="creating-a-trap">Creating a Trap</h2>
 
-<h3 id="method-1-drag-trap-from-library">Method 1: Drag Trap from Library</h3>
+<h3 id="method-1-drop-a-trap-item">Method 1: Drop a trap item</h3>
 
 <ol>
-  <li>Open the <strong>Library</strong> (key <strong>L</strong>)</li>
-  <li>Search for a trap in the compendium</li>
-  <li><strong>Drag the trap</strong> directly onto the map</li>
-  <li>A region with trap behavior is automatically created</li>
+  <li>Create an item of type <strong>Trap</strong>, or take one from the Library / Catacombs pack.</li>
+  <li>Fill <strong>Setup</strong> and <strong>Flow</strong> on the item.</li>
+  <li>Drag it onto the map. A region with trap behavior is created.</li>
+  <li>Drop onto an existing region sheet to add the behavior there.</li>
 </ol>
 
-<h3 id="method-2-create-region-manually">Method 2: Create Region Manually</h3>
+<p>Players who own the item but cannot edit the scene send a drop via socket. An active GM places it.</p>
+
+<h3 id="method-2-region-by-hand">Method 2: Region by hand</h3>
 
 <ol>
-  <li>Switch to the <strong>Region Layer</strong> (icon in the left toolbar)</li>
-  <li>Draw a new region</li>
-  <li>Open the <strong>Region Settings</strong></li>
-  <li>Add a new <strong>Behavior</strong></li>
-  <li>Select <strong>DSA Trap</strong> as the behavior type</li>
-  <li>Configure the trap parameters</li>
+  <li>Switch to the <strong>Region Layer</strong>.</li>
+  <li>Draw a region, open its settings, add behavior <strong>DSA Trap</strong>.</li>
+  <li>Configure the same parameters as on the item.</li>
 </ol>
 
-<p><img src="images/en-fallen-config.webp" alt="Trap configuration" /></p>
+<p>There is a preview before you commit a drop. Hover a trap in the management pickers to highlight its region; click to pan and select.</p>
 
-<h2 id="trap-parameters">Trap Parameters</h2>
+<h2 id="parameters">Parameters</h2>
 
-<h3 id="basic-settings">Basic Settings</h3>
+<h3 id="setup">Setup</h3>
 
 <table>
   <thead>
     <tr>
-      <th>Parameter</th>
-      <th>Description</th>
+      <th>Field</th>
+      <th>Meaning</th>
     </tr>
   </thead>
   <tbody>
     <tr>
       <td><strong>Name</strong></td>
-      <td>Name of the trap</td>
+      <td>Trap name</td>
     </tr>
     <tr>
       <td><strong>Description (GM)</strong></td>
-      <td>Details visible only to the Game Master</td>
+      <td>GM-only details</td>
     </tr>
     <tr>
       <td><strong>Description</strong></td>
-      <td>Description visible to players (after discovery)</td>
+      <td>Shown to players after discovery</td>
+    </tr>
+    <tr>
+      <td><strong>Trap type</strong></td>
+      <td>Trapdoor, Stone, Arrow, Blade, Crushing, Slippery, Suffocation, Magical/Blessed</td>
+    </tr>
+    <tr>
+      <td><strong>Trigger</strong></td>
+      <td>Pressure plate, tripwire, lock mechanism, supernatural</td>
+    </tr>
+    <tr>
+      <td><strong>Complexity</strong></td>
+      <td>Primitive (1 min), Simple (5 min), Complex (5 min)</td>
+    </tr>
+    <tr>
+      <td><strong>Stealth Value</strong></td>
+      <td>How well it is hidden</td>
+    </tr>
+    <tr>
+      <td><strong>Difficulty Value</strong></td>
+      <td>Modifier for Pick Locks</td>
+    </tr>
+    <tr>
+      <td><strong>Charges</strong></td>
+      <td>How often it can fire (0 = unlimited)</td>
+    </tr>
+    <tr>
+      <td><strong>Tools</strong></td>
+      <td>Tools needed to disarm</td>
     </tr>
   </tbody>
 </table>
 
-<h3 id="complexity">Complexity</h3>
+<p>Default region event is token move-in. Other events (leave, round/turn start or end) are available on the region.</p>
 
-<table>
-  <thead>
-    <tr>
-      <th>Level</th>
-      <th>Name</th>
-      <th>Description</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>0</td>
-      <td><strong>Primitive</strong></td>
-      <td>Simple pit traps, loose stones</td>
-    </tr>
-    <tr>
-      <td>1</td>
-      <td><strong>Simple</strong></td>
-      <td>Trip wires, simple mechanisms</td>
-    </tr>
-    <tr>
-      <td>2</td>
-      <td><strong>Complex</strong></td>
-      <td>Elaborate mechanisms, magical traps</td>
-    </tr>
-  </tbody>
-</table>
+<h3 id="flow">Flow</h3>
 
-<h3 id="trap-type">Trap Type</h3>
+<p>The flow depends on type:</p>
 
 <table>
   <thead>
     <tr>
       <th>Type</th>
-      <th>Description</th>
+      <th>Typical path</th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <td>Trap (Default)</td>
-      <td>General trap</td>
+      <td>Trapdoor</td>
+      <td>Unopposed TP, extras, poisons, effects</td>
     </tr>
     <tr>
       <td>Stone</td>
-      <td>Falling stones</td>
+      <td>Starts a chase (GS, FW, distance)</td>
     </tr>
     <tr>
       <td>Arrow</td>
-      <td>Projectile launchers</td>
+      <td>Opposed ranged attack, charges as volley</td>
     </tr>
     <tr>
       <td>Blade</td>
-      <td>Cutting mechanisms</td>
+      <td>Opposed melee attack</td>
     </tr>
     <tr>
       <td>Crushing</td>
-      <td>Slamming traps</td>
+      <td>Combat timer + Feat of Strength group-check escape</td>
     </tr>
     <tr>
-      <td>Slide</td>
-      <td>Collapsing floors</td>
+      <td>Slippery</td>
+      <td>Unopposed TP + Self-Control stun</td>
     </tr>
     <tr>
       <td>Suffocation</td>
-      <td>Gas release</td>
+      <td>Timer with escalating escape modifier</td>
     </tr>
     <tr>
       <td>Magical</td>
-      <td>Spell-based traps</td>
+      <td>Spends a charge, rolls a charged enchantment</td>
     </tr>
   </tbody>
 </table>
 
-<h3 id="trigger">Trigger</h3>
+<p>Poisons, diseases, charged enchantments, and Active Effects on the item copy onto the region. On a hit they attach to the victim (resist rolls as needed). Optional <strong>Remove on Exit</strong>.</p>
+
+<h2 id="chat-card">Chat Card</h2>
+
+<p>When a token enters the region, the GM gets a whisper card <strong>{name} triggers {trap}.</strong></p>
 
 <table>
   <thead>
     <tr>
-      <th>Trigger</th>
-      <th>Description</th>
+      <th>Button</th>
+      <th>Check</th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <td><strong>Pressure Plate</strong></td>
-      <td>When stepped on</td>
+      <td><strong>Spot</strong></td>
+      <td>Perception, unmodified except stealth</td>
     </tr>
     <tr>
-      <td><strong>Trip Wire</strong></td>
-      <td>When walked through</td>
+      <td><strong>Search</strong></td>
+      <td>Perception, stealth <strong>+1 ease</strong></td>
     </tr>
     <tr>
-      <td><strong>Lock</strong></td>
-      <td>When opened (doors, chests)</td>
+      <td><strong>Disarm</strong></td>
+      <td>Pick Locks vs difficulty. Requires SA <strong>Disarm Traps</strong></td>
     </tr>
     <tr>
-      <td><strong>Supernatural</strong></td>
-      <td>Magical detection</td>
+      <td><strong>Deactivate Trap</strong></td>
+      <td>GM only, no check (force disarm)</td>
+    </tr>
+    <tr>
+      <td><strong>Trigger</strong></td>
+      <td>Fire it now</td>
     </tr>
   </tbody>
 </table>
 
-<h3 id="additional-parameters">Additional Parameters</h3>
+<p>After a trigger: reactions (Avoid, Dodge, Escape, Chase, Fall, …), damage apply, poison button, falling-damage follow-up, crush or suffocation timer in combat rounds.</p>
 
-<table>
-  <thead>
-    <tr>
-      <th>Parameter</th>
-      <th>Description</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td><strong>Difficulty</strong></td>
-      <td>Modifier for Perception/Disarm checks</td>
-    </tr>
-    <tr>
-      <td><strong>Concealment</strong></td>
-      <td>How well the trap is hidden</td>
-    </tr>
-    <tr>
-      <td><strong>Damage Formula</strong></td>
-      <td>Dice formula for damage (e.g., “2d6+4”)</td>
-    </tr>
-    <tr>
-      <td><strong>Tools</strong></td>
-      <td>Required tools for disarming</td>
-    </tr>
-    <tr>
-      <td><strong>Charges</strong></td>
-      <td>How many times the trap can trigger (0 = unlimited)</td>
-    </tr>
-  </tbody>
-</table>
+<p>Detected traps can show the player description (<strong>Narrate this to the players</strong>).</p>
 
-<h2 id="trigger-events">Trigger Events</h2>
+<p>Without <strong>Disarm Traps</strong>, disarm is blocked.</p>
 
-<p>You can choose which events trigger the trap:</p>
+<h2 id="canvas-sidebar">Canvas Sidebar</h2>
+
+<p>Token controls → <strong>Manage Traps</strong> (land-mine icon, only if the scene has traps):</p>
 
 <ul>
-  <li><strong>Token Enters Region</strong> (default)</li>
-  <li><strong>Token Leaves Region</strong></li>
-  <li><strong>Round Start</strong></li>
-  <li><strong>Round End</strong></li>
-  <li><strong>Turn Start</strong></li>
-  <li><strong>Turn End</strong></li>
+  <li>Rearm charged traps</li>
+  <li>Disable / enable all</li>
+  <li>Show / hide (region visibility)</li>
 </ul>
 
-<h2 id="triggering-a-trap">Triggering a Trap</h2>
+<h2 id="catacombs">Catacombs</h2>
 
-<p>When a token enters the region:</p>
+<p>Module <strong>dsa5-catacombs</strong> adds prepared trap items in the equipment pack. Chat cards can open <strong>Trap rules (Catacombs and Ruins)</strong> when that module is loaded. The journal is reference; play happens on the region.</p>
 
-<ol>
-  <li>The game is <strong>paused</strong> (optional)</li>
-  <li>The camera pans to the token</li>
-  <li>A <strong>trap message</strong> appears in the chat</li>
-  <li>The <strong>sound effect</strong> plays (if configured)</li>
-</ol>
+<h2 id="see-also">See also</h2>
 
-<p><img src="images/en-fallen-triggered.webp" alt="Trap triggered" /></p>
-
-<h2 id="the-trap-message">The Trap Message</h2>
-
-<p>Buttons appear in the chat for various actions:</p>
-
-<ul>
-  <li><strong>Perception</strong>: Notice the trap</li>
-  <li><strong>Dodge</strong>: Avoid the damage</li>
-  <li><strong>Damage</strong>: Apply trap damage</li>
-  <li><strong>Disarm</strong>: Deactivate the trap</li>
-</ul>
-
-<h2 id="disarming-a-trap">Disarming a Trap</h2>
-
-<p>After successful disarming:</p>
-<ul>
-  <li>The trap is marked as <strong>disarmed</strong></li>
-  <li>It will no longer trigger</li>
-  <li>The status can be reset in the region behavior</li>
-</ul>
-
-<h2 id="tips">Tips</h2>
-
-<ul>
-  <li><strong>Preview</strong>: Test traps before the session</li>
-  <li><strong>Sound</strong>: Use appropriate sound effects for atmosphere</li>
-  <li><strong>Multiple Charges</strong>: For repeatedly triggering traps</li>
-  <li><strong>Magical Traps</strong>: Use the supernatural trigger for magical guardians</li>
-</ul>
-
-<hr />
-
-<p><strong>See also:</strong></p>
 <ul>
   <li><a href="/dsa5-foundryVTT-wiki/en-kampf">Combat</a></li>
+  <li><a href="/dsa5-foundryVTT-wiki/en-verfolgungsjagd">Chases</a></li>
   <li><a href="/dsa5-foundryVTT-wiki/en-schadensanwendung">Damage Application</a></li>
-  <li><a href="/dsa5-foundryVTT-wiki/en-sicht_und_licht">Sight and Light</a></li>
+  <li><a href="/dsa5-foundryVTT-wiki/en-gift-und-krankheitsprobe">Poison and Sickness Checks</a></li>
+  <li><a href="/dsa5-foundryVTT-wiki/en-bibliothek">Library</a></li>
 </ul>
 
       </article>

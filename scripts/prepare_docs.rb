@@ -7,6 +7,7 @@ require "json"
 require "set"
 require "yaml"
 require_relative "generate_automation_status"
+require_relative "convert_images_to_webp"
 
 ROOT = Pathname.new(__dir__).join("..").expand_path
 DOCS_DIR = ROOT.join("docs")
@@ -63,18 +64,16 @@ def write_layouts
           </nav>
         </div>
         {% if page.url != '/' %}
+        {% assign sidebar_toggle_label = 'Navigation' %}
         {% if nav_key == 'de' %}
-          {% assign sidebar_toggle_label = 'Abschnittsnavigation' %}
           {% assign sidebar_search_label = 'Navigation filtern' %}
           {% assign sidebar_search_placeholder = 'Kategorie oder Seite suchen' %}
           {% assign sidebar_search_empty = 'Keine passenden Kategorien oder Seiten.' %}
         {% elsif nav_key == 'automation' %}
-          {% assign sidebar_toggle_label = 'Open navigation' %}
-          {% assign sidebar_search_label = 'Filter module navigation' %}
+          {% assign sidebar_search_label = 'Filter navigation' %}
           {% assign sidebar_search_placeholder = 'Search DE, EN, or module id' %}
           {% assign sidebar_search_empty = 'No matching modules.' %}
         {% else %}
-          {% assign sidebar_toggle_label = 'Section navigation' %}
           {% assign sidebar_search_label = 'Filter navigation' %}
           {% assign sidebar_search_placeholder = 'Search category or page' %}
           {% assign sidebar_search_empty = 'No matching categories or pages.' %}
@@ -1748,9 +1747,17 @@ end
 def ensure_hero_asset
   return if HERO_TARGET.exist?
 
-  URI.open(HERO_SOURCE, read_timeout: 20) do |remote|
-    HERO_TARGET.write(remote.read)
+  begin
+    URI.open(HERO_SOURCE, read_timeout: 20, "User-Agent" => "Mozilla/5.0") do |remote|
+      HERO_TARGET.write(remote.read)
+    end
+  rescue StandardError
   end
+
+  return if HERO_TARGET.exist?
+
+  hero_bytes = `git show origin/gh-pages:assets/images/hero-banner.webp 2>/dev/null`
+  HERO_TARGET.write(hero_bytes) if $?.success? && !hero_bytes.empty?
 rescue StandardError
   nil
 end
@@ -2075,6 +2082,8 @@ def rewrite_links(markdown_files)
     path.write(add_front_matter(rewritten, title: title))
   end
 end
+
+WikiWebp.convert!
 
 reset_docs_dir
 write_layouts

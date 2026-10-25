@@ -97,9 +97,14 @@ require_command() {
 
 require_command git
 require_command ruby
-require_command rsync
 require_command bundle
 require_command mktemp
+if command -v rsync >/dev/null 2>&1; then
+  HAS_RSYNC=1
+else
+  HAS_RSYNC=0
+  echo "rsync not found; Pages export will copy with cp."
+fi
 
 cd "$ROOT_DIR"
 
@@ -183,7 +188,11 @@ if [[ "$DEPLOY_PAGES" -eq 1 ]]; then
 
   chmod -R u+w "$pages_export_dir" 2>/dev/null || true
   find "$pages_export_dir" -mindepth 1 -maxdepth 1 ! -name .git -exec rm -rf {} +
-  rsync -a --delete --exclude='.git/' "$ROOT_DIR/_site/" "$pages_export_dir/"
+  if [[ "$HAS_RSYNC" -eq 1 ]]; then
+    rsync -a --delete --exclude='.git/' "$ROOT_DIR/_site/" "$pages_export_dir/"
+  else
+    cp -a "$ROOT_DIR/_site/." "$pages_export_dir/"
+  fi
   git -C "$pages_export_dir" add -A
   if [[ -n "$(git -C "$pages_export_dir" status --short)" ]]; then
     git -C "$pages_export_dir" commit -m "$PAGES_COMMIT_MESSAGE"

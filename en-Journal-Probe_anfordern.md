@@ -3,9 +3,10 @@
 As a game master there is the possibility in the chatfenser over the command /rq TALENTNAME to create a message in which a button can be clicked to execute the desired check directly. 
 
 This can also be used in journal entries.  
-Command to be embedded in the text: @Rq[TALENT MODIFICATOR]  
-The modifier must always be included. If the check is not modified, a 0 must be entered (e.g.: @Rq[Sense -1]). A positive modifier is always written without the sign (Ex: @Rq[Body Control 2]
-Also, special characters like & do not work in the command and are simply omitted from the skills (Ex: @Rq[Convert 0]).
+Command to be embedded in the text: `@Rq[TALENT MODIFICATOR]` or `@Gc[TALENT MODIFICATOR]`  
+The modifier must always be included. If the check is not modified, a 0 must be entered (e.g.: `@Rq[Perception -1]`). A positive modifier is always written without the sign (Ex: `@Rq[Body Control 2]`).
+Also, special characters like & do not work in the command and are simply omitted from the skills (Ex: `@Rq[Convert 0]`).
+Group-check enrichers can list alternative talents: `@Gc[Perception 1,Self-Control -1]`. Players then pick any of the listed skills.
 
 |![Journal Request Code](images/en-journals-request-checks_0.webp)|![Journal Request](images/en-journals-request-checks_1.webp)|
 ### Example game master preparation:

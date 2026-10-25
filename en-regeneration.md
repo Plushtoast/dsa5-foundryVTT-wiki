@@ -97,7 +97,7 @@ The system automatically considers all effects on the character that influence r
 
 ## Tips
 
-- **Before Resting:** Make sure all wounds have been treated – open wounds can impair regeneration
+- **Before Resting:** Make sure all wounds have been treated � open wounds can impair regeneration
 - **Check Status Effects:** Conditions like "Poisoned" or "Sick" may affect regeneration
 - **Group Rest:** As GM, use the multi-select feature to handle party rests efficiently
 - **Automatic Tracking:** The system updates character values automatically

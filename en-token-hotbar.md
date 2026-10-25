@@ -72,6 +72,10 @@ The Token Hotbar Conversion replaces all functions of the Token Hotbar but uses 
 
 ## Purpose
 
+Right-click a hotbar slot to change **token disposition** (friendly, enemy, neutral). That helps auras and friend/foe handling on the map.
+
+For a compact party bar with LP/AE/KP, see [PC Quickbar](en-sc-schnellleiste).
+
 The intention is to give the GM and players quick access to everything without the hero sheet blocking the GUI.
 
 - **Speed**: No need to open character sheets for common actions

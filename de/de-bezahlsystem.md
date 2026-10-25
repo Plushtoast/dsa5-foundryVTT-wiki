@@ -1,4 +1,4 @@
-# Bezahlsystem
+﻿# Bezahlsystem
 
 *Zuletzt bearbeitet: 2025-01*
 

@@ -34,7 +34,7 @@ The **Skill Rating (SR)** must be high enough, depending on the difficulty of th
 | Hard (-3) | 19 |
 | Very Hard (-6) | 19+ |
 
-The exact formula is: **SR ≥ 10 - (Modifier × 3)**
+The exact formula is: **SR = 10 - (Modifier � 3)**
 
 ## How It Works
 

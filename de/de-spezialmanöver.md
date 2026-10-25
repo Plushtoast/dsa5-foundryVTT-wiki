@@ -1,4 +1,4 @@
-# Kampfsonderfertigkeiten und Manöver
+﻿# Kampfsonderfertigkeiten und Manöver
 
 *Zuletzt bearbeitet: 2025-01*
 

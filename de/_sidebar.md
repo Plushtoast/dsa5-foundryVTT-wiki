@@ -31,6 +31,8 @@ de | [en](Home)
 * [Händler](de-haendler)
 * [Kalender](de-kalender)
 * [Kampf](de-kampf)
+* [Verfolgungsjagden](de-verfolgungsjagd)
+* [Fahrzeuge](de-fahrzeuge)
 * [Kampfsonderfertigkeiten](de-spezialmanöver)
 * [Meister-Menü](de-meister-menue)
 * [Patzer-Tabellen](de-botch-tabellen)
@@ -44,10 +46,12 @@ de | [en](Home)
 * [Systemeinstellungen](de-systemeinstellungen)
 * [Szeneneinstellungen](de-meister-menue-szeneneinstellungen)
 * [Token-Hotbar](de-token-hotbar)
+* [PC-Schnellleiste](de-sc-schnellleiste)
 * [Vergleichende Proben](de-vergleichende-proben)
 * [Waffen- und Rüstungsbeschädigung](de-waffen-und-ruestungsbeschadigung)
 * [Berittener Kampf](de-berittener-kampf)
 * [Beschwörung](de-beschwoerung)
+* [Kooperative Magie](de-kooperative-magie)
 * [Gegenstände verschleiern](de-gegenstaende-verschleiern)
 * [Prügeleien](de-pruegelei)
 * [Schwarmregeln](de-schwarmregeln)
@@ -64,6 +68,7 @@ de | [en](Home)
 * [Treffer- & Rüstungszonen](de-trefferzonen)
 * [Widrige Umstände](de-umstaende)
 * [Artefakte verzaubern](de-artefakte-verzaubern)
+* [Magische Analyse](de-magische-analyse)
 
 **Fortgeschrittene Mechanismen**
 * [Auren](de-auren)
@@ -81,5 +86,5 @@ de | [en](Home)
 **Empfehlungen**
 * [Module](de-module)
 
-*[x]Zuletzt bearbeitet: 01.2025*  
-*Seite überarbeitet und neu gegliedert - 16 neue Seiten hinzugefügt*  
+*[x]Zuletzt bearbeitet: 10.2026*  
+*Seite überarbeitet und neu gegliedert*  

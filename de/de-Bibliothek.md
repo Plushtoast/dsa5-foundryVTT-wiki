@@ -17,6 +17,12 @@ Oben in der Leiste befinden sich 2 Buttons:
 9. **Beschreibung durchsuchen** Durchsuche die Beschreibung ebenfalls. Verbraucht zusätzliche Ressource (RAM) und benötigt einen Reload von Foundry nach dem Ändern.
 10. **Stöber Modus** Durchstöbere die Bibliothek und schau dir die Items direkt mit Beschreibung und Attributen an.
 11. **Ohne Duplikate** Versucht Duplikate bei der Suche auszublenden.
+12. **Listentabelle** Sortierbare Spalten (Name, Typ, Quelle, Preis, plus typspezifische Werte wie AT/PA/TP oder RS), damit sich Items vergleichen lassen.
+13. **Erweiterte Suche** Zusätzliche Felder (Region, Kampftalent, Munitionsgruppe, Verbreitungsgrad, Landschaft, …).
+14. **Module permanent filtern** als Fenstersteuerung.
+15. **Itemverbesserungen** sind in der Bibliothek verfügbar. Ein Edelstein als Kraftquelle: Aktiven Effekt vom Typ Verbesserung, Untertyp Kraftquelle, auf den Stein ziehen.
+
+![Bibliothek Listentabelle](de/images/de-bibliothek-tabelle.webp)
   
 ![Bibliothek](de/images/de-bibliothek_1.webp)  
 

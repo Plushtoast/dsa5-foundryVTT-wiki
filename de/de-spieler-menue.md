@@ -1,59 +1,69 @@
 # Spieler Menü
 
-Das Spieler Menü ist ein mächtiges Werkzeug, das komplexe Regelmechanismen automatisiert und Spielern (sowie dem Spielleiter) hilft, aufwendige Proben und Vorgänge zu verwalten.
+*Zuletzt bearbeitet: 10.2026*
+
+Das Spieler Menü automatisiert komplexe Regelmechanismen: Beschwörung, Alchimie, Artefaktzauberei und Handwerk. Reiter erscheinen je nach installierten Modulen und den Talenten des gewählten Akteurs.
 
 ## Zugriff
 
-Das Menü ist über die Werkzeugleiste am linken Bildschirmrand erreichbar:
-1.  Wähle die **DSA Menü** Ebene (Icon: `DSA Logo` oder ähnlich).
-2.  Klicke auf das **Spieler Menü** Werkzeug (Icon: `Person mit Zahnrad` / `fas fa-dsa5-player`).
+- Linke Szenenleiste → **Spieler Menü** (DSA-Hut-Zauberer)
+- Begleiterreiter **Beschwörung starten**
+- Extra-Flow-Button an einer passenden Talentprobe (Kreatur, Waffe oder Rezept auf den Dialog ziehen)
 
-![Spieler-Menü Übersicht](de/images/de-spieler-menue-overview.webp)
+Ist kein Akteur gewählt, zeigt der Kopf **Akteur auswählen** mit Porträts. Akteur hineinziehen oder aus der Liste wählen. Fähigkeitsabzeichen unter dem Namen springen zum passenden Reiter (Beschwörer, Alchimist, Schmied, Artefaktzauberer).
+
+Geführte **nächster Schritt**-Hinweise sagen, was als Nächstes kommt. Tooltips erklären die Steuerung.
+
+![Spieler Menü](de/images/de-spieler-menue.webp)
 
 ## Funktionen
 
-Das Menü ist in verschiedene Bereiche unterteilt, die je nach Bedarf genutzt werden können.
+### 1. Beschwörung
 
-### 1. Beschwörung (Elementare & Dämonen)
-Dieser Bereich hilft bei der Beschwörung von Wesenheiten.
+Siehe [Beschwörung](de-beschwoerung). Zirkelhelfer für einen Beschwörerzirkel wählst du hier (höchstens sieben). Siehe [Kooperative Magie](de-kooperative-magie).
 
-*   **Vorbereitung**: Ziehe den beschwörenden Charakter (Dich selbst) in das Menü (falls nicht automatisch ausgewählt).
-*   **Wesen auswählen**: Ziehe das Wesen, das du beschwören möchtest (z.B. aus dem Kompendium), per Drag & Drop in den Beschwörungsbereich.
-*   **Zauberwahl**: Wähle den passenden Zauber (z.B. *Invocatio Minor*, *Manifesto*).
-*   **Modifikationen**:
-    *   Du kannst verschiedene Verbesserungen für das beschworene Wesen auswählen (z.B. bessere Attacke, Rüstungsschutz).
-    *   Das System berechnet automatisch die Erschwernis der Probe und die Kosten (AsP).
-*   **Probe**: Ein Klick auf den Würfel führt die Beschwörungsprobe durch. Bei Erfolg wird das Wesen mit den gewählten Werten erstellt (oder die Werte werden angezeigt).
+### 2. Alchimie (Grundregelwerk)
 
-![Beschwörung im Spieler-Menü](de/images/de-spieler-menue-summoning.webp)
+Helfer für Tränke und Elixiere. Siehe [Alchimie](de-alchimie).
 
-### 2. Alchimie (Tränke brauen)
-Ein Helfer für die Herstellung von Tränken und Elixieren.
+- Aktiver Akteur muss der Alchimist sein (Alchimie FW > 4)
+- Rezept hineinziehen
+- Sammelproben, QS, Zeit, Patzertabellen
 
-*   **Akteur**: Stelle sicher, dass dein Alchimist im Menü aktiv ist.
-*   **Rezept**: Ziehe ein Rezept (Item) per Drag & Drop in das Menü.
-*   **Brauvorgang**:
-    *   Das Tool unterstützt bei den notwendigen Sammelproben.
-    *   Es berechnet Qualitätsstufen (QS) und die benötigte Zeit.
-    *   Bei Misserfolg (Patzer) können entsprechende Tabellen für Nebenwirkungen konsultiert werden.
+### 3. Schmieden & Handwerk (Aventurisches Kompendium)
 
-![Alchimie im Spieler-Menü](de/images/de-spieler-menue-alchemy.webp)
+Drei Modi:
 
-### 3. Schmieden & Handwerk
-Ähnlich wie die Alchimie unterstützt dieser Bereich bei der Herstellung von Waffen, Rüstungen und anderen Gegenständen.
+| Modus | Bedeutung |
+|-------|-----------|
+| **Herstellung** | Neue Waffe oder Rüstung aus Rezept, Material, Technik, Verbesserungen |
+| **Behandlung** | Eine **bereits besessene** Waffe, Rüstung oder Munition ändern |
+| **Munition** | Munition herstellen; Spezialmunition braucht **Geschosshersteller** |
 
-*   **Ablauf**:
-    1.  Handwerker auswählen.
-    2.  Bauplan/Rezept (Waffe/Rüstung) hineinziehen.
-    3.  Materialien und Berufsgeheimnisse (falls nötig) auswählen.
-    4.  Sammelproben würfeln, bis die nötigen QS erreicht sind.
+Behandlung wirkt auf das hineingezogene Item (muss editierbar sein). Munition stapelt auf vorhandene Munition, wenn möglich.
 
-### 4. Artefakte
-(Falls verfügbar) Unterstützung bei der Erschaffung magischer Artefakte (Arcanovi etc.).
+### 4. Artefaktzauberei (Grundregelwerk)
+
+Braucht Arcanovi und mindestens einen Zauber. Waffe, Rüstung, Ausrüstung oder Munition **aus jedem besessenen oder editierbaren Dokument** ablegen oder wählen, nicht nur aus dem Inventar des Zauberers. Siehe [Artefakte verzaubern](de-artefakte-verzaubern).
 
 ### 5. Charakter-Rechner
-Ein kleiner Button (oft oben rechts oder im Menü) öffnet den Charakter-Rechner, der hilft, Steigerungskosten (AP) zu berechnen oder Attribute zu planen.
+
+Ein kleiner Button öffnet den Charakter-Rechner für Steigerungskosten (AP) oder Attributplanung.
+
+Verwandt (eigene Wiki-Seiten): [Pflanzensuche](de-pflanzensuche), [Nahrungssuche](de-nahrungssuche).
 
 ## Hinweise
-*   Viele dieser Funktionen setzen voraus, dass die entsprechenden Talente und Zauber auf dem Charakterbogen vorhanden sind.
-*   Drag & Drop ist der Schlüssel zur Bedienung dieses Menüs.
+
+- Viele Funktionen setzen die passenden Talente und Zauber auf dem Bogen voraus
+- **Drag & Drop** ist der Schlüssel
+- Das Menü merkt sich den letzten aktiven Charakter
+- Einige Reiter brauchen Zusatzmodule
+
+## Siehe auch
+
+- [Beschwörung](de-beschwoerung)
+- [Alchimie](de-alchimie)
+- [Artefakte verzaubern](de-artefakte-verzaubern)
+- [Kooperative Magie](de-kooperative-magie)
+- [Meister-Menü](de-meister-menue)
+- [Charakterbogen](de-charakterbogen)

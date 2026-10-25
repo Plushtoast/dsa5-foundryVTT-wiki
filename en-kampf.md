@@ -1,5 +1,29 @@
 # Combat
-Combat begins with the GM creating an encounter and the initiative is rolled.  
+Combat begins with the GM creating an encounter and the initiative is rolled.
+
+## Combat modes
+
+The Combat Tracker header has a **mode icon** (GM). Click it to switch the encounter. With an empty tracker, **Start combat** lists the same modes.
+
+| Mode | What it is |
+|------|------------|
+| **Standard combat** | Initiative and normal combat |
+| **Brawling** | Unarmed bruises instead of LP. See [Brawling](en-pruegelei) |
+| **Chase** | Distance, terrain, catch or escape. See [Chases](en-verfolgungsjagd) |
+| **Vehicle chase** | Same loop in RE for ships. See [Vehicles](en-fahrzeuge) |
+| **Naval combat (MKR)** | Mass combat rounds between vehicles |
+
+The info button next to the mode opens a short rules hint (or the Core Combat chapter if `dsa5-core` is installed). Vehicles can only join naval MKR or vehicle chase.
+
+The optional **TDE combat tracker** (token portrait strip) is the same encounter in compact form: portraits, chase actions, MKR phases, and group counts. Enable it in system settings.
+
+### Groups and minions
+
+- **Auto-group identical unlinked NPCs** — users icon in the tracker header. Off in chase and naval MKR.
+- **Group selected tokens** — select tokens on the canvas, right-click a combatant. **Remove from group** on a grouped row.
+- A group collapses to one row with `× living`. Ending the turn skips the rest of that group.
+
+**Attack of Opportunity** (−4, no defense) is a checkbox on the melee attack dialog. **Surprised** is a condition: the first action against that character is undefended.
 
 ## Differences between the GM and the player
 The combat process differs between player and GM in that the GM must also select the token to attack with beforehand. The easiest way to do this is to double-click the active player in the INI list. This selects the clicked token and opens the character sheet.  

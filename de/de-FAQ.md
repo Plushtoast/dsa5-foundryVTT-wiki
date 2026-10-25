@@ -1,4 +1,4 @@
-**Foundry aktualisiert seine Module und Spielsysteme nicht automatisch. Schaut deshalb regelmäßig ob Updates verfügbar sind und installiert diese.**
+﻿**Foundry aktualisiert seine Module und Spielsysteme nicht automatisch. Schaut deshalb regelmäßig ob Updates verfügbar sind und installiert diese.**
 Viele Probleme lassen sich oft mit einem Update beheben.
 
 ## Wie kann ich meine gekauften Foundry Produkte bei Foundry aktivieren?

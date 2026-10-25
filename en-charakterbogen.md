@@ -86,24 +86,19 @@ The moon symbol **b)** lets you rest. A pop-up will open and you can select some
 1. **Experience level**: Here, the available and spent adventure points are managed. Details about this in the [character creation.](en-charaktererstellung). You can always overwrite the existing numbers manually. We strongly recommend to use a external [tool](en-ressources) to keep track of your character and AP, and only mirror the char within Foundry.  
 
 ## 5. Equipment
-In the equipment sheet the inventory of the character is administered. All items assigned to the character are visible here.  
-To add new items, they can be dragged onto the character sheet from the library. Alternatively, [content can be created.](en-eigene_inhalte_erstellen)  
+The equipment tab behaves like the [Library](en-bibliothek): category tabs, filters, and several view modes. All items assigned to the character are visible here.  
+To add new items, drag them from the library onto the sheet. Alternatively, [content can be created.](en-eigene_inhalte_erstellen)  
 ![](images/en-charactersheet-09.webp)
 
-1. **Equipment**: All items equipped by the character, sorted into categories (melee weapon, armor, container, ammo, etc.).  
-	a. **Worn**: Only weapons and armors marked here can be actively used in combat . Armor that is not worn this way must be carried by the char. If you ever wonder why you are encumbered, equip your armor.  
-	- Only equip melee weapons you are actively using. In combat, the correct values for weapon size is calculated, but when you equip everything you own just to have it ready in the combat tab, the code gets confused. You never want confused code. He may start crying, and ain't nobody got time for that.
-
-	b. **Amount**: Left-click to increase the number, right-click to decrease it. Handy to simulate that you run out of something. Just set the amount to 0, and increase it when you re-stock.  
-
-	c. **Weight**: Calculated based on the amount and the individual weight of an item.
-
-	d. **Edit, Share, Details**: The edit icon opens the item for editing. The speech bubble shares the item's info in the chat. The arrow can be used to expand and collapse the details.    
-
-2. **Carrying Capacity**: The carrying capacity is automatically calculated according to TDE 5 rules. As soon as the carrying power is exceeded, the character receives encumbrance levels.  
-
-3. **Purse**: This is where the chars money is stored. In the Foundry module, all money values are in silver. So 20 Ducats are entered as 200, 5 Haler are entered as 0.5.  
-**GM tipp**: via  chat command /getPaid the SL can pay a/some/all character/s money as a reward. Select the corresponding token/s before you enter the command.
+1. **Category tabs**: Icon tabs for the item types that are actually present, plus **All**.
+2. **Filters**: Sort by name, weight, or type. Chips for **Equipped**, **Enchanted**, **Damaged**, **Useables**. **Flat** flattens bags into one list. Search also matches names **inside bags**.
+3. **Views** (remembered per user): **List**, **Grid** (tiles), **Detailed**. Glance badges show TP, AT/PA, PRO, remaining uses, and similar.
+4. **Worn**: Only weapons and armor marked worn are used in combat. Do not wear every melee weapon you own just to have it on the combat tab.
+5. **Amount**: Left-click to increase, right-click to decrease.
+6. **Use**: Click the image of a usable item (consumable, plant, alcohol, charged enchantment). Multiple actions open **Choose an action**.
+7. **Coat a weapon**: Right-click a poison → **Coat weapon** → pick melee, ranged, or ammunition.
+8. **Carrying Capacity**: Calculated by TDE 5 rules. Exceeding it applies encumbrance. Click carried weight to apply a pack-mule active effect for companions.
+9. **Purse**: Money is stored in silver. 20 ducats = 200, 5 hellers = 0.5. GM tip: `/getPaid` (roll formulas allowed) after selecting tokens.
 
 
 ## 6. State
@@ -148,6 +143,7 @@ The magic sheet does not appear until a magic special skill, spell, ritual, or m
 2nd **Carmic Special Skills**: All karmic special skills assigned to the character.
 3. **Tradition, Leadership Trait, Aspect, Benevolent Talents**: the Leadership Trait must be specified here, as it is also used to calculate the KaP in the [Traits](en-charakterbogen#4-attributes).  
    - Benevolent talents should definitely be entered here. Pay attention to correct spelling. The state "Rapture" takes these entries into account.
+4. **Ceremonial Item**: Same pattern as tradition artifacts for spellcasters. Pick a flagged item as the ceremonial item so matching ceremonial special abilities apply.
 5. **Blessings**  
   
 ![Religion](images/en-charactersheet_0.webp)

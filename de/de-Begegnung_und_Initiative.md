@@ -35,9 +35,11 @@ Ihr könnt die Initiative als SL auch bearbeiten (Bsp.: Aktion verzögern oder A
 ![INI bearbeiten](de/images/de-begegnung_und_initiative_4.webp)  
   
 
-## Prügelei
+## Kampfmodi und Gruppen
 
-Um eine Prügelei auszulösen siehe auch [Prügeleien](de-pruegelei)
+Über das Modus-Symbol im Tracker-Kopf wechselt ihr zwischen normalem Kampf, [Prügelei](de-pruegelei), [Verfolgungsjagd](de-verfolgungsjagd) und [Seegefecht](de-fahrzeuge). Siehe [Kampf](de-kampf).
+
+Identische unverbundene NSC-Token können über das Nutzer-Symbol automatisch gruppiert werden oder per Hand aus markierten Token. Eine zugeklappte Gruppe belegt einen Initiativplatz. Zugende überspringt die restlichen Mitglieder.
   
-*[x]Zuletzt bearbeitet: 04.11.2021*    
+*[x]Zuletzt bearbeitet: 10.2026*    
 *Änderung: Bilder neu erstellt, Text überarbeitet*  

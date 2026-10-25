@@ -1,4 +1,4 @@
-# AP- und Geld-Tracker
+﻿# AP- und Geld-Tracker
 
 Das System bietet eine optionale Funktion, um alle Änderungen an Abenteuerpunkten (AP) und dem Vermögen der Charaktere automatisch zu protokollieren. Dies ist besonders nützlich für Spielleiter, um den Fortschritt und die Ausgaben der Gruppe im Blick zu behalten.
 

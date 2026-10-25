@@ -40,6 +40,10 @@ You can also use the chat command `/gc`:
 
 **Syntax:** `/gc [Talent Name] [Modifier]`
 
+### Via Journal Enricher
+
+Group-check enrichers support alternative talents, for example `@Gc[Perception 1,Self-Control -1]`. That posts a roll request where players pick any of the listed skills.
+
 ### Via Token Hotbar
 
 If you have a talent in the Token Hotbar, you can start a Group Check for that talent with a **Shift+Click**.

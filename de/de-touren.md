@@ -1,4 +1,4 @@
-# Interaktive Touren (Tutorials)
+﻿# Interaktive Touren (Tutorials)
 
 Das DSA5 System für Foundry VTT bietet integrierte, interaktive Touren, die dich Schritt für Schritt durch die wichtigsten Funktionen führen. Diese sind ideal für Einsteiger, um sich mit der Benutzeroberfläche vertraut zu machen.
 

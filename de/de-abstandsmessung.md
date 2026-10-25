@@ -1,4 +1,4 @@
-# Abstandsmessung (DPS - Dere Positioning System)
+﻿# Abstandsmessung (DPS - Dere Positioning System)
 
 *Zuletzt bearbeitet: 2025-01*
 

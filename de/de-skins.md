@@ -1,20 +1,25 @@
-# Eigene Designs verwenden
+﻿# Eigene Designs verwenden
 
 Es gibt eine Einstellung, um den Skin zu ändern (Gesamtstil für Das Schwarze Auge).
 
 ![Skin Einstellung](de/images/de-skins-setting.webp)
 
-Derzeit verfügbare Skins sind:
+**Einstellungen konfigurieren → DSA5 → Design** (Client). Der Skin folgt außerdem Foundrys **UI-Konfiguration → Farbschema** (Anwendungen/Oberfläche hell/dunkel).
 
-* "immersiv", war in allen bisherigen Versionen so
-* "immersiv dsa4/5", Standard, beinhaltet die Layoutänderungen gemäß der neuen DSA5 RSHs
-* "nackt (beta)", mehr wie der Foundry-Standard, der im Grunde ein abgespeckter Skin ist, damit Modder ihre Skins leichter hinzufügen können
+| Einstellung | Farbschema |
+|-------------|------------|
+| **Aventurisch (Standard)** | Hell und dunkel (zurückgenommen) |
+| **Klassisch – Drachenleder** | Nur dunkel (verziertes Leder; der Dark-Mode-Skin) |
+| **Klassisch – Pergament** | Nur hell |
+| **Nackt** | Nur dunkel, flach / weniger Details |
+
+Kollidieren Skin und Foundry-Farbschema, bietet ein Dialog die unterstützten Kombinationen. Drachenleder zwingt Charakterbögen auf das dunkle Leder-Thema: Foundry Anwendungen/Oberfläche auf **Dunkel**, dann DSA5 Design auf **Klassisch – Drachenleder**.
+
+Spieler wählen ihren eigenen Skin. Eigene CSS-Stylesheets kannst du weiter hinzufügen.
 
 ![Immersive Skin](de/images/de-skins-immersive.webp)
 
 ![Naked Skin](de/images/de-skins-naked.webp)
-
-Warum haben wir dies hinzugefügt? Es könnte einen "Dark Mode"-Skin in Zukunft geben. Außerdem kannst du jetzt deine eigenen CSS-Stylesheets einfacher hinzufügen und alle eure Spieler können ihren Lieblingsskin selbst auswählen.
 
 Entwickler, die ihren eigenen Stil erstellen wollen, sollten im Grunde Folgendes tun:
 

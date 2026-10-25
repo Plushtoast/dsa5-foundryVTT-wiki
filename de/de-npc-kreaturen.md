@@ -1,4 +1,4 @@
-# NSCs und Kreaturen
+﻿# NSCs und Kreaturen
 
 In Foundry VTT unterscheidet das DSA5 System zwischen verschiedenen Arten von Akteuren, die jeweils eigene Charakterbögen und Funktionen haben.
 

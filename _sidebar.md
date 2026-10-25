@@ -31,6 +31,8 @@
 * [Merchants](en-haendler)
 * [Calendar](en-kalender)
 * [Combat](en-kampf)
+* [Chases](en-verfolgungsjagd)
+* [Vehicles](en-fahrzeuge)
 * [Combat Maneuvers](en-spezialmanöver)
 * [GM Menu](en-meister-menue)
 * [Botch Tables](en-botch-tabellen)
@@ -44,10 +46,12 @@
 * [System Settings](en-systemeinstellungen)
 * [Scene Settings](en-Meister-Menue-Szeneneinstellungen)
 * [Token Hotbar](en-token-hotbar)
+* [PC Quickbar](en-sc-schnellleiste)
 * [Comparative Checks](en-vergleichende-proben)
 * [Weapon and Armor Damage](en-waffen-und-ruestungsbeschadigung)
 * [Mounted Combat](en-berittener-kampf)
 * [Summoning](en-beschwoerung)
+* [Cooperative Magic](en-kooperative-magie)
 * [Item Concealment](en-gegenstaende-verschleiern)
 * [Brawling](en-pruegelei)
 * [Swarm Rules](en-schwarmregeln)
@@ -64,6 +68,7 @@
 * [Hit and Armor Zones](en-trefferzonen)
 * [Adverse Conditions](en-umstaende)
 * [Enchanting](en-artefakte-verzaubern)
+* [Magical Analysis](en-magische-analyse)
 
 **Advanced Mechanisms**
 * [Auras](en-auren)
@@ -81,5 +86,5 @@
 **Recommendations**
 * [Additional Modules](en-module)
 
-*[x]Last updated: 12.2025*  
+*[x]Last updated: 10.2026*  
 *File names synchronized with German documentation*

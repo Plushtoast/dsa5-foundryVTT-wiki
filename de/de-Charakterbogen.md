@@ -91,20 +91,20 @@ die bei der Erstellung oder später aus der Bibliothek auf den Helden gezogen we
 ![Eigenschaften](de/images/de-charakterbogen_6.webp)  
 
 ## 5. Ausrüstung
-Im Ausrüstungsbogen wird das Inventar des Charakters verwaltet. Hier sind alle Items sichtbar, die dem Charakter zugewiesen sind.
+Der Ausrüstungsreiter verhält sich wie die [Bibliothek](de-bibliothek): Kategorie-Tabs, Filter und mehrere Ansichten. Hier sind alle Items sichtbar, die dem Charakter zugewiesen sind.
 Um neue Items hinzuzufügen, können diese aus der Bibliothek auf den Charakterbogen gezogen werden. Alternativ können [Inhalte erstellt werden.](de-eigene_inhalte_erstellen)
 
-1. **Ausrüstung**: Alle vom Charakter ausgerüteten Gegenstände sortiert in Kategorien (Nahkampfwaffe, Rüstung, Behältnis, Munition etc.).  
-2. **Tragen/Ausrüsten**: Hier wird Ausrüstung auch als "getragen" markiert. Nur so können Waffen und Rüstungen im Kampf verwendet werden. Behälter belasten den Charakter nur, wenn sie auch ausgerüstet sind. 
-3. **Tragkraft Behälter**: Gibt die aktuelle Belastung und maximale Tragkraft eines Behältnises an.   
-4. **Anzahl**: Durch einen Linksklick kann die Zahl erhöht, durch einen Rechtsklick verringert werden.  
-5. **Gewicht**: Berechnet auf Basis der Anzahl und des Einzelgewichts das Gesamtgewicht.  
-6. **Bearbeiten, teilen, Details**: Das Bearbeiten Symbol öffnet den Gegenstand zur Bearbeitung. Die Sprechblase teilt die Infos des Gegenstandes im Chat.   
-Über den Pfeil können die Details auf- und zugeklappt werden.  
-7. **Tragekraft**: Die Tragkraft wird automatisch nach DSA 5 Regeln berechnet. Sobald die Tragkraft überschritten wird, erhält der Charakter Belastungsstufen.  
-8. **Geldbeutel**: Hier wird das Geld des Charakters verwendet. (SL Tipp: über den Chat Befehl /getPaid kann der SL allen Charakteren (Token markieren!) Geld als Belohnung auszahlen)    
+1. **Kategorie-Tabs**: Symbol-Tabs für die tatsächlich vorhandenen Itemtypen, plus **Alle**.
+2. **Filter**: Sortierung nach Name, Gewicht oder Art. Chips für **Angelegt**, **Verzaubert**, **Beschädigt**, **Verbrauchbares**. **Flach** klappt Taschen zu einer Liste auf. Die Suche findet auch Namen **in Taschen**.
+3. **Ansichten** (pro Nutzer gemerkt): **Liste**, **Kacheln**, **Detail**. Badges zeigen TP, AT/PA, RS, Restladungen und ähnliches.
+4. **Tragen/Ausrüsten**: Nur so können Waffen und Rüstungen im Kampf verwendet werden. Nicht jede Nahkampfwaffe anlegen, nur damit sie im Kampfreiter steht.
+5. **Anzahl**: Linksklick erhöht, Rechtsklick verringert.
+6. **Benutzen**: Klick auf das Bild eines verbrauchbaren Items (Trank, Pflanze, Alkohol, geladene Verzauberung). Mehrere Aktionen öffnen **Aktion wählen**.
+7. **Waffe bestreichen**: Rechtsklick auf ein Gift → **Waffe bestreichen** → Nahkampf, Fernkampf oder Munition wählen.
+8. **Tragkraft**: Wird nach DSA-5-Regeln berechnet. Überschreiten gibt Belastung. Klick auf das getragene Gewicht setzt für Begleiter den Packesel-Effekt.
+9. **Geldbeutel**: Geld in Silbertalern. (SL-Tipp: `/getPaid` nach Tokenmarkierung; Würfelformeln sind erlaubt.)    
   
-![Charakterbogen Ausrüstung](de/images/de-charakterbogen_7.webp)
+![Charakterbogen Ausrüstung](de/images/de-inventar-bogen.webp)
 
 ## 6. Status
 Das Statusfenster beinhaltet alle für den Charakter aktiven Zustände und Status. Ein paar davon werden automatisch gehandhabt (Bsp.: Schmerz durch Lebenspunkte,
@@ -141,6 +141,7 @@ Der Magiebogen erscheint erst, wenn dem Charakter eine magische Sonderfertigkeit
 2. **Karmale Sonderfertigkeiten**: Alle dem Charakter zugeordneten karmalen Sonderfertigkeiten.
 3. **Tradition, Leiteigenschaft, Aspekt, Wohlgefällige Talente**: die Leiteigenschaft muss hier angegeben werden, da sich darüber auch die KaP in den [Eigenschaften](de-charakterbogen#4-eigenschaften) berechnen.  
    - Wohlgefällige Talente sollten hier unbedingt eingetragen werden. Achtet auf korrekte Schreibweise. Der Zustand "Entrückung" berücksichtigt diese Einträge.
+4. **Zeremonialgegenstand**: Gleicher Aufbau wie Traditionsartefakte bei Zauberern. Ein markiertes Item als Zeremonialgegenstand wählen, damit passende zeremoniale Sonderfertigkeiten greifen.
 5. **Segnungen**  
   
 ![Religion](de/images/de-charakterbogen_12.webp)

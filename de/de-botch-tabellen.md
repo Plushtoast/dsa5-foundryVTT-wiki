@@ -1,4 +1,4 @@
-# Patzer-Tabellen (Botch Tables)
+﻿# Patzer-Tabellen (Botch Tables)
 
 *Zuletzt bearbeitet: 2025-01*
 

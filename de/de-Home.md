@@ -1,4 +1,4 @@
-## Was ist The Dark Eye (TDE) - Das Schwarze Auge (DSA) und was bietet es in Foundry?
+﻿## Was ist The Dark Eye (TDE) - Das Schwarze Auge (DSA) und was bietet es in Foundry?
 
 Das Schwarze Auge/The Dark Eye ist ein Pen and Paper Rollenspiel welches seit fast 40 Jahren in der Welt Aventurien spielt. Seine 5te Edition wurde von Ulisses Spiele veröffentlicht und bietet einen Welt mit einzigartiger Tiefe und Vielfalt wie fast kein anderes Fantasy RPG.  
 

@@ -64,4 +64,4 @@ To repair an item, a craftsman (or magic) must restore the structure.
 **See also:**
 - [Combat](en-kampf.md)
 - [Damage Application](en-schadensanwendung.md)
-- [Combat Special Abilities](en-spezialmanöver.md)
+- [Combat Special Abilities](en-spezialman�ver.md)

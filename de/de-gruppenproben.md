@@ -1,4 +1,4 @@
-# Gruppenproben (Group Checks)
+﻿# Gruppenproben (Group Checks)
 
 *Zuletzt bearbeitet: 2025-01*
 
@@ -39,6 +39,10 @@ Du kannst auch den Chat-Befehl `/gc` verwenden:
 ```
 
 **Syntax:** `/gc [Talentname] [Modifikator]`
+
+### Über den Journal-Enricher
+
+Gruppenproben-Enricher unterstützen alternative Talente, z.B. `@Gc[Sinnesschärfe 1,Selbstbeherrschung -1]`. Das erzeugt eine Probenanfrage, bei der die Spieler eines der genannten Talente wählen.
 
 ### Über die Token-Hotbar
 

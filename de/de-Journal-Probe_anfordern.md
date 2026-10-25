@@ -5,6 +5,7 @@ Als Spielleiter gibt es im Chatfenster über die Befehle `/rq` (einfache Probe) 
 Dies kann ebenfalls in Journaleinträgen verwendet werden.  
 Befehl, der in den Text eingebettet werden muss: `@Rq[TALENT MODIFIKATOR]` oder `@Gc[TALENT MODIFIKATOR]` 
 Der Modifikator muss immer mit dazu geschrieben werden. Wird die Probe nicht modifiziert, muss eine 0 eingetragen werden (Bsp.: `@Rq[Sinnesschärfe -1]`/`@Gc[Kraftakt -1]`). Ein positiver Modifikator wird immer ohne das Vorzeichen eingetragen (Bsp.: `@Rq[Körperbeherrschung 2]`/`@Gc[Wildnisleben 2]`/`@Rq[Bekehren & Überzeugen 0]`).
+Gruppenproben können alternative Talente anbieten: `@Gc[Sinnesschärfe 1,Selbstbeherrschung -1]`. Die Spieler wählen dann eines der genannten Talente.
 
 ![Journal Request Code](de/images/de-journal-probe_anfordern_0.webp)
 ![Journal Request](de/images/de-journal-probe_anfordern_1.webp)

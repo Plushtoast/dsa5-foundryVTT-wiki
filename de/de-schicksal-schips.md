@@ -1,4 +1,4 @@
-# Schicksalspunkte (Schips)
+﻿# Schicksalspunkte (Schips)
 
 Schicksalspunkte, oft als "Schips" bezeichnet, sind eine wertvolle Ressource in DSA5. Sie erlauben es Spielern, das Schicksal zu beeinflussen und misslungene Würfe zu korrigieren oder zu verbessern.
 
@@ -29,10 +29,14 @@ Nach einem Würfelwurf erscheinen im Chat verschiedene Optionen, um Schips einzu
 
 1. Führe eine Probe durch (Talent, Zauber, Angriff, etc.)
 2. Das Ergebnis erscheint im Chat
-3. Klicke mit der rechten Maustaste auf die Chatnachricht oder nutze die Schips-Buttons
-4. Wähle die gewünschte Aktion
-5. Bei "Neu würfeln" wähle die Würfel aus, die neu gewürfelt werden sollen
+3. Rechtsklick auf die Chatnachricht → **Schip verwenden**
+4. Pool wählen (persönlich oder Gruppe) und Reiter: **Wurf wiederholen**, **Schaden wiederholen**, **Ergebnis verbessern**, **Qualitätsstufe erhöhen**
+5. Bei "Neu würfeln" die Würfel wählen, die neu gewürfelt werden sollen
 6. Der Schip wird automatisch abgezogen
+
+Verbessern braucht die passende Schips-Sonderfertigkeit. Verbessern ist +2 auf einen Würfel. +1 QS gilt für eine gelungene nicht-Kampfprobe. Neuwürfe bei opponierten Proben halten die Angriffs-/Verteidigungskette, statt eine alte Schadenskarte liegen zu lassen.
+
+Auf dem **Gruppenbogen** klickst du auf die Pips, um Gruppen-Schips auszugeben. Die ±-Buttons ändern das Maximum. Gruppen-Schips regenerieren vollständig erst am Abenteuerende.
 
 ### Besonderheiten
 
@@ -59,6 +63,18 @@ Der Spielleiter kann Gruppen-Schips über das **Meister-Menü** verwalten:
 Wenn ein Spieler einen Schip verwenden möchte, kann er wählen:
 - **Persönlicher Schip:** Wird vom eigenen Vorrat abgezogen
 - **Gruppen-Schip:** Wird vom gemeinsamen Vorrat der Gruppe abgezogen
+
+## Gottesschips, Erzdämonenchips und Meisterschips
+
+Mit **Aventurisches Götterwirken 2** wächst die Schips-App um Pools aus *Schicksal und Verdammnis*.
+
+- Zugeordnete Götter- und Erzdämonenchips erscheinen als extra Pips auf dem Charakterbogen.
+- In der gemeinsamen App kannst du **besondere (Gott / Erzdämon)**-Chips für Aktionen der Gottheit oder des Dämons ausgeben (Neuwürfe, besondere 2W6-Symbolergebnisse).
+- Dämonenmal / Namenlose Tradition blockiert **Götterchips** (nicht den Namenlosen).
+- **Meisterschips** sind ein SL-Pool: auf einen ausgegebenen Schip antworten, einen Schadenswurf erzwingen, +1W6 TP, oder einen Angriff scheitern lassen.
+- Gottesschips regenerieren **nicht** über Sonderfertigkeiten wie normale Schips. Erzdämonenchips können einen Regenerationszustand setzen und verknüpfte Zustände entfernen. Meisterschips verwaltet der SL, nicht die Heldenrast.
+
+Zugriff auch über den Gruppenbogen.
 
 ## Schips erhalten
 

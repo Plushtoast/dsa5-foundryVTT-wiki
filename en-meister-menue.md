@@ -4,7 +4,7 @@
 
 The GM Menu provides functions for the Game Master. All actors of type "Player" that have been assigned to at least one player with *Owner* rights are displayed. Characters can be rearranged or even removed from the menu.
 
-You can find it on the left side under *Master Menu* → *Master Menu*
+You can find it on the left side under *Master Menu* ? *Master Menu*
 
 ![Open GM Menu](images/en-meister-menue-open.webp)
 
@@ -70,6 +70,10 @@ The GM can manage group fate points that apply to the entire party:
 - Players can use these via the context menu in chat
 - Useful for shared resources in campaigns
 
+Functions that target the group also live on the **group token / group sheet**. That is the intended home for party-wide GM actions going forward.
+
+The GM can send a **stopwatch** to players when a decision is taking too long.
+
 ## Tips
 
 - **Quick Access**: Pin the GM Menu for easy access during sessions
@@ -84,3 +88,5 @@ The GM can manage group fate points that apply to the entire party:
 - [Breeding Pit](en-meister-menue-zuchtgrube)
 - [Player Menu](en-spieler-menue)
 - [Chat Commands](en-chatbefehle)
+- [PC Quickbar](en-sc-schnellleiste)
+- [Fate Points](en-schicksal-schips)

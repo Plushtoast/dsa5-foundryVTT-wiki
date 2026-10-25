@@ -1,30 +1,57 @@
 # Summoning
 
-You can find this function in the Player Menu. This menu can be opened, for example, via the quickbar on the left side of the GUI (found in the DSA Eye Menu).
+*Last updated: 10.2026*
 
-To summon creatures, follow these steps:
+Summoning lives in the [Player Menu](en-spieler-menue). You can also start it from the actor sheet.
 
-* Make sure an actor is active in the Player Menu. If none or the wrong one is active, drag the correct actor to the Player Menu via drag & drop. You may need to drag the link symbol on the character sheet next to the name.
-* Drag and drop the creature to be summoned as a template to the Player Menu (e.g., via the link symbol next to the name on the creature's sheet). You may need permission from the Game Master for this creature.
-* The tool automatically applies the rules for the respective creature. You may need additional modules to use rules for certain categories (e.g., spirits).
+## Starting Summoning
 
-![Summoning](images/en-beschwoerung-1.webp)
+- Left scene-control bar → **Player Menu** → **Summoning**
+- Companion tab → hat-wizard **Start summoning**
+- Right-click a summoning ritual or spell on the sheet → **Start summoning**
+- Drag a creature onto the companion tab → **As summoning favorite**
 
-* It also recognizes the necessary abilities for summoning the respective creature category and displays them to you.
-* Select extensions and creature abilities
-* You can now adjust the modifiers if needed.
-* Roll the summoning check to determine the QL available for adjustments and services.
-* As the final step, click on Finalize. The Game Master now receives a popup and must confirm the summoning with all settings.
+Make sure the summoner is the active actor in the Player Menu. If not, drag the actor in (link symbol next to the name on the sheet).
 
-![Summoning](images/en-beschwoerung-2.webp)
+Book modules add extra creature types (ghosts, fairies, undead, golems, chimeras, …). Core covers demons and elementals.
 
-* Once confirmed, a corresponding confirmation appears in the chat. From there, the creature can be dragged and dropped onto the battlefield.
+## Workflow
 
-![Summoning](images/en-beschwoerung-3.webp)
+1. Pick a creature type.
+2. Drag a creature in (or click a favorite). The GM gets **Summoning request**.
+3. **Ritual** phase: pick the ritual (Invocatio, Manifesto, …), optional **Circle helpers** (up to seven; unknown helpers make the lead roll harder). See [Cooperative Magic](en-kooperative-magie).
+4. Roll to get QL. QL is a budget for extensions and services.
+5. **Extensions** phase: improvements, entity abilities, summoning packages. Each costs 1 QL.
+6. **Finalize**. The GM confirms. Optionally grant the summoner token control.
+7. Place via **Drag onto the map**.
 
----
+The tool recognizes the abilities needed for that creature category. Pack summoning is available for demons and elementals if the matching special ability is present.
 
-**See also:**
-- [Player Menu](en-spieler-menue.md)
-- [NPCs and Creatures](en-npc-kreaturen.md)
-- [Spells & Liturgies - Apply Effects](en-zauber-liturgie-effekt-anwenden.md)
+## After the Summon
+
+Summoned creatures appear on the summoner's **Companion** tab under **Summoned Creatures**. The token should have **Link Actor Data** enabled.
+
+Control modes:
+
+| Mode | Used for | Counter |
+|------|----------|---------|
+| **Services** | Demons, elementals | Remaining services; vanish when empty; one lost at sunrise |
+| **Requests** | Ghosts, fairies | Fast-Talk per request; vanish when empty |
+| **Loyalty** | Undead, golems, chimeras, … | No counter; loyalty talent instead |
+
+On the companion card, spend or grant services with −1 / +1. Exhausted beings vanish.
+
+## Active Effects
+
+On an Active Effect, the effect wizard can modify summoning, for example:
+
+- Extra **services** for a creature type
+- Conjuring difficulty
+- AE cost
+
+## See also
+
+- [Player Menu](en-spieler-menue)
+- [Cooperative Magic](en-kooperative-magie)
+- [NPCs and Creatures](en-npc-kreaturen)
+- [Familiars](en-vertrautentiere)

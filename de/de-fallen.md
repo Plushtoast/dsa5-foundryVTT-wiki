@@ -1,133 +1,104 @@
 # Fallen und Regionsverhalten
 
-*Zuletzt bearbeitet: 2025-01*
+*Zuletzt bearbeitet: 10.2026*
 
-Das DSA5-System nutzt das Foundry VTT Regionensystem, um Fallen auf der Karte zu platzieren. Wenn Token bestimmte Bereiche betreten, können automatisch Fallen ausgelöst werden.
+Fallen sind Items. Ziehst du eine auf die Szene, entsteht eine Foundry-**Region** mit dem Verhalten **DSA-Falle**. Wahrnehmen, Entschärfen und Auslösen laufen über eine Chatkarte. Opponierte Angriffe, Timer, Jagden, Gifte, Krankheiten, Verzauberungen und Aktive Effekte gehören zu diesem Ablauf.
 
-![Falle auf der Karte](de/images/de-fallen-karte.webp)
-
-## Was sind Regionen?
-
-Regionen sind unsichtbare Bereiche auf der Karte, die bestimmte Verhaltensweisen auslösen können, wenn Token sie betreten oder verlassen. Das DSA5-System fügt den speziellen Verhaltenstyp **DSA-Falle** hinzu.
+Das Modul Katakomben bringt vorbereitete Fallenkarten mit. Eigene Fallen kannst du weiter selbst anlegen.
 
 ## Falle erstellen
 
-### Methode 1: Falle aus Bibliothek ziehen
+### Methode 1: Fallenitem ablegen
 
-1. Öffne die **Bibliothek** (Taste **L**)
-2. Suche nach einer Falle im Kompendium
-3. **Ziehe die Falle** direkt auf die Karte
-4. Eine Region mit dem Fallenverhalten wird automatisch erstellt
+1. Item vom Typ **Falle** anlegen oder eines aus Bibliothek / Katakomben-Pack nehmen.
+2. **Einstellungen** und **Ablauf** auf dem Item füllen.
+3. Auf die Karte ziehen. Eine Region mit Fallenverhalten entsteht.
+4. Auf ein vorhandenes Regionsblatt ziehen, um das Verhalten dort anzuhängen.
 
-### Methode 2: Region manuell erstellen
+Spieler, die das Item besitzen, die Szene aber nicht bearbeiten dürfen, schicken das Ablegen per Socket. Ein aktiver SL platziert es.
 
-1. Wechsle zur **Regionen-Ebene** (Symbol in der linken Werkzeugleiste)
-2. Zeichne eine neue Region
-3. Öffne die **Region-Einstellungen**
-4. Füge ein neues **Verhalten** hinzu
-5. Wähle **DSA-Falle** als Verhaltenstyp
-6. Konfiguriere die Fallenparameter
+### Methode 2: Region von Hand
 
-![Falle konfigurieren](de/images/de-fallen-konfiguration.webp)
+1. Zur **Regionen-Ebene** wechseln.
+2. Region zeichnen, Einstellungen öffnen, Verhalten **DSA-Falle** hinzufügen.
+3. Dieselben Parameter wie auf dem Item setzen.
 
-## Fallenparameter
+Vor dem Ablegen gibt es eine Vorschau. In den Verwaltungslisten hebt Hover die Region hervor; Klick schwenkt und wählt.
 
-### Grundeinstellungen
+## Parameter
 
-| Parameter | Beschreibung |
-|-----------|--------------|
-| **Name** | Bezeichnung der Falle |
-| **Beschreibung (SL)** | Nur für den Spielleiter sichtbare Details |
-| **Beschreibung** | Für Spieler sichtbare Beschreibung (nach Entdeckung) |
+### Einstellungen
 
-### Komplexität
+![Falle Einstellungen](de/images/de-falle-setup.webp)
 
-| Stufe | Bezeichnung | Beschreibung |
-|-------|-------------|--------------|
-| 0 | **Primitiv** | Einfache Fallgruben, lose Steine |
-| 1 | **Einfach** | Stolperdrähte, einfache Mechanismen |
-| 2 | **Komplex** | Aufwendige Mechaniken, magische Fallen |
+| Feld | Bedeutung |
+|------|-----------|
+| **Name** | Fallenname |
+| **Beschreibung (SL)** | Nur für den Spielleiter |
+| **Beschreibung** | Für Spieler nach der Entdeckung |
+| **Fallentyp** | Falltür, Steinfalle, Pfeilschussfalle, Klingenfalle, Quetschfalle, Rutschfalle, Erstickungsfalle, magische/karmale Falle |
+| **Auslöser** | Druckplatte, Stolperdraht, Schlossmechanismus, übernatürlich |
+| **Komplexität** | Primitiv (1 min), Einfach (5 min), Komplex (5 min) |
+| **Tarnwert** | Wie gut sie versteckt ist |
+| **Schwierigkeitswert** | Modifikator für Schlösserknacken |
+| **Ladungen** | Wie oft sie auslösen kann (0 = unbegrenzt) |
+| **Werkzeuge** | Werkzeuge zum Entschärfen |
 
-### Fallentyp
+Standardereignis der Region ist Token-Betreten. Andere Ereignisse (Verlassen, Runden-/Zugbeginn oder -ende) sind an der Region wählbar.
 
-| Typ | Beschreibung |
-|-----|--------------|
-| Falle (Standard) | Allgemeine Falle |
-| Stein | Herabfallende Steine |
-| Pfeil | Schussapparate |
-| Klinge | Schneidende Mechanismen |
-| Quetsch | Zuschlagende Fallen |
-| Rutsche | Abrutschende Böden |
-| Erstickung | Gasfreisetzung |
-| Magisch | Zauberbasierte Fallen |
+### Ablauf
 
-### Auslöser
+![Falle Ablauf](de/images/de-falle-ablauf.webp)
 
-| Auslöser | Beschreibung |
-|----------|--------------|
-| **Druckplatte** | Beim Betreten |
-| **Stolperdraht** | Beim Durchlaufen |
-| **Schloss** | Beim Öffnen (Türen, Truhen) |
-| **Übernatürlich** | Magische Detektion |
+Der Ablauf hängt vom Typ ab:
 
-### Weitere Parameter
+| Typ | Typischer Weg |
+|-----|----------------|
+| Falltür | Unopposed TP, Extras, Gifte, Effekte |
+| Stein | Startet eine Verfolgungsjagd (GS, FW, Distanz) |
+| Pfeil | Opponierter Fernkampfangriff, Ladungen als Salve |
+| Klinge | Opponierter Nahkampfangriff |
+| Quetschen | Kampftimer + Kraftakt-Gruppenprobe zum Entkommen |
+| Rutsche | Unopposed TP + Selbstbeherrschung (Betäubung) |
+| Ersticken | Timer mit steigendem Entkommensmodifikator |
+| Magisch | Verbraucht eine Ladung, würfelt eine geladene Verzauberung |
 
-| Parameter | Beschreibung |
-|-----------|--------------|
-| **Schwierigkeit** | Modifikator für Sinnesschärfe/Entschärfen |
-| **Tarnung** | Wie gut die Falle versteckt ist |
-| **Schadensformel** | Würfelformel für Schaden (z.B. "2d6+4") |
-| **Werkzeuge** | Benötigte Werkzeuge zum Entschärfen |
-| **Ladungen** | Wie oft die Falle auslösen kann (0 = unbegrenzt) |
+Gifte, Krankheiten, geladene Verzauberungen und Aktive Effekte auf dem Item kopieren auf die Region. Bei einem Treffer hängen sie am Opfer (Proben zum Widerstehen nach Bedarf). Optional **Beim Verlassen entfernen**.
 
-## Auslöser-Ereignisse
+## Chatkarte
 
-Du kannst wählen, bei welchen Ereignissen die Falle auslöst:
+Betritt ein Token die Region, erhält der SL eine Flüsterkarte **{name} löst {falle} aus.**
 
-- **Token betritt Region** (Standard)
-- **Token verlässt Region**
-- **Rundenbeginn**
-- **Rundenende**
-- **Zugbeginn**
-- **Zugend**
+| Button | Probe |
+|--------|-------|
+| **Wahrnehmen** | Sinnesschärfe, unmodifiziert außer Tarnung |
+| **Suchen** | Sinnesschärfe, Tarnung **+1 Erleichterung** |
+| **Entschärfen** | Schlösserknacken gegen Schwierigkeit. Braucht SF **Fallen entschärfen** |
+| **Falle deaktivieren** | Nur SL, keine Probe (erzwungenes Entschärfen) |
+| **Auslösen** | Jetzt feuern |
 
-## Falle auslösen
+Nach dem Auslösen: Reaktionen (Ausweichen, Entkommen, Jagd, Sturz, …), Schadensanwendung, Giftbutton, Sturzschaden, Quetsch- oder Erstickungstimer in Kampfrunden.
 
-Wenn ein Token die Region betritt:
+Entdeckte Fallen können die Spielerbeschreibung zeigen (**Dies den Spielern erzählen**).
 
-1. Das Spiel wird **pausiert** (optional)
-2. Die Kamera schwenkt zum Token
-3. Eine **Fallennachricht** erscheint im Chat
-4. Der **Soundeffekt** wird abgespielt (falls konfiguriert)
+Ohne **Fallen entschärfen** ist Entschärfen gesperrt.
 
-![Falle ausgelöst](de/images/de-fallen-ausgeloest.webp)
+## Canvas-Seitenleiste
 
-## Die Fallennachricht
+Token-Steuerung → **Fallen verwalten** (Minensymbol, nur wenn die Szene Fallen hat):
 
-Im Chat erscheinen Buttons für verschiedene Aktionen:
+- Geladene Fallen wieder scharf machen
+- Alle deaktivieren / aktivieren
+- Anzeigen / verbergen (Regionssichtbarkeit)
 
-- **Sinnesschärfe**: Falle bemerken
-- **Ausweichen**: Dem Schaden entgehen
-- **Schaden**: Fallenschaden anwenden
-- **Entschärfen**: Falle deaktivieren
+## Katakomben
 
-## Falle entschärfen
+Das Modul **dsa5-catacombs** legt vorbereitete Fallenitems ins Ausrüstungspack. Chatkarten können **Fallenregeln (Katakomben und Ruinen)** öffnen, wenn das Modul geladen ist. Das Journal ist Nachschlagewerk; gespielt wird auf der Region.
 
-Nach erfolgreicher Entschärfung:
-- Die Falle wird als **entschärft** markiert
-- Sie löst nicht mehr aus
-- Der Status kann im Region-Verhalten zurückgesetzt werden
+## Siehe auch
 
-## Tipps
-
-- **Vorschau**: Teste Fallen vor der Session
-- **Sound**: Nutze passende Soundeffekte für Atmosphäre
-- **Mehrfach-Ladungen**: Für wiederholt auslösende Fallen
-- **Magische Fallen**: Nutze den übernatürlichen Auslöser für magische Wächter
-
----
-
-**Siehe auch:**
-- [Kampf](de-kampf.md)
-- [Schadensanwendung](de-schadensanwendung.md)
-- [Sicht und Licht](de-sicht_und_licht.md)
+- [Kampf](de-kampf)
+- [Verfolgungsjagden](de-verfolgungsjagd)
+- [Schadensanwendung](de-schadensanwendung)
+- [Gift- und Krankheitsprobe](de-gift-und-krankheitsprobe)
+- [Bibliothek](de-bibliothek)

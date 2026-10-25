@@ -36,19 +36,19 @@ With a right-click on images in item sheets, character sheets, and journals, you
 The DSA5 system supports extensive drag & drop:
 
 ### Items
-- **Library → Character Sheet:** Adds the item to the character
-- **Character Sheet → Character Sheet:** Trades or transfers items between characters
-- **Chat → Character Sheet:** Take loot directly from dice results
-- **Item → Scene:** Places the item as a token on the battlefield
+- **Library ? Character Sheet:** Adds the item to the character
+- **Character Sheet ? Character Sheet:** Trades or transfers items between characters
+- **Chat ? Character Sheet:** Take loot directly from dice results
+- **Item ? Scene:** Places the item as a token on the battlefield
 
 ### Spells and Abilities
-- **Spell → Hotbar:** Creates a macro for quick access
-- **Skill → Hotbar:** Creates a check macro
-- **Weapon → Hotbar:** Creates an attack macro
+- **Spell ? Hotbar:** Creates a macro for quick access
+- **Skill ? Hotbar:** Creates a check macro
+- **Weapon ? Hotbar:** Creates an attack macro
 
 ### Creatures
-- **Creature → Character Sheet:** Starts shapeshifting (requires appropriate modules)
-- **Creature → Player Menu:** For summoning
+- **Creature ? Character Sheet:** Starts shapeshifting (requires appropriate modules)
+- **Creature ? Player Menu:** For summoning
 
 ![Drag and Drop](images/en-dies-und-das-dragdrop.webp)
 

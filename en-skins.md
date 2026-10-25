@@ -4,17 +4,22 @@ There is a setting to change the skin (overall style for The Dark Eye).
 
 ![Skin Setting](images/en-skins-setting.webp)
 
-Currently available skins are:
+**Configure Settings ? DSA5 ? Design** (client). The skin also follows Foundry **UI Configuration ? Color Scheme** (applications/interface light/dark).
 
-* "immersive" - the style used in all previous versions
-* "immersive dsa4/5" - default, includes layout changes according to the new DSA5 RSH books
-* "naked (beta)" - more like Foundry standard, essentially a stripped-down skin to make it easier for modders to add their own skins
+| Setting | Color scheme |
+|---------|--------------|
+| **Aventurian (default)** | Light and dark (toned-down) |
+| **Classic � Dragon Leather** | Dark only (ornate leather; the dark-mode skin) |
+| **Classic � Parchment** | Light only |
+| **Naked** | Dark only, flat / reduced detail |
+
+If skin and Foundry color scheme clash, a dialog offers the supported setups. Dragon Leather forces actor sheets onto the dark leather theme: set Foundry applications/interface to **Dark**, then DSA5 Design to **Classic � Dragon Leather**.
+
+Players pick their own skin. You can still add custom CSS stylesheets.
 
 ![Immersive Skin](images/en-skins-immersive.webp)
 
 ![Naked Skin](images/en-skins-naked.webp)
-
-Why did we add this? There might be a "Dark Mode" skin in the future. Also, you can now more easily add your own CSS stylesheets and all your players can choose their favorite skin themselves.
 
 ## For Developers
 

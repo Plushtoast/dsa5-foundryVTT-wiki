@@ -1,76 +1,103 @@
-# Händler, Person und Schatz Charakterbogen
-Es gibt einen extra Charakterbogen, mit welchem sich sich Händler, Schätze und einfache Personen abbilden lassen. 
+# Händler, Schatz und Person
 
-**Anmerkung**: Der Kauf und Austausch der Items zwischen Spieler und Händler/Schatz ist nur möglich, wenn ein Spielleiter im Spiel angemeldet ist! Sonst passiert nichts beim Klick auf kaufen/verkaufen/nehmen!   
-  
-Um den Charakterbogen zu verwenden müsst ihr wie folgt vorgehen:  
-1. Erstellt einen neuen Akteur -> *Nichtspielercharakter*  
-2. Ändert den Charakterbogen über das Zahnrad *Blatt konfigurieren* zu *MerchantSheetDSA5*. 
-**Achtung** bitte nicht bei Standard Bogen den Bogen ändern!  
+*Zuletzt bearbeitet: 10.2026*
 
-![Händlerbogen auswählen](de/images/de-haendler_0.webp)  
-  
-1. Auf dem Händler Tab des Charakters könnt ihr zwischen *normale Person*, *Händler* oder *Schatz* auswählen (2).  
-  
-![Händler Typ auswählen](de/images/de-haendler_1.webp)  
-  
-## Spielleiter: Umschalten zu Spieleransicht
+Akteure können Läden, Schatzhaufen, reine Garadan oder normale Personen sein. Kauf und Tausch brauchen einen im Spiel angemeldeten Spielleiter.
 
-Der Spielleiter kann den *Begrenzte Ansicht umschalten (Spieleransicht)* Button in der rechten oberen Ecke des Charakterbogens verwenden um die Sicht der Spieler auf den Händler zu bekommen.  
-  
-![Ansicht umschalten](de/images/de-haendler_2.webp)
+## Händler oder Schatz anlegen
+
+Im Dialog **Akteur erstellen** stehen **Händler**, **Schatz** und **Garadan** neben Charakter / NSC / Kreatur.
+
+| Typ | Ergebnis |
+|-----|----------|
+| **Händler** | Leerer NSC-Laden auf dem Händlerbogen. Standard **EINGESCHRÄNKT** für alle Spieler. Keine Werte, keine Profession. Für eine ausgewürfelte Händlerprofession die [Zuchtgrube](de-meister-menue-zuchtgrube) nutzen. |
+| **Schatz** | Plünderhaufen, bereit zum Mitnehmen. |
+| **Garadan** | Ikonische Figur ohne Spielwerte (Almanach / Dramatis Personae). |
+
+Später umstellen: Charakterbogen → **Akteur konfigurieren** → **Akteur & Typus**: Normale Person / Händler / Schatz / Garadan.
+
+### Zugriff
+
+- Spieler brauchen **EINGESCHRÄNKT**. Besitz ist nicht nötig.
+- **Für Spieler verbergen** — im Akteurverzeichnis ausblenden; handeln über den Szenentoken (empfohlen). Der Token auf der Szene ändert den Akteur im Verzeichnis nicht, der Laden ist wiederverwendbar.
+- **Geld verbergen** — Börse des Händlers vor Spielern verstecken.
+- **Abgeschlossen** — Spieler können einen abgeschlossenen Schatz nicht öffnen.
+- **Temporär** — Akteur löschen, wenn das Inventar beim Handel leer wird.
+
+Der SL kann oben rechts **Spieleransicht** umschalten, ohne Besitz zu ändern. Avatare im Kopf zeigen, **wer gerade in den Laden schaut**.
 
 ## Händler
-1. Ihr könnt den Multiplikator für den Kaufs- und Verkaufsfaktor des Händlers einstellen (Bsp.: 2 für doppelt, 0.5 für halb)
-2. Zum Handeln benötigt der Händler Geld. Sonst können die Spieler ihm nichts verkaufen. 
-3. Ihr könnt die Ausrüstung einfach aus der Bibliothek zu dem Händler hinzufügen oder über das + einen Dummy hinzufügen und ändern 
-4. Außerdem gibt es einen Zufällige Auswahl Button um den Händler Random zu befüllen.  
-5. Wird der Haken beim jeweiligen Spieler gesetzt hat er das Recht beschränkt für den Akteur. Er sieht ihn im Akteurmenü und kann über den Token in der Szene auf das Händlermenü zugreifen.
-6. Über den Haken bei *Für Spieler verbergen* wird der Akteur im Akteurmenü des Spielers nicht mehr angezeigt.  
-  
-![Haendler](de/images/de-haendler_3.webp)
 
-### Händlermenü (Spielersicht)
-Die Spieler können entweder über das Actor Menü auf den Händler zugreifen oder aber direkt in der Szene über den Token. Es öffnet sich dann ein Handelsfenster:  
-1. **Verkaufen**: Verkauft das Item an den Händler zum Preis von dem Wert des Gegenstandes verrechnet mit dem Kauffaktor.  
-2. **Kaufen**: Kauft den Gegenstand mit der Anzahl 1 zu dem angegebenen Preis
-  
-![Haendlermenü](de/images/de-haendler_4.webp) 
+Kauf- und Verkaufsfaktor einstellen (z. B. 2 für doppelt, 0.5 für halb). Der Händler braucht Geld, sonst können Spieler ihm nichts verkaufen.
+
+![Händler Laden](de/images/de-haendler-laden.webp)
+
+### Waren
+
+Im Reiter **Waren**:
+
+![Händler Waren](de/images/de-haendler-lager.webp)
+
+- Ausrüstung aus der [Bibliothek](de-bibliothek) ziehen oder mit **+** einen Dummy anlegen.
+- **Befüllen…** öffnet Vorgaben (Umschalt-Klick behält erweiterte Filter):
+
+| Vorgabe | Waren |
+|---------|-------|
+| **Krämer** | Alltagswaren, Verbrauchbares, Pflanzen |
+| **Waffenschmied** | Nahkampf, Fernkampf, Rüstung, Munition |
+| **Kräuter** | Pflanzen, Gifte, Tränke |
+| **Viehmarkt** | Begleittiere (`Dienstleistung` + Viehmarkt) |
+| **Magiewaren** | Alchimie, Schreibwaren, Bücher |
+| **Taverne** | Essen, Trinken, Wirtshausdienste |
+| **Eigene Auswahl** | Aktuelle Häkchen behalten |
+
+**Auffüllen** wiederholt die letzte Befüllung. **Tagesgeschäft** blendet einen Teil der Waren aus und streut die Preise.
+
+Gift, Alkohol und Suchtmittel sind getrennte Warenkategorien, kein gemeinsamer Gifttopf. Hygienefilter (standardmäßig an) lassen Preis 0, verbotene Bücher, Artefakte, einzigartige Waffen, Belagerungswaffen und ähnliches weg.
+
+Zusatzfunktionen würfeln weitere Parameter. Die **Chance auf ein besonderes Stück** tut, was sie verspricht.
+
+### Spielerstand
+
+Spieler öffnen den Händler über das Akteurverzeichnis (falls nicht verborgen) oder über den Szenentoken.
+
+![Spielerstand](de/images/de-haendler-stand.webp)
+
+- Kategoriechips aus den vorhandenen Sektionen (plus **Alle**)
+- **Bezahlbar** / **Teurer als die Börse**
+- **Heutige Angebote**
+- Sortierung: Angebote, Name, Preis
+- Layout: **Kartenansicht** / **Listenansicht** / **Handelsprotokoll**
+
+Linksklick kauft oder verkauft 1, Rechtsklick fragt nach der Menge. Käufer ist der zugeordnete Handelspartner (oder einen eigenen Akteur auf den Bogen ziehen).
+
+**Benachrichtigung bei Handel** schreibt beim Schließen eine Chat-Zusammenfassung.
+
+### Präsentation
+
+**Präsentation** beim Händler (nicht beim Schatz):
+
+- Zeigt nur markierte **heutige Angebote**, groß.
+- Spieler können **nur kaufen** (kein Verkauf).
+- Feilschen wird ausgespielt. Die Spieler sehen nur, was auf dem Tresen liegt. Wenn ihr euch einig seid, den Preis setzen.
+
+### Dienstleistungen und Tiere
+
+Itemtyp **Dienstleistungen** hat eine **Dienstleistungsart**: Sonstige, Viehmarkt, Wirtshaus, Schmied, Schreiber, Magierakademie.
+
+Der Kauf einer **Viehmarkt**-Dienstleistung sucht eine Kreatur oder einen NSC gleichen Namens, dupliziert sie und hängt sie als Begleiter an. Existiert keine, wird der Kauf abgebrochen.
 
 ## Schatz
-1. Die Spieler haben kompletten Zugriff auf alles was im Schatz zugeordnet ist, auch das Geld.
-2. Auch hier kann wieder eine zufällige Auswahl an Gegenständen erstellt werden. 
-3. Oder aber ihr zieht wie beim Händler alles manuell in den Charakter.
-4. Wird der Haken beim jeweiligen Spieler gesetzt hat er das Recht beschränkt für den Akteur. Er sieht ihn im Akteurmenü und kann über den Token in der Szene auf das Händlermenü zugreifen.
-5. Über den Haken bei *Für Spieler verbergen* wird der Akteur im Akteurmenü des Spielers nicht mehr angezeigt.
-6. Ist der Haken bei abgeschlossen gesetzt, kann kein Spieler das Schatzmenü öffnen. Beim SL ist der Token mit einem Schloss Symbol gekennzeichnet. 
 
-![Schatz](de/images/de-haendler_5.webp)
-  
-### Schatzmenü (Spielersicht)
-Die Spieler können entweder über das Actor Menü auf den Schatz zugreifen oder aber direkt in der Szene über den Token. Es öffnet sich dann ein Tauschfenster:  
-1. Hier können nach Belieben Gegenstände aus dem Inventar des Schatzes genommen werden.  
-2. Oder ihr legt Gegenstände aus dem Inventar eures Helden darin ab.  
-
-![Schatzmenü](de/images/de-haendler_6.webp)
+Spieler haben vollen Zugriff auf zugeordnete Gegenstände, inklusive Geld. Zufällig befüllen oder per Hand hineinziehen. **Abgeschlossen** markiert den Token für den SL mit einem Schloss.
 
 ## Person
-Eine Normale Person hat aus Spielleitersicht alle Charakterwerte eines NSCs. Dieser Bogen kann aber auch von den Spielern geöffnet werden und zeigt dann nur sehr wenig von dem NSC. Dies kann nützlich sein um den Spielern zumindest ein paar Infos zur Verfügung zu stellen.
 
-### Personenmenü (Spielersicht)
-Die Spieler können entweder über das Actor Menü auf die Person zugreifen oder aber direkt in der Szene über den Token. Es öffnet sich dann eine Infoansicht:
-* Es stehen nur Informationen über Name, Spezies, das Charakterbild sowie die Notizenseite (Ohne GM Informationen) zur Verfügung.
-  
-![Personenmenü](de/images/de-haendler_7.webp)
+Eine normale Person hat für den SL alle NSC-Werte. Spieler, die den Bogen öffnen, sehen Name, Spezies, Porträt und Notizen (ohne SL-Notizen). Nützlich, um ein Gesicht zu zeigen, ohne den Werteblock preiszugeben.
 
-## Garadan
-Wählt ihr Garadan aus, dann erscheint neben den einfachen Personendaten noch eins der Garadan Symboble in der Spieleransicht. Dies ist nützlich um ikonische Charaktere wie Rohaja von Gareth anzulegen.   
+## Siehe auch
 
-**Anmerkung**: Gebt uns ein Feedback wie wir dieses Feature in der Zukunft verbessern können.  
-
-![Garadan - Einstellung](de/images/de-haendler_8.webp)  
-![Garadan - Ansicht](de/images/de-haendler_9.webp)  
-
-*[x]Zuletzt bearbeitet: 04.11.2021*  
-*Neu: Garadan beschreibung hinzugefügt*
-*Überarbeitet: Bilder ausgetauscht.*
+- [Handel und Tausch](de-handel-tausch)
+- [Bibliothek](de-bibliothek)
+- [Zuchtgrube](de-meister-menue-zuchtgrube)
+- [Fahrzeuge](de-fahrzeuge)

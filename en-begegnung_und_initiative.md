@@ -38,6 +38,11 @@ You can also edit the initiative as GM (e.g.: Delay Action or Axxelleratus). To 
   
   ![INI bearbeiten](images/en-encounter-initiative_0.webp)
 
+## Combat modes and groups
+
+The tracker header switches the encounter between standard combat, [brawling](en-pruegelei), [chases](en-verfolgungsjagd), and [naval MKR](en-fahrzeuge). See [Combat](en-kampf).
+
+Identical unlinked NPC tokens can be auto-grouped with the users icon in the header, or grouped by hand from selected tokens. A collapsed group occupies one initiative slot. Ending the turn skips the remaining members.
 
 *Translation information*  
 *[x] updated: 2021-06-07*  

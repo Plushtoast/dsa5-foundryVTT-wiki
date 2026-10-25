@@ -16,6 +16,19 @@ At the top of the bar there are 2 buttons:
 
 ![Library from sharsheet](images/en-library-01.webp)
 
+## Views and filters
+
+The library has a compact card view, a browse view, and a **list table**. The table has sortable columns (name, type, source, price, plus per-type stats such as AT/PA/DP or PRO) so you can compare items.
+
+- Category chips plus **Advanced search** (region, combat skill, ammunition group, spell distribution, plant landscape, …)
+- **Hide duplicate items**
+- **Filter modules permanent** (window control)
+- Search placeholder **Search the library**
+- Item **enhancements** are available in the library
+- Load mode: bulk (faster) vs chunked (more stable on slow links)
+
+Drag results onto a sheet or the map. A gem as power source can be prepared as an Active Effect of type enhancement, subtype power source, then dropped onto the gem.
+
 ## Compendiums
 1. the entries are so called compendiums to a certain topic (ex. compendium: equipment). 
 2. in brackets below the compendium is written from which module the compendium comes from.

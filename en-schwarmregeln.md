@@ -5,7 +5,7 @@ A swarm configuration section is integrated into the combat tab of character she
 To create a swarm, follow these steps:
 
 * Select all swarm creatures you want to combine on the battlefield (these should be identical creatures)
-* Open the Token HUD by right-clicking on the token where the swarm should unite—you should see a swarm symbol
+* Open the Token HUD by right-clicking on the token where the swarm should unite�you should see a swarm symbol
 
 ![Swarm](images/en-swarm-1.webp)
 

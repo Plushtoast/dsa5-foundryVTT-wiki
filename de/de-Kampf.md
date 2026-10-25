@@ -1,5 +1,31 @@
 # Kampf
-Der Kampf beginnt damit, dass der SL eine [Begegnung erstellt](de-begegnung_und_initiative) und die Initiative ausgewürfelt wird.  
+Der Kampf beginnt damit, dass der SL eine [Begegnung erstellt](de-begegnung_und_initiative) und die Initiative ausgewürfelt wird.
+
+## Kampfmodi
+
+Im Kopf des Kampftrackers sitzt ein **Modus-Symbol** (SL). Darüber wechselt ihr die Begegnung. Bei leerem Tracker listet **Kampf starten** dieselben Modi.
+
+| Modus | Bedeutung |
+|-------|-----------|
+| **Normaler Kampf** | Initiative und normale Kampfregeln |
+| **Prügelei** | Blessuren statt LeP. Siehe [Prügeleien](de-pruegelei) |
+| **Verfolgungsjagd** | Distanz, Gelände, einholen oder entkommen. Siehe [Verfolgungsjagden](de-verfolgungsjagd) |
+| **Fahrzeug-Verfolgungsjagd** | Derselbe Ablauf in RE für Schiffe. Siehe [Fahrzeuge](de-fahrzeuge) |
+| **Seegefecht (MKR)** | Massenkampfrunden zwischen Fahrzeugen |
+
+![Kampfmodi](de/images/de-kampf-modi.webp)
+
+Der Infobutton neben dem Modus öffnet einen kurzen Regelhinweis (oder das Kampfkapitel aus dem Grundregelwerk, wenn `dsa5-core` geladen ist). Fahrzeuge dürfen nur ins Seegefecht oder in die Fahrzeugjagd.
+
+Der optionale **DSA-Kampftracker** (Token-Porträtleiste) ist dieselbe Begegnung in kompakter Form: Porträts, Verfolgungsaktionen, MKR-Phasen und Gruppenzahlen. Einschalten in den Systemeinstellungen.
+
+### Gruppen und Minions
+
+- **Identische unverbundene NSCs gruppieren** — Nutzer-Symbol im Tracker-Kopf. Aus in Jagd und Seegefecht.
+- **Ausgewählte Token gruppieren** — Token auf der Karte markieren, Rechtsklick auf einen Teilnehmer. **Aus Gruppe lösen** auf einer gruppierten Zeile.
+- Eine Gruppe klappt auf eine Zeile mit `× lebend` zusammen. Zugende überspringt den Rest der Gruppe.
+
+**Passierschlag** (−4, keine Verteidigung) ist eine Checkbox im Nahkampfdialog. **Überrascht** ist ein Zustand: die erste Handlung gegen diesen Charakter bleibt ohne Verteidigung.
 
 ## Unterschiede zwischen SL und Spielern
 Der Kampfablauf unterscheidet sich zwischen Spieler und SL insoweit, als dass der SL den Token, mit dem er angreifen möchte, auch vorher auswählen muss. Am einfachsten erfolgt dies mit einem Doppelklick des aktiven Akteurs in der INI Liste. Dadurch wird der angeklickte Token markiert und der Charakterbogen geöffnet.  

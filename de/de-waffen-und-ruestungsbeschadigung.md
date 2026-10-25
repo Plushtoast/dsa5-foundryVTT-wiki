@@ -1,4 +1,4 @@
-# Waffen- und Rüstungsbeschädigung
+﻿# Waffen- und Rüstungsbeschädigung
 
 Das DSA5 System für Foundry VTT bietet eine optionale Regelmechanik, um die Beschädigung und Abnutzung von Ausrüstung (Waffen und Rüstungen) automatisch zu verwalten.
 

@@ -1,4 +1,4 @@
-# Sammelproben (Aggregate Tests)
+﻿# Sammelproben (Aggregate Tests)
 
 *Zuletzt bearbeitet: 2025-01*
 

@@ -1,0 +1,8 @@
+{
+  "name": "dsa5-wiki-scripts",
+  "private": true,
+  "description": "Wiki image conversion helpers for GitHub Pages and Foundry game manuals",
+  "dependencies": {
+    "sharp": "^0.34.4"
+  }
+}

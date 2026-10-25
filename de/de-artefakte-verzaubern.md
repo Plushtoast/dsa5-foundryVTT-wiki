@@ -9,7 +9,7 @@ Diese Funktion fügt der Herstellungsprobe automatisch die passenden Modifikator
 Führe folgende Schritte aus um Artefakte herzustellen:
 
 * Stelle sicher ein Akteuer ist aktiv im Spielermenü. Falls keiner oder der falsche aktiv ist, ziehe den richtigen Akteur per Drag & Drop auf das Spielermenü. Ggf. musst du hierzu das Linksymbol auf dem Charaktersheet neben dem Namen ziehen.
-* Ziehe per Drag and Drop z.B. aus der Library den Gegenstand den du verzaubern willst auf das Spielermenü. Es werden einige Modifikatoren voreingestellt. Alternativ kannst du in der Box "Artefakt" auch den passenden Gegenstand auswählen. Der Gegenstand muss Teil des Inventars des Verzauberers sein.
+* Ziehe per Drag and Drop z.B. aus der Library den Gegenstand den du verzaubern willst auf das Spielermenü. Es werden einige Modifikatoren voreingestellt. Alternativ kannst du in der Box "Artefakt" auch den passenden Gegenstand auswählen. Der Gegenstand kann aus **jedem besessenen oder editierbaren Dokument** kommen, nicht nur aus dem Inventar des Verzauberers.
 
 ![Artefakt verzaubern](de/images/artefaktverzaubern-1.webp)
 

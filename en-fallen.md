@@ -1,133 +1,100 @@
 # Traps and Region Behavior
 
-*Last updated: 2025-01*
+*Last updated: 10.2026*
 
-The DSA5 system uses Foundry VTT's region system to place traps on maps. When tokens enter specific areas, traps can be triggered automatically.
+Traps are items. Dropping one onto the scene creates a Foundry **Region** with the behavior **DSA Trap**. Detect, disarm, and trigger run through a chat card. Opposed attacks, timers, chases, poisons, diseases, enchantments, and active effects are part of that flow.
 
-![Trap on the map](images/en-fallen-map.webp)
-
-## What are Regions?
-
-Regions are invisible areas on the map that can trigger specific behaviors when tokens enter or leave them. The DSA5 system adds the special behavior type **DSA Trap**.
+The Catacombs module ships a stack of prepared trap cards. You can still write your own.
 
 ## Creating a Trap
 
-### Method 1: Drag Trap from Library
+### Method 1: Drop a trap item
 
-1. Open the **Library** (key **L**)
-2. Search for a trap in the compendium
-3. **Drag the trap** directly onto the map
-4. A region with trap behavior is automatically created
+1. Create an item of type **Trap**, or take one from the Library / Catacombs pack.
+2. Fill **Setup** and **Flow** on the item.
+3. Drag it onto the map. A region with trap behavior is created.
+4. Drop onto an existing region sheet to add the behavior there.
 
-### Method 2: Create Region Manually
+Players who own the item but cannot edit the scene send a drop via socket. An active GM places it.
 
-1. Switch to the **Region Layer** (icon in the left toolbar)
-2. Draw a new region
-3. Open the **Region Settings**
-4. Add a new **Behavior**
-5. Select **DSA Trap** as the behavior type
-6. Configure the trap parameters
+### Method 2: Region by hand
 
-![Trap configuration](images/en-fallen-config.webp)
+1. Switch to the **Region Layer**.
+2. Draw a region, open its settings, add behavior **DSA Trap**.
+3. Configure the same parameters as on the item.
 
-## Trap Parameters
+There is a preview before you commit a drop. Hover a trap in the management pickers to highlight its region; click to pan and select.
 
-### Basic Settings
+## Parameters
 
-| Parameter | Description |
-|-----------|-------------|
-| **Name** | Name of the trap |
-| **Description (GM)** | Details visible only to the Game Master |
-| **Description** | Description visible to players (after discovery) |
+### Setup
 
-### Complexity
+| Field | Meaning |
+|-------|---------|
+| **Name** | Trap name |
+| **Description (GM)** | GM-only details |
+| **Description** | Shown to players after discovery |
+| **Trap type** | Trapdoor, Stone, Arrow, Blade, Crushing, Slippery, Suffocation, Magical/Blessed |
+| **Trigger** | Pressure plate, tripwire, lock mechanism, supernatural |
+| **Complexity** | Primitive (1 min), Simple (5 min), Complex (5 min) |
+| **Stealth Value** | How well it is hidden |
+| **Difficulty Value** | Modifier for Pick Locks |
+| **Charges** | How often it can fire (0 = unlimited) |
+| **Tools** | Tools needed to disarm |
 
-| Level | Name | Description |
-|-------|------|-------------|
-| 0 | **Primitive** | Simple pit traps, loose stones |
-| 1 | **Simple** | Trip wires, simple mechanisms |
-| 2 | **Complex** | Elaborate mechanisms, magical traps |
+Default region event is token move-in. Other events (leave, round/turn start or end) are available on the region.
 
-### Trap Type
+### Flow
 
-| Type | Description |
-|------|-------------|
-| Trap (Default) | General trap |
-| Stone | Falling stones |
-| Arrow | Projectile launchers |
-| Blade | Cutting mechanisms |
-| Crushing | Slamming traps |
-| Slide | Collapsing floors |
-| Suffocation | Gas release |
-| Magical | Spell-based traps |
+The flow depends on type:
 
-### Trigger
+| Type | Typical path |
+|------|----------------|
+| Trapdoor | Unopposed TP, extras, poisons, effects |
+| Stone | Starts a chase (GS, FW, distance) |
+| Arrow | Opposed ranged attack, charges as volley |
+| Blade | Opposed melee attack |
+| Crushing | Combat timer + Feat of Strength group-check escape |
+| Slippery | Unopposed TP + Self-Control stun |
+| Suffocation | Timer with escalating escape modifier |
+| Magical | Spends a charge, rolls a charged enchantment |
 
-| Trigger | Description |
-|---------|-------------|
-| **Pressure Plate** | When stepped on |
-| **Trip Wire** | When walked through |
-| **Lock** | When opened (doors, chests) |
-| **Supernatural** | Magical detection |
+Poisons, diseases, charged enchantments, and Active Effects on the item copy onto the region. On a hit they attach to the victim (resist rolls as needed). Optional **Remove on Exit**.
 
-### Additional Parameters
+## Chat Card
 
-| Parameter | Description |
-|-----------|-------------|
-| **Difficulty** | Modifier for Perception/Disarm checks |
-| **Concealment** | How well the trap is hidden |
-| **Damage Formula** | Dice formula for damage (e.g., "2d6+4") |
-| **Tools** | Required tools for disarming |
-| **Charges** | How many times the trap can trigger (0 = unlimited) |
+When a token enters the region, the GM gets a whisper card **{name} triggers {trap}.**
 
-## Trigger Events
+| Button | Check |
+|--------|-------|
+| **Spot** | Perception, unmodified except stealth |
+| **Search** | Perception, stealth **+1 ease** |
+| **Disarm** | Pick Locks vs difficulty. Requires SA **Disarm Traps** |
+| **Deactivate Trap** | GM only, no check (force disarm) |
+| **Trigger** | Fire it now |
 
-You can choose which events trigger the trap:
+After a trigger: reactions (Avoid, Dodge, Escape, Chase, Fall, …), damage apply, poison button, falling-damage follow-up, crush or suffocation timer in combat rounds.
 
-- **Token Enters Region** (default)
-- **Token Leaves Region**
-- **Round Start**
-- **Round End**
-- **Turn Start**
-- **Turn End**
+Detected traps can show the player description (**Narrate this to the players**).
 
-## Triggering a Trap
+Without **Disarm Traps**, disarm is blocked.
 
-When a token enters the region:
+## Canvas Sidebar
 
-1. The game is **paused** (optional)
-2. The camera pans to the token
-3. A **trap message** appears in the chat
-4. The **sound effect** plays (if configured)
+Token controls → **Manage Traps** (land-mine icon, only if the scene has traps):
 
-![Trap triggered](images/en-fallen-triggered.webp)
+- Rearm charged traps
+- Disable / enable all
+- Show / hide (region visibility)
 
-## The Trap Message
+## Catacombs
 
-Buttons appear in the chat for various actions:
+Module **dsa5-catacombs** adds prepared trap items in the equipment pack. Chat cards can open **Trap rules (Catacombs and Ruins)** when that module is loaded. The journal is reference; play happens on the region.
 
-- **Perception**: Notice the trap
-- **Dodge**: Avoid the damage
-- **Damage**: Apply trap damage
-- **Disarm**: Deactivate the trap
+## See also
 
-## Disarming a Trap
-
-After successful disarming:
-- The trap is marked as **disarmed**
-- It will no longer trigger
-- The status can be reset in the region behavior
-
-## Tips
-
-- **Preview**: Test traps before the session
-- **Sound**: Use appropriate sound effects for atmosphere
-- **Multiple Charges**: For repeatedly triggering traps
-- **Magical Traps**: Use the supernatural trigger for magical guardians
-
----
-
-**See also:**
-- [Combat](en-kampf.md)
-- [Damage Application](en-schadensanwendung.md)
-- [Sight and Light](en-sicht_und_licht.md)
+- [Combat](en-kampf)
+- [Chases](en-verfolgungsjagd)
+- [Damage Application](en-schadensanwendung)
+- [Poison and Sickness Checks](en-gift-und-krankheitsprobe)
+- [Library](en-bibliothek)

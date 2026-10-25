@@ -9,7 +9,7 @@ This function automatically adds the appropriate modifiers to the crafting check
 Follow these steps to craft artifacts:
 
 * Make sure an actor is active in the Player Menu. If none or the wrong one is active, drag the correct actor to the Player Menu via drag & drop. You may need to drag the link symbol on the character sheet next to the name.
-* Drag and drop the item you want to enchant from the Library to the Player Menu. Some modifiers will be preset. Alternatively, you can select the appropriate item in the "Artifact" box. The item must be part of the enchanter's inventory.
+* Drag and drop the item you want to enchant from the Library to the Player Menu. Some modifiers will be preset. Alternatively, you can select the appropriate item in the "Artifact" box. The item can come from **any owned or editable document**, not only the enchanter's inventory.
 
 ![Enchanting Artifact](images/en-artefakte-verzaubern-1.webp)
 

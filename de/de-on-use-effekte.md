@@ -1,4 +1,4 @@
-# On-Use-Effekte (Erweiterte Effektfunktionen)
+﻿# On-Use-Effekte (Erweiterte Effektfunktionen)
 
 *Zuletzt bearbeitet: 2025-01*
 

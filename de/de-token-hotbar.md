@@ -38,4 +38,8 @@ Sie bietet einige zusätzliche Funktionen, darunter z.B.:
 * Diverse alternative Funktionen, die über shift, strg, alt + Klick ausgelöst werden. Darunter z.B. Gruppenproben, normale Proben, Waffen an- und ablegen etc.
 * Detaillierte Tooltips zu den jeweiligen Elementen.
 
+Rechtsklick auf einen Hotbar-Slot ändert die **Token-Gesinnung** (freundlich, feindlich, neutral). Das hilft bei Auren und Freund/Feind auf der Karte.
+
+Für eine kompakte Gruppenleiste mit LeP/AsP/KaP siehe [PC-Schnellleiste](de-sc-schnellleiste).
+
 Intention ist es, dem Spielleiter und den Spielern schnell Zugriff auf alles zu gewähren, ohne dass der Heldenbogen das GUI blockiert.

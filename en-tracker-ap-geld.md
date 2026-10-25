@@ -7,7 +7,7 @@ The system offers an optional feature to automatically log all changes to Advent
 ## Activation
 
 These features must be enabled in the system settings:
-- **Settings** → **System Settings** → **General**
+- **Settings** ? **System Settings** ? **General**
 - Check **Track Adventure Points** (`enableAPTracking`)
 - Check **Track Money** (`enableMoneyTracking`)
 

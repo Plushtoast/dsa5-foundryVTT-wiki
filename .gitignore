@@ -9,3 +9,4 @@ vendor
 .wiki-publish/
 _site/
 docs/
+scripts/node_modules/

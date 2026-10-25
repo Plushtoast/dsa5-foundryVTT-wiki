@@ -91,7 +91,7 @@ Tokens near light sources receive better visibility conditions:
 
 With DPS enabled, targets are automatically checked:
 
-- **Melee**: Only tokens in melee range (≤2 squares) can be selected as targets
+- **Melee**: Only tokens in melee range (=2 squares) can be selected as targets
 - **Ranged**: Distance modifiers are automatically applied
 
 ![Target Selection](images/en-dps-targeting.webp)

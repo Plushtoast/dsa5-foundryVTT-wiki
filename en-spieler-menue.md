@@ -1,90 +1,67 @@
 # Player Menu
 
-*Last updated: 01.2025*
+*Last updated: 10.2026*
 
-The Player Menu is a powerful tool that automates complex rule mechanisms and helps players (as well as the Game Master) manage elaborate checks and processes.
+The Player Menu automates complex rule mechanisms: summoning, alchemy, artifact magic, and crafting. Tabs appear according to installed modules and the selected actor's skills.
 
 ## Access
 
-The menu is accessible via the toolbar on the left edge of the screen:
-1. Select the **DSA Menu** layer (Icon: DSA Logo or similar)
-2. Click on the **Player Menu** tool (Icon: Person with gear / `fas fa-dsa5-player`)
+- Left scene-control bar → **Player Menu** (DSA hat-wizard icon)
+- Companion tab **Start summoning**
+- Extra-flow button on a matching skill roll (drop a creature, weapon, or recipe onto the dialog)
 
-![Player Menu Overview](images/en-spieler-menue-overview.webp)
+If no actor is selected, the header shows **Select Actor** with portraits. Drag an actor in, or pick from the list. Capability badges under the name jump to the matching tab (Summoner, Alchemist, Smith, Artifact Mage).
+
+Guided **next step** hints tell you what to do next. Tooltips cover the controls.
 
 ## Functions
 
-The menu is divided into different areas that can be used as needed.
+### 1. Summoning
 
-### 1. Summoning (Elementals & Demons)
+See [Summoning](en-beschwoerung). Circle helpers for a summoning circle are picked here (up to seven). See [Cooperative Magic](en-kooperative-magie).
 
-This area helps with the summoning of entities.
+### 2. Alchemy (Core Rules)
 
-- **Preparation**: Drag the summoning character (yourself) into the menu (if not automatically selected)
-- **Select Entity**: Drag the entity you want to summon (e.g., from the compendium) via drag & drop into the summoning area
-- **Spell Selection**: Choose the appropriate spell (e.g., *Invocatio Minor*, *Manifesto*)
-- **Modifications**:
-  - You can select various improvements for the summoned entity (e.g., better attack, armor protection)
-  - The system automatically calculates the check penalty and costs (AsP)
-- **Check**: Click on the dice to perform the summoning check. On success, the entity is created with the chosen values (or the values are displayed)
+Helper for brewing potions and elixirs. See [Alchemy](en-alchimie).
 
-![Summoning in Player Menu](images/en-spieler-menue-summoning.webp)
+- Active actor must be the alchemist (Alchemy FW > 4)
+- Drop a recipe
+- Aggregate checks, QL, time, botch tables
 
-### 2. Alchemy (Brewing Potions)
+### 3. Smithing & Crafting (Aventuria Compendium)
 
-A helper for creating potions and elixirs.
+Three modes:
 
-- **Actor**: Make sure your alchemist is active in the menu
-- **Recipe**: Drag a recipe (item) via drag & drop into the menu
-- **Brewing Process**:
-  - The tool supports the necessary aggregate checks
-  - It calculates quality levels (QL) and required time
-  - On failure (botch), corresponding tables for side effects can be consulted
+| Mode | What it does |
+|------|----------------|
+| **Crafting** | New weapon or armor from a dropped recipe, material, technique, improvements |
+| **Treatment** | Modify an **existing owned** weapon, armor, or ammunition |
+| **Ammunition** | Produce ammo; special ammo needs **Projectile Manufacturer** |
 
-![Alchemy in Player Menu](images/en-spieler-menue-alchemy.webp)
+Treatment applies to the item you dropped (must be editable). Ammunition stacks onto an existing ammo item when possible.
 
-### 3. Smithing & Crafting
+### 4. Artifact Magic (Core Rules)
 
-Similar to alchemy, this area supports the creation of weapons, armor, and other items.
-
-- **Process**:
-  1. Select craftsman
-  2. Drag in blueprint/recipe (weapon/armor)
-  3. Select materials and trade secrets (if necessary)
-  4. Roll aggregate checks until the required QL are reached
-
-![Crafting in Player Menu](images/en-spieler-menue-crafting.webp)
-
-### 4. Artifacts
-
-(If available) Support for creating magical artifacts (Arcanovi, etc.).
+Requires Arcanovi and at least one spell. Drop or pick a weapon, armor, equipment, or ammunition **from any owned or editable document**, not only the caster's inventory. See [Enchanting](en-artefakte-verzaubern).
 
 ### 5. Character Calculator
 
-A small button (often top right or in the menu) opens the character calculator, which helps calculate advancement costs (AP) or plan attributes.
+A small button opens the character calculator for advancement costs (AP) or planning attributes.
 
-## Menu Sections Overview
-
-| Section | Purpose |
-|---------|---------|
-| **Summoning** | Summon elementals and demons |
-| **Alchemy** | Brew potions and elixirs |
-| **Smithing** | Craft weapons and armor |
-| **Herbalism** | Search for plants |
-| **Foraging** | Hunt and gather food |
-| **Artifacts** | Create magical items |
+Also related (own wiki pages): [Herbalism](en-pflanzensuche), [Foraging](en-nahrungssuche).
 
 ## Tips
 
-- Many of these functions require the corresponding talents and spells to be present on the character sheet
-- **Drag & Drop** is the key to using this menu
-- The menu remembers your last active character
-- Some functions require premium modules (Compendiums) to be installed
+- Many functions require the matching talents and spells on the sheet
+- **Drag & Drop** is the key
+- The menu remembers the last active character
+- Some tabs need premium modules
 
----
+## See also
 
-**See also:**
 - [Summoning](en-beschwoerung)
 - [Alchemy](en-alchimie)
+- [Enchanting](en-artefakte-verzaubern)
+- [Cooperative Magic](en-kooperative-magie)
 - [GM Menu](en-meister-menue)
 - [Character Sheet](en-charakterbogen)

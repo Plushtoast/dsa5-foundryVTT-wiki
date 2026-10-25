@@ -1,8 +1,8 @@
-# Spezielle Journal-Seiten
+﻿# Spezielle Journal-Seiten
 
-*Zuletzt bearbeitet: 2025-01*
+*Zuletzt bearbeitet: 10.2026*
 
-Das DSA5-System erweitert Foundry VTT um spezielle Journal-Seitentypen, die für Rollenspiel-Kampagnen besonders nützlich sind.
+Das DSA5-System erweitert Foundry VTT um spezielle Journal-Seitentypen, die für Rollenspiel-Kampagnen besonders nützlich sind. Die meisten erscheinen auch als Reiter im [Kalender](de-kalender)-Almanach.
 
 ## Verfügbare Seitentypen
 
@@ -10,6 +10,8 @@ Das DSA5-System erweitert Foundry VTT um spezielle Journal-Seitentypen, die für
 |-----|--------------|
 | **Dramatis Personae** | NSC-Übersicht mit Beziehungen |
 | **Kalendereinträge** | Ereignisse mit Datumsverknüpfung |
+| **Ort** | Plätze mit Beschreibung, Kartenlink und Spielersichtbarkeit |
+| **Auftrag** | Ziele, Status und verknüpfte Inhalte |
 | **Standard-Seiten** | Normale Foundry-Journalseiten |
 
 ## Dramatis Personae
@@ -83,6 +85,33 @@ Kalendereinträge verknüpfen Ereignisse mit dem aventurischen Kalender.
 2. Das Ereignis erscheint im Kalender-Widget
 3. Klick auf das Ereignis öffnet die Details
 
+## Orte
+
+Seitentyp **Ort**. Journale in der Almanach-Konfiguration als **Orts-Journale** registrieren (Standardname **Orte**).
+
+Felder: Name, Untertitel, Region, Art (Gebäude, Dungeon, Wahrzeichen, Siedlung, …), Beschreibung / Spielernotizen, übergeordneter Ort, verknüpfter Atlas-Marker oder Journal, Banner, **Wichtig** und **Voller Eintrag für Spieler sichtbar**.
+
+Ablauf für den SL:
+
+1. **Ort hinzufügen** oder **Zu Almanach-Orten hinzufügen** aus einem Verzeichniseintrag.
+2. Atlas-Marker oder Journal ablegen.
+3. **Auf der Karte zeigen** schwenkt zum Marker.
+4. Spielersichtbarkeit aus lassen, bis die Gruppe den Ort kennt. Freischalten löst **Freigeschaltete Orte** aus.
+5. Ortswähler an Aufträgen und Ereignissen greifen auf diese Liste zu.
+
+**Magna Carta Aventuria** ist der vorgesehene Ortskatalog. Ohne das Modul funktionieren Almanach-Orte weiter; die Atlas-Suche bleibt leer.
+
+## Aufträge
+
+Seitentyp **Auftrag**. **Auftrags-Journale** registrieren (Standard **Aufträge**).
+
+- **Offen** → **Beendet** → **Fehlgeschlagen** im Almanach oder Auftragsjournal durchschalten, ohne das Bearbeitungsformular. Ziele ebenso.
+- Neue Aufträge und neue Ziele starten verborgen. **Spielersichtbarkeit umschalten** gibt sie frei und benachrichtigt die Spieler.
+- Adressaten: Gruppe, ausgewählte Spieler oder nur SL. Priorität: Hauptauftrag / Nebenauftrag / persönlich.
+- Optionales Auftragsbild (mit Zuschnitt), Tags, Kapitel, unvollständige Daten.
+- Ziele in der **Bearbeitungsansicht** per Ziehen umsortieren.
+- Verknüpfte Dokumente: Akteure → Zugehörige Personen, Items → Relevante Gegenstände, Journale → Relevante Notizen.
+
 ## Tipps
 
 - **NSC-Datenbank**: Nutze Dramatis Personae als zentrale Anlaufstelle für wichtige NSCs
@@ -102,3 +131,4 @@ Kalendereinträge verknüpfen Ereignisse mit dem aventurischen Kalender.
 - [Kalender](de-kalender.md)
 - [Journal Enricher](de-journal-probe_anfordern.md)
 - [Journal-Styles](de-journal-dsa_icons_auge.md)
+- [Magische Analyse](de-magische-analyse.md)

@@ -20,7 +20,9 @@ Ihr findet es auf der linken Seite unter *Meister Menü* -> *Meister Menü*
 10. **Mit Abenteuerpunkten belohnen:** Fügt dem Charakter die eingegebene Anzahl an Abenteuerpunkten hinzu.  
 11. **Gruppenprobe:** Löst eine Gruppenprobe auf Basis des ausgewählten Talents (1) aus.  
 12. **Details:** Die Details öffnet ihr mit einem Klick in die Zeile des Charakters. Dort befinden sich der Geldbeutel, der Erfahrungsgrad, die Vorteile und Nachteile des Charakters.
-13. **Gruppenchips**: Können vom SL über +- für die ganze Gruppe vergeben werden. Diese lassen sich dann im Chat über das Kontextmenü verwenden.
+13. **Gruppenchips**: Können vom SL über +- für die ganze Gruppe vergeben werden. Diese lassen sich dann im Chat über das Kontextmenü verwenden. **Meister-Schips** liegen im selben Kopfbereich.
+
+![Meister Menü](de/images/de-meister-menue-overview.webp)
 14. **Zuchtgrube**: Wird auf dieser Seite näher beschrieben: [Meister-Menü-Zuchtgrube](de-meister-menue-zuchtgrube) 
 15. **Szeneneinstellungen**: Wird auf dieser Seite näher beschrieben: [Meister-Menü-Szeneneinstellungen](de-meister-menue-szeneneinstellungen)  
 
@@ -33,5 +35,8 @@ Um einen Charakter aus dem Menü zu entfernen klickt ihr auf das X hinter dem Ch
   
 Wollt ihr einen Char oder NSC hinzufügen, könnt ihr ihn einfach per Drag and Drop dort hineinziehen. Auch die Reihenfolge könnt ihr per Drag and Drop verändern.
 
+Funktionen, die die Gruppe betreffen, liegen auch auf dem **Gruppentoken / Gruppenbogen**. Das ist der vorgesehene Ort für gruppenweite SL-Aktionen.
 
-*[x]Zuletzt bearbeitet: 04.11.2021*
+Der SL kann den Spielern eine **Stoppuhr** schicken, wenn eine Entscheidung zu lange dauert.
+
+*[x]Zuletzt bearbeitet: 10.2026*

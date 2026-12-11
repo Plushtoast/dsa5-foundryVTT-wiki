@@ -7,6 +7,7 @@
 * [Tutorial Videos](en-tutorials)
 * [Interactive Tours](en-touren)
 * [FAQ](en-faq)
+* [Changelog](en-changelog)
 
 **Character**
 * [Character Sheet](en-charakterbogen)

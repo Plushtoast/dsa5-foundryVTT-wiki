@@ -7,6 +7,7 @@ de | [en](Home)
 * [Tutorialvideos](de-tutorials)
 * [Interaktive Touren](de-touren)
 * [FAQ](de-faq)
+* [Änderungsprotokoll](de-changelog)
 
 **Charakter**
 * [Charakterbogen](de-charakterbogen)

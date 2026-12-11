@@ -1,0 +1,150 @@
+# Änderungsprotokoll 8.0.0
+
+[Alle Versionen](de-changelog)
+
+<h2 id="wichtige-neuerungen">Wichtige Neuerungen</h2>
+
+<h4 id="ueberarbeitete-heldenerstellung">Überarbeitete Heldenerstellung</h4>
+<img src="/dsa5-foundryVTT-wiki/images/changelog/8.0.0/charbuilder.webp" style="float:right; width:320px; max-width:45%; height:auto; margin:0 0 0.75rem 1rem; border-radius:4px;"/>
+<p>Die Heldenerstellung wurde nochmal überarbeitet, so dass Archetypen dem Spieler angezeigt werden und ihm als Inspiration oder Vorlage dienen können.</p>
+<p>Darüber hinaus wurde das Layout optisch verbessert und gewährt nun verschiedene Layout-Optionen um Professionen, Kulturen und Spezies angenehmer durchstöbern zu können.</p>
+<p>Zusätzliche Such- und Filteroptionen sollten hierbei bei der Charaktererschaffung helfen.</p>
+<p>Spezies-Eigenschaften wie Haar- oder Fellfarbe, Augenfarbe, Größe und Gewicht können jetzt anhand der Angaben auf der Spezies ausgewürfelt werden.</p>
+<p>Alles in allem sollte dies die Heldenerstellung angenehmer gestalten und beschleunigen.</p>
+<p>Dies is auch ein Grundstein für eine größere Änderung die wir damit planen.</p>
+<div style="clear:both"></div>
+
+<h3 id="gestaltwandlung">Integrierte Gestaltwandlung mit animierten Token-Übergängen</h3>
+<p>Der Gestaltwandlungs-Assistent ist nun ein eingebautes Systemfeature und benötigt kein Addon-Modul mehr. Beim Ziehen einer Kreatur auf einen Heldenbogen wird stets die Gestaltwandlungsoption neben der Reittier- und der neuen Begleiter-Option angeboten.</p>
+<p>Bei einer Gestaltwandlung oder Rückverwandlung zeigt der betroffene Token jetzt einen animierten Morph-Übergang mit dem nativen Foundry-v14-<code>TextureTransitionFilter</code>. Ändert sich die Token-Textur, blendet ein sanfter Morph-Effekt zwischen altem und neuem Erscheinungsbild über; bleibt die Textur gleich, signalisiert eine Wirbel-Animation die Verwandlung visuell.</p>
+<h3 id="zahlungsanfragen">Native Zahlungsanfragen und gemeinsame Transaktionsübersichten</h3>
+<img src="/dsa5-foundryVTT-wiki/images/changelog/8.0.0/payment.webp" style="float:right; width:320px; max-width:45%; height:auto; margin:0 0 0.75rem 1rem; border-radius:4px;"/>
+<p>Von der Spielleitung erstellte Zahlungsanfragen können jetzt in einer einzigen gemeinsamen Chat-Karte gebündelt werden, anstatt separate Aufforderungen für jeden Akteur zu senden.</p>
+<p>Der neue Ablauf nutzt Foundrys natives Query-System anstelle eines eigenen Socket-basierten Transports. Das bedeutet, das System kann die Zahlungsentscheidung direkt an den zugewiesenen Besitzer jedes Akteurs übergeben und die Ergebnisse in einer gemeinsamen Übersichtskarte zusammenführen.</p>
+<p>Highlights des neuen Ablaufs:</p>
+<ul class="dsalist">
+<li>SL-Befehle <code>/pay</code> und <code>/getPaid</code> können mehrere aktive Heldenakteure gleichzeitig ansprechen.</li>
+<li>Alle Empfänger werden in einer einzelnen Chat-Karte mit akteurspezifischen Statusinformationen verfolgt.</li>
+<li>Anfragen werden an den zugewiesenen Akteurbesitzer gesendet, wenn einer verfügbar ist.</li>
+<li>Fallback-Optionen für die Spielleitung bleiben auf der Karte für offline, unbesessene, abgelehnte oder fehlgeschlagene Anfragen verfügbar.</li>
+<li>Händler- und Handels-Benachrichtigungen fließen jetzt in eine gemeinsame Transaktionsübersichtskarte, statt fragmentierte Chat-Ausgaben zu erzeugen.</li>
+<li>Der Zahlungsdialog aus dem Chat-Helfermenü, dem Gruppenbogen und dem SL-Menü teilt sich jetzt ein einziges konsolidiertes Layout mit Akteurauswahl und optionalem Beschreibungsfeld.</li>
+</ul>
+<p>Dieses Upgrade macht die Zahlungsabwicklung in Mehrspielersitzungen deutlich übersichtlicher und richtet die Implementierung an der aktuellen Foundry-API aus.</p>
+<div style="clear:both"></div>
+
+<h3 id="probenanfragen">Probenanfragen über das Query-System</h3>
+<img src="/dsa5-foundryVTT-wiki/images/changelog/8.0.0/proben.webp" style="float:right; width:320px; max-width:45%; height:auto; margin:0 0 0.75rem 1rem; border-radius:4px;"/>
+<p>SL-Probenanfragen für Talente, Eigenschaften und Regeneration nutzen jetzt dasselbe Foundry-Query-System wie Zahlungsanfragen, anstelle des bisherigen klickbaren Chat-Link-Ablaufs.</p>
+<p>Wenn die Spielleitung eine Probenanfrage aus dem SL-Menü, dem Gruppenbogen, dem <code>/rq</code>-Chatbefehl oder einem Journal-Enricher auslöst, öffnet sich ein einheitlicher Dialog mit einem durchsuchbaren Talent-Dropdown, einem Modifikator-Eingabefeld und Akteur-Checkboxen.</p>
+<p>Highlights des neuen Ablaufs:</p>
+<ul class="dsalist">
+<li>Eine persistente Chat-Karte verfolgt alle angefragten Akteure mit laufend aktualisierten Statusangaben pro Zeile.</li>
+<li>Anfragen werden automatisch an den zugewiesenen Akteurbesitzer weitergeleitet und öffnen den echten Probendialog auf dessen Client.</li>
+<li>Die Karte zeigt detaillierte Ergebnisinformationen inklusive Qualitätsstufen, kritischer Erfolge und Regenerationswerte.</li>
+<li>Die Spielleitung kann per Rechtsklick auf jede ausstehende Zeile ein Kontextmenü mit erneut senden, stellvertretend würfeln und überspringen aufrufen.</li>
+<li>Ein Fallback-Würfelbutton in jeder Zeile ermöglicht Spielern oder der Spielleitung, den Wurf manuell von der Karte aus auszulösen.</li>
+<li>Zeilenaktionen werden automatisch für Nutzer ausgeblendet, die ihren Wurf bereits abgeschlossen haben.</li>
+</ul>
+<div style="clear:both"></div>
+
+<h3 id="questlog">Kalenderintegriertes Questlog für Abenteuer</h3>
+<img src="/dsa5-foundryVTT-wiki/images/changelog/8.0.0/questlog.webp" style="float:right; width:320px; max-width:45%; height:auto; margin:0 0 0.75rem 1rem; border-radius:4px;"/>
+<p>Der Kalender-/Kampagnenmanager enthält jetzt einen eigenen Questlog-Reiter für langfristige Abenteuer- und Kampagnenverwaltung und macht die bestehende Kalenderoberfläche zu einer zentralen Anlaufstelle für Ereignisse, Dramatis Personae und übergeordnete Ziele.</p>
+<p>Questlog-Einträge werden in eigenen <code>dsaquestlog</code>-Journalseiten gespeichert und können pro Journal auf die gleiche Weise registriert werden wie Kalenderereignisse und Dramatis Personae. Jeder Questeintrag kann strukturierte Zusammenfassungen, detaillierte Notizen, SL-exklusive Informationen, mehrstufige Ziele und spielweltinterne Zeitinformationen enthalten.</p>
+<p>Highlights des neuen Questlogs:</p>
+<ul class="dsalist">
+<li>Questlog-Seiten werden direkt im Kalender/Kampagnenmanager angezeigt.</li>
+<li>Quest-Einträge unterstützen Zielverfolgung, damit keiner vergisst worum es geht.</li>
+<li>Zeitleisten-Metadaten wie Start-, Ziel- und Abschlussdatum können direkt am Quest gespeichert werden.</li>
+<li>Quest-Einträge können auf Kalenderereignisse und Dramatis-Personae-Einträge verweisen.</li>
+<li>Spielleitung und Spieler können dieselbe Kalenderoberfläche nutzen, um dem aktuellen Abenteuerstand zu folgen, statt Informationen auf verschiedene Werkzeuge zu verteilen.</li>
+</ul>
+<p>Dieses Upgrade etabliert das Questlog als bedeutendes Kampagnenmanagement-Feature statt einer einfachen Notizliste und erweitert den Kalender zu einem umfassenderen narrativen Steuerungszentrum.</p>
+<div style="clear:both"></div>
+
+<h3 id="szenenregionen">Szenenregionen ersetzen Schablonen</h3>
+<img src="/dsa5-foundryVTT-wiki/images/changelog/8.0.0/regionen.webp" style="float:right; width:320px; max-width:45%; height:auto; margin:0 0 0.75rem 1rem; border-radius:4px;"/>
+<p>Zauber die auf Flächen wirken (Ignisphaero) und Zauber mit Auren benutzen nun die neuen Foundry-V14 Region-Templates, statt den alten MeasuredTemplates. Das bringt spürbare Verbesserungen bei Zauberplatzierung und Aura-Verwaltung.</p>
+<p>Die Schablonen können nun auf dem Canvas abgelegt werden und übertragen ihre Wirkung auf alle in der Zone befindlichen Ziele. Dies erlaubt nun auch das Ausführen von Aura-Makros und anderer komplizierter Effekte auf Akteure. Zauber wie Pandaemonium können nun z.B. pro Runde Ziele in ihrem Einflussgebiet angreifen.</p>
+<p>Die Auren und Flächenzauber können so zusätzlich auch das Foundry-eigene Regionsverhaltung (wie z.b. Regionen abdunkeln) nutzen.</p>
+<p>Alle Zauberregionen und Aura-Emanationen erzwingen jetzt standardmäßig Wandbeschränkungen, sodass Flächeneffekte Wände und andere Bewegungsbarrieren auf der Szene berücksichtigen.</p>
+<p>Die Ringform ist jetzt als Flächenziel-Option neben Kugel, Kegel, Würfel und Linie verfügbar.</p>
+<div style="clear:both"></div>
+
+<h3 id="gruppenakteur">Gruppenakteur</h3>
+<img src="/dsa5-foundryVTT-wiki/images/changelog/8.0.0/gruppensheet.webp" style="float:right; width:320px; max-width:45%; height:auto; margin:0 0 0.75rem 1rem; border-radius:4px;"/>
+<p>Ein neuer „Gruppen"-Akteurtyp ermöglicht Spielleitung und Spielern, eine Abenteurergruppe oder jede Sammlung von Charakteren als einzelne Einheit zu verwalten. Der Gruppenbogen aggregiert Mitgliederwerte, Talente, Inventar, Reise und Notizen in fünf dedizierten Reitern.</p>
+<p><strong>Mitglieder-Reiter</strong> spiegelt die SL-Menü-Heldenanzeige mit Portrait, Schips, LeP/AsP/KaP-Balken, aufklappbaren Details (Münz-Icons, klickbare Vor-/Nachteile, Erfahrung) und Massenaktions-Buttons für Probenanfragen, Zahlungen und AP-Vergaben. Zahlungs- und AP-Vergabedialoge nutzen denselben Heldenauswahl-Ablauf wie das SL-Menü, einschließlich Vertrauten- und Begleittier-AP-Skalierung. Akteure können per Drag-and-Drop auf den Bogen gezogen werden; Gruppen können keine anderen Gruppen enthalten.</p>
+<p><strong>Talente-Reiter</strong> zeigt den besten Talentwert pro Talent über alle Mitglieder. Jede Talentzeile bietet Ein-Klick-Gruppenproben und Probenanfragen. Talente sind nach Talentkategorie gruppiert; ein Tooltip auf jeder Talentzeile listet alle Mitglieder und ihre Werte auf.</p>
+<p><strong>Inventar-Reiter</strong> nutzt Händler-/Beute-Akteure als Lagerorte. Standort-Schaltflächen schalten zwischen ihnen um; das Fallenlassen eines Händler- oder Beute-Akteurs auf den Bogen verknüpft ihn als Standort. Ein Button erstellt einen neuen Beute-Akteur und verknüpft ihn automatisch. Gegenstandsdrops auf den Gruppenbogen werden an den aktiven Standort weitergeleitet.</p>
+<p><strong>Reise-Reiter</strong> berechnet die effektive Überlandgeschwindigkeit aus standortbasierten Reisemodi (zu Fuß, Fahrzeug, Flussschiff, Seeschiff), Modifikatoren und konfigurierbarem Gewaltmarsch-Prozentsatz. Die Gehgeschwindigkeit wird automatisch vom langsamsten Gruppenmitglied abgeleitet. Die Geschwindigkeit wird sowohl in Schritt als auch in Meilen (1 Meile = 1000 Schritt) angezeigt. Depot-Standorte (Fahrzeuge, Schiffe) können exklusiv einem Reisemodus zugewiesen werden; bei Zuweisung ersetzt die Geschwindigkeit des Standort-Akteurs den Standardwert des Modus. Ein Gewaltmarsch-Prozentsatz kann gesetzt werden, um alle Modus-Geschwindigkeiten zu erhöhen.</p>
+<p><strong>Notizen-Reiter</strong> bietet zwei Rich-Text-Felder (Biografie und Notizen) und einen Button zum direkten Erstellen eines Kalenderereignisses.</p>
+<p>Der Gruppenakteur stellt auch eine <strong>GroupAPI</strong> zur Erweiterung bereit, die Module nutzen können, um Lagerhelfer, Reisedienstprogramme oder andere eigene Aktionen zum Gruppenbogen hinzuzufügen. Eine <strong>primaryParty</strong>-Welteinstellung markiert eine Gruppe als aktive Gruppe; das SL-Menü zeigt einen „Gruppenbogen öffnen"-Button, wenn eine Primärgruppe konfiguriert ist. Die <strong>TokenScatter</strong>-Hilfsklasse bietet Aufstellungs- (Mitglieder-Tokens vom Gruppen-Token verteilen) und Sammeln-Animationen (Mitglieder-Tokens zusammenführen und löschen) auf der Canvas.</p>
+<div style="clear:both"></div>
+
+<h2 id="verbesserungen">Verbesserungen</h2>
+<ul class="dsalist">
+<li><strong>Gegenstandsverbesserungs-Effekte</strong>: Ein neuer <code>enhancement</code>-ActiveEffect-Typ ermöglicht permanente Gegenstandsmodifikationen wie Materialien, Herstellungstechniken und Verbesserungen als Effekte auf Ausrüstungsgegenstände zu übertragen. Diese neuen Effekte sind z.B. über die Schmiede aus dem Kompendium I oder dem dazugehörigen ActiveEffects Kompendium verfügbar. Prinzipiell erlauben sie es so Gegenstände mit Effekten zu modifizieren, wie es zuvor auch mit Akteuren möglich war und dabei bestimmte Regelbeschränkungen zu erfüllen, wie in diesem Fall die Produktionsregeln.</li>
+<li>Trefferzonen können jetzt direkt auf Vergleichsproben-Ergebniskarten bearbeitet werden, wobei Schaden, Zonenrüstung und Wundresistenz-Buttons vor Ort aktualisiert werden.</li>
+<li>Eine neue öffentliche <code>ShapeshiftingAPI</code> ermöglicht es Makros und Modulen, den integrierten Gestaltwandlungs-Assistenten mit aufgelösten Quell-/Zielakteuren und voreingestellten Standardwerten zu öffnen. Voreinstellungen können die Attribut-, Status- und Talentherkunft definieren, bevor der Nutzer die Verwandlung bestätigt.</li>
+<li>Der Änderungen-Reiter der ActiveEffects-Konfiguration wechselt jetzt standardmäßig in einen Assistenten-Modus, der Effektschlüssel nach Kategorie gruppiert (Eigenschaften, Kampf, Talente, Magie &amp; Glaube, Regeneration, Zustände, Schutz &amp; Verteidigung, Waffe/Rüstung) und technische Felder (Typ, Phase, Priorität, Rohschlüssel) hinter einem Experten-Toggle verbirgt. Die Kategorien werden als Optgroups in einem durchsuchbaren Dropdown präsentiert; die Auswahl eines Effekts füllt automatisch Schlüssel, Typ, vorgesehene Phase und Beispielwert aus. Eigenschaftseinträge bieten jetzt auch direkte Final-Phase-Eigenschaftswert-Modifikatoren für Fälle, in denen abgeleitete Attribute nicht neu berechnet werden sollen. Die erweiterten Reiter zeigen Feldhinweise jetzt direkt in der Oberfläche an, sodass benutzerdefinierte Funktionen, Aura-Einstellungen, Ladungen und verwandte erweiterte Optionen sich selbst erklären, ohne das Sheet verlassen zu müssen. Ein Experten-Modus-Toggle im Reiter-Header stellt jederzeit das vollständige Spaltenlayout wieder her.</li>
+<li>Die Spielleitung kann jetzt Kalenderereignisse direkt über die Spielleiter-Hotbar und den Ereignisse-Reiter des Kalender-Pickers erstellen. Die Picker-Aktion ist SL-exklusiv, schließt den Picker vor dem Öffnen der Erstellungsdialoge, nutzt das bestehende Zielauswahl-Muster für vorhandene Seiten, neue Seiten oder neue Journale.</li>
+<li>Das Kontextmenü auf Akteurbögen enthält jetzt eine SL-Aktion zum direkten Hinzufügen eines Akteurs zu Dramatis Personae. Der Ablauf prüft auf Duplikate, ermöglicht das Hinzufügen zu einer bestehenden Personae-Seite oder das Erstellen einer neuen Seite oder eines neuen Journals, registriert das gewählte Journal automatisch in <code>calendarActors</code>.</li>
+<li>Der Gruppenbogen der Primärgruppe kann jetzt direkt mit der Tastenkombination <code>G</code> geöffnet werden. Wenn noch keine Primärgruppe konfiguriert wurde, wird die Spielleitung aufgefordert, einen bestehenden Gruppenbogen zuzuweisen oder einen neuen zu erstellen und sofort als Standard festzulegen.</li>
+<li>Talentdialoge für soziale Konflikte bei Überreden, Betören und Bekehren &amp; Überzeugen fügen jetzt automatisch einen Personae-basierten Sozialkontakt-Modifikator hinzu. Wenn genau ein Ziel ausgewählt ist, sucht der Dialog den Dramatis-Personae-Beziehungseintrag des Ziels für die aktive Gruppe, konvertiert Beziehungsstufen <code>1..9</code> in einen Modifikator von <code>-4</code> bis <code>+4</code> und hält den Modifikator synchron, wenn sich das Ziel ändert, während der Dialog geöffnet ist. Wenn kein eindeutiges Ziel oder kein passender Personae-Eintrag existiert, bleibt der Modifikator mit Standardwert <code>0</code> verfügbar.</li>
+<li>Der Dialog für das Erstellen von Gegenständen ist jetzt etwas nützlicher und hübscher.</li>
+<li>Gegenstände können nun Aktionen beinhalten. Diese ersetzen die vorherigen OnUse Effekts und funktionieren gleichwertig, ermöglichen es jedoch mehrere Aktionen zu definieren.</li>
+<li>Aktionen sind jetzt auch auf Aktiven Effekten verfügbar. Der Erweitert-Reiter jeder Aktiven-Effekt-Konfiguration zeigt dieselbe Aktionsliste wie bei Gegenständen. Effekte mit Aktionen zeigen ein Badge auf dem Status-Reiter des Akteurs und können über das Statuseffekt-Kontextmenü oder die Token-Hotbar aktiviert werden. Aktive Effekte können auch auf die Makro-Hotbar gezogen werden, um ein Schnellzugriffs-Makro zu erstellen.</li>
+<li>Aktionen unterstützen jetzt eine temporäre SL-exklusive Aktivierung per Rechtsklick. Dadurch sollten Ergebnis-Nachrichten nur direkt an den Spielleiter geschickt werden, statt öffentlich sichtbar zu sein.</li>
+<li>Helden-Inventar-Sheets enthalten jetzt Massen-Inventaraktionen zum Löschen aller Inventargegenstände, Ablegen auf der aktuellen Szene als Beute oder Einpacken in eine abgelegte Tasche.</li>
+<li>Das Handeln eines Gegenstands vom Akteur-Sheet öffnet jetzt den gemeinsamen durchsuchbaren Akteur-Picker. Der Handelsablauf nutzt einen eigenen Einzelauswahl-Modus im Picker und beschränkt die Zielliste auf spielerbesessene Akteure, passend zum bisherigen Handelsumfang mit klarerer Oberfläche.</li>
+<li>ProseMirror-Editoren enthalten jetzt ein lokalisiertes DSA-Styles-Dropdown zum schnellen Einwickeln ausgewählter Inhalte in Meisterinformations-Box, Papiernotiz, Zitatblock und DSA-Listen-Container ohne in den HTML-Quellmodus zu wechseln.</li>
+<li>Fernkampfwaffen zeigen Reichweite und Nachlade-Details jetzt in einem HTML-Tooltip auf dem Waffennamen.</li>
+<li>Der <code>@Info</code>-Journal-Enricher ermöglicht Spielern jetzt direkte Wissensproben mit SL-Genehmigungsablauf.</li>
+<li>Die Spielleitung kann jetzt über eine Feature-Sichtbarkeitseinstellung steuern, welche Kalenderfunktionen für Spieler sichtbar sind.</li>
+<li><strong>Verzauberungs-Zaubererweiterungen</strong>: Verzauberungen auf Gegenständen können jetzt Zauber-/Liturgie-Erweiterungen tragen.</li>
+<li><strong>Nachwürfeln nach dem Wurf</strong>: Aktive Effekte mit <code>system.skillModifiers.postRoll.reroll</code> können jetzt das Neuwürfeln von bis zu drei Würfeln erlauben.</li>
+<li><strong>Native Effekt-Ablaufverwaltung</strong>: Die Ablaufverwaltung aktiver Effekte wird jetzt über Foundry v14s integrierte <code>ActiveEffectRegistry</code> gehandhabt.</li>
+<li><strong>Stufenweiser Zustandsabbau</strong>: Gestufte Zustände mit natürlicher Abbaurate verlieren jetzt automatisch eine Stufe pro Zeitintervall statt komplett entfernt zu werden.</li>
+<li><strong>Aufrechterhaltene akteursübergreifende Makro-Effekte</strong>: Aufrechterhaltene Zauber und Rituale können jetzt makroerstellte Zieleffekte über Akteure hinweg verfolgen.</li>
+<li><strong>Waffenreichweite-Modifikator-Anzeige</strong>: Der Nahkampf-Angriffsdialog zeigt jetzt den berechneten Waffenreichweite-Modifikator neben der gegnerischen Waffengrößen-Auswahl an.</li>
+<li><strong>Einheitliches Situativer-Modifikator-Widget</strong>: Probendialoge nutzen jetzt ein gemeinsames situatives Modifikator-Widget für alle Probentypen.</li>
+<li><strong>Unterstützende Talentprobe im Burger-Menü</strong>: Talentprobendialoge enthalten jetzt eine Unterstützungsprobe-Aktion im Burger-Menü.</li>
+<li><strong>Verbotene Pforten</strong>: Zauberwirker mit der Sonderfertigkeit Verbotene Pforten können diese jetzt über das Burger-Menü aktivieren, mit Selbstbeherrschung-Probe und interaktivem Kostenverteilungsdialog.</li>
+<li><strong>Einheitliche Modifikator-Klammer-Formatierung</strong>: Alle Modifikatorwerte in Probendialogen verwenden jetzt einheitlich eckige Klammern <code>[Wert]</code>.</li>
+<li><strong>Taschentransfer mit Inhalt</strong>: Taschen können jetzt zwischen Akteuren mit ihrem gesamten Inhalt übertragen werden.</li>
+<li><strong>Aktionsökonomie-Punkte auf der Hotbar</strong>: Die Akteur-Hotbar zeigt jetzt kleine Aktionsökonomie-Punkte an, wenn der Zug eines Kämpfers aktiv ist.</li>
+<li><strong>Automatische Entrückungs-Verfolgung</strong>: Geweihte erhalten jetzt automatisch Entrückungs-Stufen beim Ausgeben von Karmapunkten (alle 10 KaP innerhalb eines gleitenden 24-Stunden-Zeitraums).</li>
+<li><strong>Alternative Kalender-Unterstützung</strong>: Das Kalendersystem unterstützt jetzt alternative Kalender, die von Modulen registriert werden (Novadi- und Thorwal-Kalender).</li>
+<li><strong>Magische-Handlungs-Regelerzwingung</strong>: Zauber und Rituale mit magischem Handlungstyp erzwingen jetzt automatisch die entsprechenden Regelbeschränkungen im Probendialog.</li>
+<li><strong>Ausrüstungspakete als erstklassige Gegenstände</strong>: Ausrüstungspakete sind jetzt ein eigener <code>itempackage</code>-Gegenstandstyp. Der <code>/packages</code>-Chatbefehl listet alle verfügbaren Pakete auf.</li>
+<li><strong>Hexen-Zauberpräferenzen</strong>: Die optionale Fokusregel I für Zauberpräferenzen von Hexenschwesternschaften kann jetzt als Welteinstellung aktiviert werden. Aktive Effekte können über den dynamischen Schlüssel <code>system.spellpreferences.value</code> kommaseparierte bevorzugte Zaubernamen liefern. Passende Zauber gewähren automatisch eine zusätzliche Zaubermodifikation und reduzieren erfolgreiche AsP-Kosten um 1 bis zu einem Minimum von 1, während Akteure mit Zauberpräferenzen eine Erschwernis von -4 auf fremde Zauber erleiden.<span style="display:block; clear:both"></span></li>
+<li>Nutzungsaktionen von Aktiven Effekten erscheinen jetzt neben Gegenstands-Nutzungsaktionen in den Hotbars, einschließlich Aktionen von übertragenen Effekten.</li>
+<li>Aura-Makros, die aus akteureigenen Zaubereffekten erstellt wurden, können jetzt die Identität ihres Ursprungsgegenstands bewahren und aus Aura-Region-Betreten- und -Verlassen-Ereignissen erneut in dasselbe gepackte Makro einsteigen. Dadurch können wiederverwendbare Makros Träger-Vorbereitung, Zielanwendung und Aufräumen in einem einheitlichen Ablauf behandeln.</li>
+<li>Flächenschablonen können jetzt so konfiguriert werden, dass ihre platzierte Zone beim Ablegen einer Region sichtbar bleibt oder verborgen wird.</li>
+<li>Zauberregionen leiten Zonenereignisse für Betreten, Verlassen, Bewegung und Runden jetzt standardmäßig an ihre Makros weiter, einschließlich der Anzahl von Bewegungsaktionen innerhalb der Zone während des Kampfes. Dadurch kann Pandaemonium seine Geschwindigkeitsstrafe beim Platzieren anwenden und seine Angriffstabelle einmal pro Bewegungsaktion oder durch Rundenstart-Auslöser abhandeln.</li>
+<li>Der Magna Carta Atlas nutzt jetzt den Foundry-14-Primärgruppenakteur und dessen platzierten Token für Reise- und Routenplanung. Atlas-Orte stellen außerdem stabile UUIDs im Format <code>Atlas.&lt;id&gt;</code> bereit, die über Foundrys <code>fromUuid</code> aufgelöst und in UUID-Links verwendet werden können. Außerdem hat der Atlas eine neue Herbarium-Ebene mit allen Kräuterregionen aus der riesigen Tabelle erhalten und stellt diese als automatisierte Eingabe für die Pflanzensuche im Herbarium bereit. Riesigen Dank an Wero für diese Sisyphos-Arbeit.</li>
+<li><strong>Dramatis-Personae-Garadan-Steuerung</strong>: Dramatis-Personae-Einträge unterstützen jetzt SL-exklusive Garadan-Sichtbarkeit, während eine leere Garadan-Auswahl der Standardweg ist, das Symbol vollständig auszublenden. Kreaturenbasierte Akteure, die aus Bestiarium-Einträgen zu Dramatis Personae umgewidmet werden, zeigen ihr Garadan-Abzeichen nun auch korrekt im Kalender an. Die Garadan-Zuweisung wird außerdem mit verknüpften Helden-, NSC- und Kreaturenakteuren gespiegelt, deren Garadan-Feld jetzt optional ist, statt eine Figur vorzubelegen.</li>
+<li><strong>Improvisierte-Waffen-Steuerung</strong>: Nahkampfwaffen, deren Namen den Improvisierte-Waffe-Suffix verwenden, können dies jetzt auf ihren Gegenstandsbögen explizit deaktivieren, einschließlich alternativer Angriffsvarianten.</li>
+<li><strong>Praktische Anwendung im Burger-Menü</strong>: Praktische Anwendung ist jetzt in Talentproben-Burger-Menüs eingebunden, fragt eine passende Wissenstalentprobe ab und wendet die resultierende Teilproben-Bonusverteilung direkt über das situative Modifikator-Widget an.</li>
+<li><strong>Vision der Gottheit im Burger-Menü</strong>: Helden mit Vision der Gottheit können die Regel jetzt aus Regenerationswurf-Dialogen auslösen, den erforderlichen Schicksalspunkt ausgeben, Religionskunde würfeln und aufgeladene Nachwurf-Optionen für Handlungen erhalten, die zu ihrer Gottheit passen.</li>
+<li><strong>Vision des Wahren Glaubens im Burger-Menü</strong>: Helden mit Vision des Wahren Glaubens können die Regel jetzt aus Regenerationswurf-Dialogen auslösen, den erforderlichen Schicksalspunkt ausgeben, Religionskunde würfeln und die kumulativen Boni auf Willenskraft und Seelenkraft für 12 Stunden erhalten.</li>
+<li><strong>Savant-Chataktion</strong>: Savant-aktivierte Talentproben erhalten jetzt eine eigene Chat-Kontextaktion, mit der Patzer gerettet, ausgewählte Würfel neu geworfen, Talentpunkte hinzugefügt oder einzelne W20-Ergebnisse direkt von der ursprünglichen Probenkarte verbessert werden können. Veränderte Würfe werden auf der neu gerenderten Karte als situative Modifikatoren aufgeführt und posten eine separate Nutzungsnotiz. Bei der ersten Nutzung werden Akteure mit der allgemeinen Savant-Tradition aufgefordert, ihr Savant-Talent zu wählen; dieses wird anschließend als übertragener Aktiver Effekt auf der Tradition gespeichert.</li>
+<li><strong>Automatisierung für Magische Alchemisten</strong>: Magische Alchemisten erhalten jetzt eine eigene Chat-Kontextaktion auf Alchimie-Probenkarten, mit der sie Astralenergie ausgeben können, um Doppel-20-Patzer zu retten, ausgewählte Würfel neu zu werfen, Talentpunkte hinzuzufügen oder ein einzelnes W20-Ergebnis zu verbessern. Veränderte Würfe werden auf der neu gerenderten Karte als situative Modifikatoren aufgeführt und posten eine separate Nutzungsnotiz. Alchimie-Wurfdialoge bieten außerdem den Elixieranalyse-Modifikator für Erleichterung +1/+2 zu passenden Astralenergie-Kosten an.</li>
+<li>Neuer <a href="https://plushtoast.github.io/dsa5-foundryVTT-wiki/">Wiki</a>-Ort mit mehr Informationen zu automatisierten Elementen.</li>
+<li>Die Magna Carta kann Orte jetzt vor den Augen der Spieler verbergen.</li>
+</ul>
+
+<h3 id="modul-updates">Modul-Updates</h3>
+<p>Hunderte oder gar Tausende von Änderungen, Verbesserungen und Fehlerbehebungen verteilen sich über alle Module. Wir empfehlen, das Weltmigrations-Tool zu verwenden, um alle Spielercharaktere zu aktualisieren und NSC oder Kreaturen erneut aus den Kompendien zu übernehmen.</p>
+<p>Alternativ kannst du die Charaktermigration auch pro Akteur über die Kontextoptionen des Charakterbogens ausführen.</p>
+
+<h2 id="community-beitraege">Community-Beiträge</h2>
+<p>Ein großes Dankeschön an <strong>Wero</strong>, der freiwillig die Grundlage für eine große Anzahl von Sonderfertigkeiten und Features in dieser Version programmiert hat. Seine Beiträge umfassen die ersten Implementierungen von Verbotene Pforten, Unterstützende Talentproben und die Vorarbeit für viele weitere Sonderfähigkeits-Integrationen. Der enorme Zeit- und Arbeitsaufwand, den er investiert hat, um diese Regelmechaniken zum Leben zu erwecken, verdient große Anerkennung — ohne Beiträge wie seine wäre das System heute nicht auf diesem Stand.</p>
+
+<h2 id="fehlerbehebungen">Fehlerbehebungen</h2>
+<p>Wir listen Fehlerbehebungen nicht mehr einzeln auf. Stattdessen findest du die Zeitleiste, wann welche Fehlerbehebungen gelöst wurden, hier:</p>
+<p><a href="https://github.com/users/Plushtoast/projects/1/views/10">Bugfix-Zeitleiste</a></p>
+<p>Auf demselben Board findest du auch Pläne für zukünftige Verbesserungen am System.<br>
+Beachte, dass du dort auch die Suchfunktion nutzen kannst.</p>

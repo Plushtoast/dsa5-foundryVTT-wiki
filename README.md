@@ -28,6 +28,17 @@ To add wiki pages request access via the issues or create a pull request.
 * Use Heading1 only once
 * Upload links to the /images folder of the language and link from there
 
+### Release changelogs
+
+Keep the English and German changelogs on the wiki in sync with the system's
+`lazy/patchhtml/changelog_{en,de}_VERSION.html` files. From the system
+repository, run `ruby tools/export_wiki_changelog.rb VERSION`, then add the
+new version to both `en-changelog.md` and `de/de-changelog.md`. Use `--force`
+only when deliberately updating an existing export. Build and verify the
+pages and screenshots, then deploy the Pages site with
+`bash scripts/publish.sh --deploy-pages`. The wiki source changes must also be
+committed and pushed through the normal source-repository workflow.
+
 ### Formatting
 
 For headings paragraphs and stuff check out this page:

@@ -72,6 +72,20 @@ Beispiel: Ein Talisman der den Angriffswert jeder Waffe namens "Dolch" erhöht.
 @meleeweapon.Dolch.system.at.value
 ```
 
+Beispiel: Den Schaden aller natürlichen Nahkampfangriffe (Trait-Subtyp `meleeAttack`) erhöhen, ohne Rüstung, Tricks oder andere Nicht-Angriffs-Traits zu treffen.
+
+```
+@trait.(meleeAttack).system.damage.value
+```
+
+Mehrere Subtypen können mit `|` kombiniert werden. Das trifft jeden Nah- und Fernkampfangriff:
+
+```
+@trait.(meleeAttack|rangeAttack).system.damage.value
+```
+
+`@meleeweapon.(i)` ist ein Sonderfall für improvisierte Waffen. Bei `@trait` ist eine Klammerliste immer ein Filter auf `system.traitType.value` (`meleeAttack`, `rangeAttack`, `armor`, `general`, `familiar`, `trick`, `training`, `entity`, `summoning`).
+
 
 ## Talentanpassungen durch Effekte
 

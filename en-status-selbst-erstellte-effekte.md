@@ -64,6 +64,20 @@ Example: A talisman that increases the attack value of every weapon named "Dagge
 @meleeweapon.Dagger.system.at.value
 ```
 
+Example: Raise the damage of every natural melee attack (trait subtype `meleeAttack`), without touching armor, tricks, or other non-attack traits.
+
+```
+@trait.(meleeAttack).system.damage.value
+```
+
+Several subtypes can be combined with `|`. This hits every melee and ranged attack trait:
+
+```
+@trait.(meleeAttack|rangeAttack).system.damage.value
+```
+
+`@meleeweapon.(i)` is a special matcher for improvised weapons. On `@trait`, a parenthetical list is always a `system.traitType.value` filter (`meleeAttack`, `rangeAttack`, `armor`, `general`, `familiar`, `trick`, `training`, `entity`, `summoning`).
+
 ## Talent adjustments by effects
 To use *Talent - XY* in effects, you must do the following. 
 1. select attribute key

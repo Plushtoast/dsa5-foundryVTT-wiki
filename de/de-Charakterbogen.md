@@ -106,6 +106,22 @@ Um neue Items hinzuzufügen, können diese aus der Bibliothek auf den Charakterb
   
 ![Charakterbogen Ausrüstung](de/images/de-inventar-bogen.webp)
 
+### Verbrauch
+
+Öffne bei Ausrüstung, Verbrauchsgegenständen, Materialien, Nahkampf- oder Fernkampfwaffen **Details → Verbrauch**. **Verbleibend** gibt die Restmenge im angebrochenen Stück an. **Maximum** ist die Kapazität eines vollen Stücks. Du kannst die Werte direkt korrigieren oder nach dem Auffüllen anpassen.
+
+Bei drei Verbrauchsgegenständen mit 2 von 5 verbleibenden Anwendungen stehen insgesamt 12 Anwendungen zur Verfügung. Die beiden anderen Stücke sind voll. Bestehende Verbrauchsgegenstände behalten beim Laden ihre Ladungen.
+
+Als Einheit stehen Anwendung, Stück, Punkt, Stein, Karat, Volumen und Minute zur Wahl. Die Preisbasis von Materialien bleibt unabhängig davon. **Nachfüllbar** kennzeichnet Gegenstände, die du auffüllen kannst. Die Einstellungen allein starten keinen Timer, verändern weder Gewicht noch Preis und füllen Gegenstände nicht automatisch auf.
+
+Nach der letzten Anwendung bleibt ein Verbrauchsgegenstand mit Anzahl null im Inventar. Bei **nachfüllbaren** Gegenständen bleibt die Stückzahl erhalten. Leere Behälter erscheinen getrennt mit dem Zusatz **(Leer)**. Dieser verschwindet beim Auffüllen und ändert den gespeicherten Namen nicht. Wenn du aus einem Stapel leerer Behälter nur einen auffüllen möchtest, teile ihn vorher ab.
+
+#### Materialien nach Gewicht
+
+Wähle unter **Details → Verbrauch → Einheit** entweder **Stein** oder **Karat**. Der Bogen zeigt die verfügbare Gesamtmenge des Stapels. Ändere zum Korrigieren das **Gewicht** pro Stück in Stein. Ein Stein entspricht 5.000 Karat. Die Preisbasis bleibt unabhängig, sodass du Material nach Gewicht verbrauchen und pro Stück bepreisen kannst.
+
+Verbraucht eine Regel 0,25 Stein aus einem Stapel von drei Stücken zu je einem Stein, bleiben zwei ganze Stücke zusammen und ein Stück mit 0,75 Stein liegt separat im Inventar. Ist das Material aufgebraucht, bleibt der Eintrag mit Anzahl null erhalten.
+
 ## 6. Status
 Das Statusfenster beinhaltet alle für den Charakter aktiven Zustände und Status. Ein paar davon werden automatisch gehandhabt (Bsp.: Schmerz durch Lebenspunkte,
 Belastung durch Rüstung und Ausrüstung.) Soll ein Zustand oder Status entfernt werden, reicht ein Rechtsklick auf den Namen. Dies funktioniert aber nur, wenn der Auslöser eines automatischen Zustands nicht mehr vorhanden ist (Bsp.: Sind die Lebenspunkte unter 1/2 lassen sich die zwei Stufen Schmerz nicht einfach so entfernen)

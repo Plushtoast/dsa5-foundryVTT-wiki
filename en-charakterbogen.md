@@ -101,6 +101,22 @@ To add new items, drag them from the library onto the sheet. Alternatively, [con
 9. **Purse**: Money is stored in silver. 20 ducats = 200, 5 hellers = 0.5. GM tip: `/getPaid` (roll formulas allowed) after selecting tokens.
 
 
+### Consumption
+
+Open **Details → Consumption** on equipment, consumables, materials, melee weapons or ranged weapons. **Remaining** is the amount left in the current item. **Maximum** is the capacity of one full item. Edit the numbers directly to correct the amount or record a refill.
+
+For example, a stack of three consumables with 2 of 5 applications remaining has 12 applications in total. The other two items are full. Existing consumables keep their charge counts when loaded.
+
+Choose applications, pieces, points, stone, carats, volume or minutes as the unit. This is separate from the material price basis. **Refillable** records whether the item can be refilled. These settings alone do not start a timer, change weight or prices, or automate refills.
+
+After the last use, an expendable item stays in the inventory with quantity zero. **Refillable** items keep their physical count. Empty containers appear separately with **(Empty)** beside the name. This label disappears when you refill them and never changes the stored name. To refill just one container in a stack of empties, split it off first.
+
+#### Materials measured by weight
+
+Select **Stone** or **Carat** under **Details → Consumption → Unit**. The sheet shows the total available across the stack. Edit **Weight** in stone per piece to correct it. One stone equals 5,000 carats. The price basis is independent, so you can consume by weight and still price by piece.
+
+When a rule consumes 0.25 stone from three 1-stone pieces, two full pieces remain together and a separate piece weighs 0.75 stone. Using the last of the material leaves a zero-quantity entry.
+
 ## 6. State
 The status window contains all the conditions and statuses for the character. Some of them are handled automatically (e.g.: pain by health points, encumbrance by armor and equipment.) Some actions are limited to the GM.  
 **Handling:**  

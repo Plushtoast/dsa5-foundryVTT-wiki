@@ -10,3 +10,15 @@ vendor
 _site/
 docs/
 scripts/node_modules/
+
+# Local temporary files, backups and Dropbox conflict copies
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.tmp
+*.bak
+*.orig
+*.swp
+*~
+* (*conflicted copy *)*
+* (*in Konflikt stehende Kopie *)*

@@ -16,6 +16,23 @@ Das Makro bietet verschiedene Einstellungsmöglichkeiten:
 
 ![Licht und Sicht Makro](de/images/Token-Licht-Konfiguration_Sicht.webp)
 
+## Lichtquellen im Token-HUD für Spieler
+
+Unter **Sichtautomatisierung** kann die Spielleitung **Token HUD für Licht** und **Licht Token HUD für Spieler** aktivieren und anschließend die **Lichtauswahl für Spieler** festlegen.
+
+- **Alle Lichtquellen erlauben** zeigt alle für das Token-HUD aktivierten Presets. Das ist die Voreinstellung.
+- **Nur verfügbare Lichtquellen erlauben** zeigt Spielern die Presets, die mit verwendbaren Gegenständen im Inventar ihrer Figur verknüpft sind. Wer nur eine Fackel trägt, kann die Fackel wählen oder das Licht ausschalten.
+
+Die Spielleitung sieht auch bei leerem Inventar alle HUD-Presets. Die Liste aktualisiert sich beim Öffnen. Um eine eigene Lichtquelle zu verknüpfen, ziehe das Preset auf den Gegenstand. Dadurch erhält er eine Lichtaktion.
+
+## Automatische Brenndauer
+
+Die Spielleitung kann in den Welteinstellungen des DSA5-Grundregelwerks **Lichtquellen automatisch verbrauchen** einschalten. Die Einstellung ist standardmäßig aus und unabhängig von der Lichtauswahl im Token-HUD. Bereits aktive Lichtquellen nach dem Einschalten erneut entzünden.
+
+Öffne bei einem Gegenstand mit Lichtaktion **Details → Verbrauch**. Wähle **Minute** als Einheit, trage die maximale und die verbleibende Brenndauer ein und markiere Lampen und Laternen als **Nachfüllbar**. Eine neue Fackel hat zum Beispiel 90 von 90 Minuten. Lichtquellen ohne eingetragene Brenndauer leuchten unbegrenzt.
+
+Beim Einschalten des Lichts einer Spielerfigur wird eine passende Lichtquelle aus ihrem Inventar verwendet. Das gilt auch für die Spielleitung, die ein Preset jederzeit ohne passenden Gegenstand nutzen kann. Die Brenndauer richtet sich auch auf inaktiven Szenen nach der Weltzeit. Beim Löschen bleibt die Restzeit erhalten. Ist die Brenndauer abgelaufen, erlischt das Licht und die Spieler der Figur werden benachrichtigt. Die nächste Lichtquelle muss von Hand entzündet werden. Leere nachfüllbare Behälter bleiben im Inventar.
+
 ## Presets
 In den Presets können die Vorgaben für die einzelnen Einstellungen im Sicht- und Licht-Makro festgelegt werden.   
 1. Unter Sicht könnt ihr die Einstellungen an euren eigenen Spielstil anpassen und verändern.

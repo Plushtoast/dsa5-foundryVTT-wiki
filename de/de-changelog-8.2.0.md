@@ -3,6 +3,7 @@
 [Alle Versionen](de-changelog)
 
 <h2 id="wichtige-neuerungen">Wichtige Neuerungen (25.10.2026)</h2>
+<p>Das Video zum Release 8.2: <a href="https://www.youtube.com/watch?v=D6VJunsBPiA">The Dark Eye 8.2 for Foundry VTT | Shops, Traps &amp; More</a></p>
 
 <h3 id="haendler-ueberarbeitung">Überarbeitung der Händler</h3>
 <img src="/dsa5-foundryVTT-wiki/images/changelog/8.2.0/merchant.webp" style="float:right; width:320px; max-width:45%; height:auto; margin:0 0 0.75rem 1rem; border-radius:4px;"/>

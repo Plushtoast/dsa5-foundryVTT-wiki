@@ -18,6 +18,23 @@ The macro offers various settings options:
 
 ![Light and Sight Macro](images/en-licht-und-sicht-makro-config.webp)
 
+## Player lights on the token HUD
+
+Under **Sight automation**, the GM can enable **Token HUD for lights** and **Player Token HUD for lights**, then choose **Player light selection**.
+
+- **Allow any light** shows all presets enabled for the token HUD. This is the default.
+- **Allow only available lights** shows players the presets linked to usable items in the selected actor’s inventory. For example, a hero carrying only a torch can select the torch or switch the light off.
+
+The GM always sees all HUD presets, even with an empty inventory. The list refreshes when opened. To link a custom light, drag its preset onto the item to create a light action.
+
+## Automatic light duration
+
+The GM can enable **Automatically consume light sources** in the DSA5 Core world settings. It is off by default and independent of the player HUD selection. Relight any lights already active after enabling it.
+
+On an inventory item with a light action, open **Details → Consumption**. Choose **Minute**, enter the maximum and remaining burn time, and select **Refillable** for lamps and lanterns. For example, a fresh torch has 90 of 90 minutes. Lights without a configured duration remain unlimited.
+
+Activating a light on a player character uses a matching inventory source, including when the GM activates it. The GM can always use a preset without a matching item. World time passes for burning lights even on inactive scenes. Switching off preserves the remaining minutes. When the source runs out, the light goes out and the owning players are notified. A replacement must be lit manually. Empty refillable containers stay in the inventory.
+
 ## Presets
 
 In the presets, you can define the defaults for the individual settings in the Sight and Light macro.   

@@ -3,6 +3,7 @@
 [All versions](en-changelog)
 
 <h2 id="major-enhancements">Major Enhancements (10/25/2026)</h2>
+<p>Watch the 8.2 release video: <a href="https://www.youtube.com/watch?v=D6VJunsBPiA">The Dark Eye 8.2 for Foundry VTT | Shops, Traps &amp; More</a></p>
 
 <h3 id="merchant-overhaul">Merchant overhaul</h3>
 <img src="/dsa5-foundryVTT-wiki/images/changelog/8.2.0/merchant.webp" style="float:right; width:320px; max-width:45%; height:auto; margin:0 0 0.75rem 1rem; border-radius:4px;"/>

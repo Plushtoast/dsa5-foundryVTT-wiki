@@ -80,6 +80,9 @@
           <li data-sidebar-nav-item data-sidebar-nav-query="faq">
             <a class="" href="/dsa5-foundryVTT-wiki/de/de-FAQ">FAQ</a>
           </li>
+          
+          
+          
           <li data-sidebar-nav-item data-sidebar-nav-query="änderungsprotokoll">
             <a class="" href="/dsa5-foundryVTT-wiki/de/de-changelog">Änderungsprotokoll</a>
           </li>
@@ -540,6 +543,30 @@
             <a class="" href="/dsa5-foundryVTT-wiki/de/de-Zauber-Liturgie-Effekt-anwenden">de-Zauber-Liturgie-Effekt-anwenden</a>
           </li>
           
+          
+          
+          <li data-sidebar-nav-item data-sidebar-nav-query="de-changelog-8.0.0">
+            <a class="" href="/dsa5-foundryVTT-wiki/de/de-changelog-8.0.0">de-changelog-8.0.0</a>
+          </li>
+          
+          
+          
+          <li data-sidebar-nav-item data-sidebar-nav-query="de-changelog-8.1.0">
+            <a class="" href="/dsa5-foundryVTT-wiki/de/de-changelog-8.1.0">de-changelog-8.1.0</a>
+          </li>
+          
+          
+          
+          <li data-sidebar-nav-item data-sidebar-nav-query="de-changelog-8.2.0">
+            <a class="" href="/dsa5-foundryVTT-wiki/de/de-changelog-8.2.0">de-changelog-8.2.0</a>
+          </li>
+          
+          
+          
+          <li data-sidebar-nav-item data-sidebar-nav-query="de-changelog-8.3.0">
+            <a class="" href="/dsa5-foundryVTT-wiki/de/de-changelog-8.3.0">de-changelog-8.3.0</a>
+          </li>
+          
         </ul>
       </section>
       
@@ -565,6 +592,25 @@ Auf das Makro kann zum einen über das Meister Menü (<a href="/dsa5-foundryVTT-
 </ol>
 
 <p><img src="/dsa5-foundryVTT-wiki/de/images/Token-Licht-Konfiguration_Sicht.webp" alt="Licht und Sicht Makro" /></p>
+
+<h2 id="lichtquellen-im-token-hud-für-spieler">Lichtquellen im Token-HUD für Spieler</h2>
+
+<p>Unter <strong>Sichtautomatisierung</strong> kann die Spielleitung <strong>Token HUD für Licht</strong> und <strong>Licht Token HUD für Spieler</strong> aktivieren und anschließend die <strong>Lichtauswahl für Spieler</strong> festlegen.</p>
+
+<ul>
+  <li><strong>Alle Lichtquellen erlauben</strong> zeigt alle für das Token-HUD aktivierten Presets. Das ist die Voreinstellung.</li>
+  <li><strong>Nur verfügbare Lichtquellen erlauben</strong> zeigt Spielern die Presets, die mit verwendbaren Gegenständen im Inventar ihrer Figur verknüpft sind. Wer nur eine Fackel trägt, kann die Fackel wählen oder das Licht ausschalten.</li>
+</ul>
+
+<p>Die Spielleitung sieht auch bei leerem Inventar alle HUD-Presets. Die Liste aktualisiert sich beim Öffnen. Um eine eigene Lichtquelle zu verknüpfen, ziehe das Preset auf den Gegenstand. Dadurch erhält er eine Lichtaktion.</p>
+
+<h2 id="automatische-brenndauer">Automatische Brenndauer</h2>
+
+<p>Die Spielleitung kann in den Welteinstellungen des DSA5-Grundregelwerks <strong>Lichtquellen automatisch verbrauchen</strong> einschalten. Die Einstellung ist standardmäßig aus und unabhängig von der Lichtauswahl im Token-HUD. Bereits aktive Lichtquellen nach dem Einschalten erneut entzünden.</p>
+
+<p>Öffne bei einem Gegenstand mit Lichtaktion <strong>Details → Verbrauch</strong>. Wähle <strong>Minute</strong> als Einheit, trage die maximale und die verbleibende Brenndauer ein und markiere Lampen und Laternen als <strong>Nachfüllbar</strong>. Eine neue Fackel hat zum Beispiel 90 von 90 Minuten. Lichtquellen ohne eingetragene Brenndauer leuchten unbegrenzt.</p>
+
+<p>Beim Einschalten des Lichts einer Spielerfigur wird eine passende Lichtquelle aus ihrem Inventar verwendet. Das gilt auch für die Spielleitung, die ein Preset jederzeit ohne passenden Gegenstand nutzen kann. Die Brenndauer richtet sich auch auf inaktiven Szenen nach der Weltzeit. Beim Löschen bleibt die Restzeit erhalten. Ist die Brenndauer abgelaufen, erlischt das Licht und die Spieler der Figur werden benachrichtigt. Die nächste Lichtquelle muss von Hand entzündet werden. Leere nachfüllbare Behälter bleiben im Inventar.</p>
 
 <h2 id="presets">Presets</h2>
 <p>In den Presets können die Vorgaben für die einzelnen Einstellungen im Sicht- und Licht-Makro festgelegt werden.</p>

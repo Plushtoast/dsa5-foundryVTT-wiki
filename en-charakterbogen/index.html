@@ -80,6 +80,9 @@
           <li data-sidebar-nav-item data-sidebar-nav-query="faq">
             <a class="" href="/dsa5-foundryVTT-wiki/en-faq">FAQ</a>
           </li>
+          
+          
+          
           <li data-sidebar-nav-item data-sidebar-nav-query="changelog">
             <a class="" href="/dsa5-foundryVTT-wiki/en-changelog">Changelog</a>
           </li>
@@ -536,6 +539,30 @@
           
           
           
+          <li data-sidebar-nav-item data-sidebar-nav-query="en-changelog-8.0.0">
+            <a class="" href="/dsa5-foundryVTT-wiki/en-changelog-8.0.0">en-changelog-8.0.0</a>
+          </li>
+          
+          
+          
+          <li data-sidebar-nav-item data-sidebar-nav-query="en-changelog-8.1.0">
+            <a class="" href="/dsa5-foundryVTT-wiki/en-changelog-8.1.0">en-changelog-8.1.0</a>
+          </li>
+          
+          
+          
+          <li data-sidebar-nav-item data-sidebar-nav-query="en-changelog-8.2.0">
+            <a class="" href="/dsa5-foundryVTT-wiki/en-changelog-8.2.0">en-changelog-8.2.0</a>
+          </li>
+          
+          
+          
+          <li data-sidebar-nav-item data-sidebar-nav-query="en-changelog-8.3.0">
+            <a class="" href="/dsa5-foundryVTT-wiki/en-changelog-8.3.0">en-changelog-8.3.0</a>
+          </li>
+          
+          
+          
           <li data-sidebar-nav-item data-sidebar-nav-query="en-zauber-liturgie-effekt-anwenden">
             <a class="" href="/dsa5-foundryVTT-wiki/en-zauber-liturgie-effekt-anwenden">en-zauber-liturgie-effekt-anwenden</a>
           </li>
@@ -667,6 +694,22 @@ To add new items, drag them from the library onto the sheet. Alternatively, <a h
   <li><strong>Carrying Capacity</strong>: Calculated by TDE 5 rules. Exceeding it applies encumbrance. Click carried weight to apply a pack-mule active effect for companions.</li>
   <li><strong>Purse</strong>: Money is stored in silver. 20 ducats = 200, 5 hellers = 0.5. GM tip: <code class="language-plaintext highlighter-rouge">/getPaid</code> (roll formulas allowed) after selecting tokens.</li>
 </ol>
+
+<h3 id="consumption">Consumption</h3>
+
+<p>Open <strong>Details → Consumption</strong> on equipment, consumables, materials, melee weapons or ranged weapons. <strong>Remaining</strong> is the amount left in the current item. <strong>Maximum</strong> is the capacity of one full item. Edit the numbers directly to correct the amount or record a refill.</p>
+
+<p>For example, a stack of three consumables with 2 of 5 applications remaining has 12 applications in total. The other two items are full. Existing consumables keep their charge counts when loaded.</p>
+
+<p>Choose applications, pieces, points, stone, carats, volume or minutes as the unit. This is separate from the material price basis. <strong>Refillable</strong> records whether the item can be refilled. These settings alone do not start a timer, change weight or prices, or automate refills.</p>
+
+<p>After the last use, an expendable item stays in the inventory with quantity zero. <strong>Refillable</strong> items keep their physical count. Empty containers appear separately with <strong>(Empty)</strong> beside the name. This label disappears when you refill them and never changes the stored name. To refill just one container in a stack of empties, split it off first.</p>
+
+<h4 id="materials-measured-by-weight">Materials measured by weight</h4>
+
+<p>Select <strong>Stone</strong> or <strong>Carat</strong> under <strong>Details → Consumption → Unit</strong>. The sheet shows the total available across the stack. Edit <strong>Weight</strong> in stone per piece to correct it. One stone equals 5,000 carats. The price basis is independent, so you can consume by weight and still price by piece.</p>
+
+<p>When a rule consumes 0.25 stone from three 1-stone pieces, two full pieces remain together and a separate piece weighs 0.75 stone. Using the last of the material leaves a zero-quantity entry.</p>
 
 <h2 id="6-state">6. State</h2>
 <p>The status window contains all the conditions and statuses for the character. Some of them are handled automatically (e.g.: pain by health points, encumbrance by armor and equipment.) Some actions are limited to the GM.<br />

@@ -80,6 +80,9 @@
           <li data-sidebar-nav-item data-sidebar-nav-query="faq">
             <a class="" href="/dsa5-foundryVTT-wiki/en-faq">FAQ</a>
           </li>
+          
+          
+          
           <li data-sidebar-nav-item data-sidebar-nav-query="changelog">
             <a class="" href="/dsa5-foundryVTT-wiki/en-changelog">Changelog</a>
           </li>
@@ -536,6 +539,30 @@
           
           
           
+          <li data-sidebar-nav-item data-sidebar-nav-query="en-changelog-8.0.0">
+            <a class="" href="/dsa5-foundryVTT-wiki/en-changelog-8.0.0">en-changelog-8.0.0</a>
+          </li>
+          
+          
+          
+          <li data-sidebar-nav-item data-sidebar-nav-query="en-changelog-8.1.0">
+            <a class="" href="/dsa5-foundryVTT-wiki/en-changelog-8.1.0">en-changelog-8.1.0</a>
+          </li>
+          
+          
+          
+          <li data-sidebar-nav-item data-sidebar-nav-query="en-changelog-8.2.0">
+            <a class="" href="/dsa5-foundryVTT-wiki/en-changelog-8.2.0">en-changelog-8.2.0</a>
+          </li>
+          
+          
+          
+          <li data-sidebar-nav-item data-sidebar-nav-query="en-changelog-8.3.0">
+            <a class="" href="/dsa5-foundryVTT-wiki/en-changelog-8.3.0">en-changelog-8.3.0</a>
+          </li>
+          
+          
+          
           <li data-sidebar-nav-item data-sidebar-nav-query="en-zauber-liturgie-effekt-anwenden">
             <a class="" href="/dsa5-foundryVTT-wiki/en-zauber-liturgie-effekt-anwenden">en-zauber-liturgie-effekt-anwenden</a>
           </li>
@@ -567,6 +594,25 @@ The macro can be accessed either via the GM Menu (<a href="/dsa5-foundryVTT-wiki
 </ol>
 
 <p><img src="/dsa5-foundryVTT-wiki/images/en-licht-und-sicht-makro-config.webp" alt="Light and Sight Macro" /></p>
+
+<h2 id="player-lights-on-the-token-hud">Player lights on the token HUD</h2>
+
+<p>Under <strong>Sight automation</strong>, the GM can enable <strong>Token HUD for lights</strong> and <strong>Player Token HUD for lights</strong>, then choose <strong>Player light selection</strong>.</p>
+
+<ul>
+  <li><strong>Allow any light</strong> shows all presets enabled for the token HUD. This is the default.</li>
+  <li><strong>Allow only available lights</strong> shows players the presets linked to usable items in the selected actor’s inventory. For example, a hero carrying only a torch can select the torch or switch the light off.</li>
+</ul>
+
+<p>The GM always sees all HUD presets, even with an empty inventory. The list refreshes when opened. To link a custom light, drag its preset onto the item to create a light action.</p>
+
+<h2 id="automatic-light-duration">Automatic light duration</h2>
+
+<p>The GM can enable <strong>Automatically consume light sources</strong> in the DSA5 Core world settings. It is off by default and independent of the player HUD selection. Relight any lights already active after enabling it.</p>
+
+<p>On an inventory item with a light action, open <strong>Details → Consumption</strong>. Choose <strong>Minute</strong>, enter the maximum and remaining burn time, and select <strong>Refillable</strong> for lamps and lanterns. For example, a fresh torch has 90 of 90 minutes. Lights without a configured duration remain unlimited.</p>
+
+<p>Activating a light on a player character uses a matching inventory source, including when the GM activates it. The GM can always use a preset without a matching item. World time passes for burning lights even on inactive scenes. Switching off preserves the remaining minutes. When the source runs out, the light goes out and the owning players are notified. A replacement must be lit manually. Empty refillable containers stay in the inventory.</p>
 
 <h2 id="presets">Presets</h2>
 

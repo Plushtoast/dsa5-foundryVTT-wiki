@@ -80,6 +80,9 @@
           <li data-sidebar-nav-item data-sidebar-nav-query="faq">
             <a class="" href="/dsa5-foundryVTT-wiki/de/de-FAQ">FAQ</a>
           </li>
+          
+          
+          
           <li data-sidebar-nav-item data-sidebar-nav-query="änderungsprotokoll">
             <a class="" href="/dsa5-foundryVTT-wiki/de/de-changelog">Änderungsprotokoll</a>
           </li>
@@ -540,6 +543,30 @@
             <a class="" href="/dsa5-foundryVTT-wiki/de/de-Zauber-Liturgie-Effekt-anwenden">de-Zauber-Liturgie-Effekt-anwenden</a>
           </li>
           
+          
+          
+          <li data-sidebar-nav-item data-sidebar-nav-query="de-changelog-8.0.0">
+            <a class="" href="/dsa5-foundryVTT-wiki/de/de-changelog-8.0.0">de-changelog-8.0.0</a>
+          </li>
+          
+          
+          
+          <li data-sidebar-nav-item data-sidebar-nav-query="de-changelog-8.1.0">
+            <a class="" href="/dsa5-foundryVTT-wiki/de/de-changelog-8.1.0">de-changelog-8.1.0</a>
+          </li>
+          
+          
+          
+          <li data-sidebar-nav-item data-sidebar-nav-query="de-changelog-8.2.0">
+            <a class="" href="/dsa5-foundryVTT-wiki/de/de-changelog-8.2.0">de-changelog-8.2.0</a>
+          </li>
+          
+          
+          
+          <li data-sidebar-nav-item data-sidebar-nav-query="de-changelog-8.3.0">
+            <a class="" href="/dsa5-foundryVTT-wiki/de/de-changelog-8.3.0">de-changelog-8.3.0</a>
+          </li>
+          
         </ul>
       </section>
       
@@ -627,6 +654,18 @@ So kannst du verschiedene Armatrutz-Effekte mit verschiedenen Rüstungswerten an
 
 <div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>@meleeweapon.Dolch.system.at.value
 </code></pre></div></div>
+
+<p>Beispiel: Den Schaden aller natürlichen Nahkampfangriffe (Trait-Subtyp <code class="language-plaintext highlighter-rouge">meleeAttack</code>) erhöhen, ohne Rüstung, Tricks oder andere Nicht-Angriffs-Traits zu treffen.</p>
+
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>@trait.(meleeAttack).system.damage.value
+</code></pre></div></div>
+
+<p>Mehrere Subtypen können mit <code class="language-plaintext highlighter-rouge">|</code> kombiniert werden. Das trifft jeden Nah- und Fernkampfangriff:</p>
+
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>@trait.(meleeAttack|rangeAttack).system.damage.value
+</code></pre></div></div>
+
+<p><code class="language-plaintext highlighter-rouge">@meleeweapon.(i)</code> ist ein Sonderfall für improvisierte Waffen. Bei <code class="language-plaintext highlighter-rouge">@trait</code> ist eine Klammerliste immer ein Filter auf <code class="language-plaintext highlighter-rouge">system.traitType.value</code> (<code class="language-plaintext highlighter-rouge">meleeAttack</code>, <code class="language-plaintext highlighter-rouge">rangeAttack</code>, <code class="language-plaintext highlighter-rouge">armor</code>, <code class="language-plaintext highlighter-rouge">general</code>, <code class="language-plaintext highlighter-rouge">familiar</code>, <code class="language-plaintext highlighter-rouge">trick</code>, <code class="language-plaintext highlighter-rouge">training</code>, <code class="language-plaintext highlighter-rouge">entity</code>, <code class="language-plaintext highlighter-rouge">summoning</code>).</p>
 
 <h2 id="talentanpassungen-durch-effekte">Talentanpassungen durch Effekte</h2>
 

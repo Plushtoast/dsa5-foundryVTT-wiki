@@ -80,6 +80,9 @@
           <li data-sidebar-nav-item data-sidebar-nav-query="faq">
             <a class="" href="/dsa5-foundryVTT-wiki/en-faq">FAQ</a>
           </li>
+          
+          
+          
           <li data-sidebar-nav-item data-sidebar-nav-query="changelog">
             <a class="" href="/dsa5-foundryVTT-wiki/en-changelog">Changelog</a>
           </li>
@@ -536,6 +539,30 @@
           
           
           
+          <li data-sidebar-nav-item data-sidebar-nav-query="en-changelog-8.0.0">
+            <a class="" href="/dsa5-foundryVTT-wiki/en-changelog-8.0.0">en-changelog-8.0.0</a>
+          </li>
+          
+          
+          
+          <li data-sidebar-nav-item data-sidebar-nav-query="en-changelog-8.1.0">
+            <a class="" href="/dsa5-foundryVTT-wiki/en-changelog-8.1.0">en-changelog-8.1.0</a>
+          </li>
+          
+          
+          
+          <li data-sidebar-nav-item data-sidebar-nav-query="en-changelog-8.2.0">
+            <a class="" href="/dsa5-foundryVTT-wiki/en-changelog-8.2.0">en-changelog-8.2.0</a>
+          </li>
+          
+          
+          
+          <li data-sidebar-nav-item data-sidebar-nav-query="en-changelog-8.3.0">
+            <a class="" href="/dsa5-foundryVTT-wiki/en-changelog-8.3.0">en-changelog-8.3.0</a>
+          </li>
+          
+          
+          
           <li data-sidebar-nav-item data-sidebar-nav-query="en-zauber-liturgie-effekt-anwenden">
             <a class="" href="/dsa5-foundryVTT-wiki/en-zauber-liturgie-effekt-anwenden">en-zauber-liturgie-effekt-anwenden</a>
           </li>
@@ -551,6 +578,113 @@
 <p><em>Last updated: 10.2026</em></p>
 
 <p>Summoning lives in the <a href="/dsa5-foundryVTT-wiki/en-spieler-menue">Player Menu</a>. You can also start it from the actor sheet.</p>
+
+<h2 id="preparing-a-summoning-or-banishment">Preparing a summoning or banishment</h2>
+
+<p>With <strong>Magical Chalk</strong> or <strong>Magical Candle</strong> from the Armory in your inventory, select the preparation in the roll dialog. This works from guided summoning and from the spell or ritual sheet, including Pentagramma, Hexagramma and Heptagramma. For items already on an actor, update them from the new compendium with Migrakel.</p>
+
+<p>Each preparation adds <strong>+1 to the first partial check</strong>. Use both for +2. You can select one stack of each kind. Fairy summoning is excluded.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Target</th>
+      <th style="text-align: right">Chalk points per roll (20 per piece)</th>
+      <th style="text-align: right">Candles burning at once</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Demons</td>
+      <td style="text-align: right">7</td>
+      <td style="text-align: right">7</td>
+    </tr>
+    <tr>
+      <td>Elementals</td>
+      <td style="text-align: right">6</td>
+      <td style="text-align: right">6</td>
+    </tr>
+    <tr>
+      <td>Ghosts</td>
+      <td style="text-align: right">5</td>
+      <td style="text-align: right">5</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>Each candle holds 600 minutes. The selected stack must contain enough candles and enough total burn time. The dialog uses the modified casting time in minutes for rituals and five seconds per combat round for spells. For example, shortening an elemental ritual from 30 to 5 minutes reduces the cost from 180 to 30 candle-minutes. You still need six candles. This works independently of automatic light duration.</p>
+
+<p>Unavailable options are disabled. If supplies run short after selection, the roll continues with a warning and without that bonus. A failed check still spends the supplies. Rerolling the same check does not spend them again.</p>
+
+<h3 id="alchemical-chalks">Alchemical chalks</h3>
+
+<p><strong>Beschwörungskreide</strong> from the German <em>Geschöpfe der Anderswelt</em> or <em>Körperlose Schrecken</em> packs gives +1 to the whole check. Choose either this chalk or Magical Chalk. You can also use Magical Candles where eligible. The roll spends one application.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Check</th>
+      <th>Improvement cost A or B</th>
+      <th>Improvement cost C</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Banishment spell</td>
+      <td>QL 1 or higher</td>
+      <td>QL 4 or higher</td>
+    </tr>
+    <tr>
+      <td>Summoning ritual</td>
+      <td>QL 2 or higher</td>
+      <td>QL 5 or higher</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>Use the chalk’s QL. Eligible rolls also cost 2 fewer AsP at QL 3–5 or 4 fewer at QL 6. The usual minimum cost still applies. The check bonus stays at +1. Fairy magic such as Oktagramma and Ruf der Feenwesen qualifies. Grade D and minor summoning spells such as Feenstaub do not.</p>
+
+<p><strong>Bannkreide</strong> is handled manually. Spend one application when drawing the binding circle. Make the Painting &amp; Drawing check as usual. Deduct the chalk’s QL from the AsP cost only when activating the circle. See the German rules for <a href="https://dsa.ulisses-regelwiki.de/Schutz_Bannkreise.html">circles</a>, <a href="https://dsa.ulisses-regelwiki.de/her_a_elixiere/bannkreide.html">Bannkreide</a> and <a href="https://dsa.ulisses-regelwiki.de/her_a_elixiere/beschwoerungskreide.html">Beschwörungskreide</a>.</p>
+
+<h3 id="configuring-optional-item-consumption">Configuring optional item consumption</h3>
+
+<p>On equipment or a consumable, create an enabled effect with transfer disabled. Add a matching skill modifier and any applicable consumption changes. For example, a candle effect for an elemental ritual uses these custom changes.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Key</th>
+      <th>Value</th>
+      <th>Purpose</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">system.skillModifiers.ritual.TPM</code></td>
+      <td><code class="language-plaintext highlighter-rouge">Elemental Servant 1\|0\|0; Call Djinn 1\|0\|0</code></td>
+      <td>Match exact localized ritual names. Use <code class="language-plaintext highlighter-rouge">system.skillModifiers.spell.TPM</code> for spells.</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">rollConsumption.amount</code></td>
+      <td><code class="language-plaintext highlighter-rouge">@castingTime</code></td>
+      <td>Spend the modified duration on an item measured in minutes. A positive number sets a fixed cost. Default is 1.</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">rollConsumption.quantity</code></td>
+      <td><code class="language-plaintext highlighter-rouge">6</code></td>
+      <td>Minimum physical count and multiplier for the cost. Default is 1.</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">rollConsumption.group</code></td>
+      <td><code class="language-plaintext highlighter-rouge">magicalCandle</code></td>
+      <td>Only one item with this group can be selected. Omit for independent items.</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>All matching effects on one item share one selection and payment. Keep their cost settings consistent. Conflicting values suppress the offer. Use separate effects for different sets of spell names with different costs. No item macro is needed.</p>
+
+<p>For conditional bonuses, use <code class="language-plaintext highlighter-rouge">rollCondition.minQL</code> for the minimum item QL and <code class="language-plaintext highlighter-rouge">rollCondition.StF</code> for the allowed improvement costs, such as <code class="language-plaintext highlighter-rouge">A,B</code>. Both conditions apply to the entire effect. Use separate effects for different thresholds. For example, <code class="language-plaintext highlighter-rouge">system.skillModifiers.spell.AsPCost</code> with <code class="language-plaintext highlighter-rouge">Heptagramma 0/0/-2/-2/-2/-4</code> selects exactly one value for QL 1 through 6. For rituals use <code class="language-plaintext highlighter-rouge">system.skillModifiers.ritual.AsPCost</code>. Set the group to <code class="language-plaintext highlighter-rouge">magicalChalk</code> to prevent selecting two chalks together.</p>
 
 <h2 id="starting-summoning">Starting Summoning</h2>
 
